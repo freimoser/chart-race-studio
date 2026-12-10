@@ -171,18 +171,23 @@ export function createMeasurer(): MeasureFn & { leeren: () => void } {
   const canvas = typeof document !== 'undefined' ? document.createElement('canvas') : null
   const ctx = canvas?.getContext('2d') ?? null
   const cache = new Map<string, number>()
+  // ctx.font zu setzen heißt, den Schrift-String neu zu parsen – teurer als das Messen selbst. Die Grafik misst je
+  // Bild viele Texte in wenigen Schriften: nur setzen, wenn sie wechselt (Profil 10.12.2026: 0,6 s von 9 s).
+  let schrift = ''
+  const leeren = () => { cache.clear(); schrift = '' }
   if (typeof document !== 'undefined' && 'fonts' in document) {
-    document.fonts.addEventListener('loadingdone', () => cache.clear())
-    if (document.fonts.status === 'loading') document.fonts.ready.then(() => cache.clear())
+    document.fonts.addEventListener('loadingdone', leeren)
+    if (document.fonts.status === 'loading') document.fonts.ready.then(leeren)
   }
   return Object.assign((text: string, font: string) => {
     if (!ctx) return text.length * 10
     const key = font + '|' + text
     const c = cache.get(key)
     if (c !== undefined) return c
-    ctx.font = font
+    if (font !== schrift) { ctx.font = font; schrift = font }
     const w = ctx.measureText(text).width
+    if (cache.size > 20000) cache.clear()
     cache.set(key, w)
     return w
-  }, { leeren: () => cache.clear() })
+  }, { leeren })
 }

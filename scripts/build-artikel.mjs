@@ -176,9 +176,11 @@ function einruecken(html, tiefe = '        ') {
 
 // ---------- Animierte Grafik ----------
 // Die Grafik zum Artikel, direkt unter dem ersten Absatz: Wer den Artikel öffnet, sieht nach drei, vier
-// Sätzen die Entwicklung laufen. Sie läuft in einem iframe (grafik.html, src/grafik/), das erst lädt,
-// wenn es in die Nähe des Bildschirms kommt. Ohne JavaScript bleibt der Rahmen leer, der Text trägt
-// trotzdem alles. Das Format wählt die Grafik selbst: unter 560 Pixel Breite hochkant 4:5, sonst 16:9.
+// Sätzen die Entwicklung laufen. Sie läuft in einem iframe (grafik.html, src/grafik/). Es trägt die Adresse
+// nur als data-src: src/article.ts setzt sie erst, wenn der Rahmen wirklich in die Nähe des Bildschirms
+// kommt (natives loading="lazy" lud schon ab gut 1.250 Pixeln Abstand jede Grafik der Seite und blockierte
+// den Hauptthread bis zu 2 s, Lighthouse 10.12.2026). Bis dahin und ohne JavaScript zeigt das Standbild die
+// Grafik. Das Format wählt die Grafik selbst: unter 560 Pixel Breite hochkant 4:5, sonst 16:9.
 //
 // Im Kopf eines Entwurfs überschreibt `grafik: <Datensatz> [bar|line|map]` den Datensatz des Posts,
 // `grafik: keine` lässt sie weg.
@@ -227,7 +229,7 @@ function standbild(g, tiefe) {
 function grafikFigur(g, { tiefe, csv, hinweis }) {
   const ds = DATENSAETZE[g.id]
   return `<figure class="grafik">
-          <div class="grafik-rahmen">${standbild(g, tiefe)}<iframe src="${tiefe}grafik.html?d=${g.id}${g.art ? `&amp;art=${g.art}` : ''}" title="Animierte Grafik: ${esc(ds.titel)}" loading="lazy"></iframe></div>
+          <div class="grafik-rahmen">${standbild(g, tiefe)}<iframe data-src="${tiefe}grafik.html?d=${g.id}${g.art ? `&amp;art=${g.art}` : ''}" title="Animierte Grafik: ${esc(ds.titel)}"></iframe></div>
           <figcaption><span>${hinweis ?? esc(ds.titel)}${csv ? ` · <a href="${csv}" download>Daten als CSV</a>` : ''}</span><a class="knopf" href="${tiefe}studio/?beispiel=${g.id}">Im Studio öffnen</a></figcaption>
         </figure>`
 }

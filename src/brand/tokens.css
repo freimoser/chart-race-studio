@@ -19,6 +19,19 @@
   line-gap-override: 0%;
   size-adjust: 107.12%;
 }
+/*
+ * Dasselbe für Manrope (Farbrichtung „signal“, Humanmedizin in Zahlen): Ohne angepasste Ersatzschrift sprang die
+ * Einleitung der Übersichtsseite beim Laden der Webfont (Lighthouse 10.12.2026: Layout-Shift 0,24). Maße im Browser
+ * gegen Arial gemessen: Breite 101 % (Gewicht 400), Oberlänge 2132/2000, Unterlänge 600/2000 Einheiten.
+ */
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+  ascent-override: 105.5%;
+  descent-override: 29.7%;
+  line-gap-override: 0%;
+  size-adjust: 101%;
+}
 :root, [data-brand='klar'] {
   --brand-font: 'Inter Variable', Inter, 'Inter Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --brand-primary: #0f4c5c;
@@ -66,7 +79,7 @@
   --stage-muted-dark: #a4a9b0;
 }
 [data-brand='signal'] {
-  --brand-font: 'Manrope Variable', Manrope, system-ui, sans-serif;
+  --brand-font: 'Manrope Variable', Manrope, 'Manrope Fallback', system-ui, sans-serif;
   --brand-primary: #14213d;
   --brand-primary-strong: #0b1326;
   --brand-accent: #2a9d8f;

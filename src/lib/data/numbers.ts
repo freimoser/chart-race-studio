@@ -37,7 +37,26 @@ export interface NumberFormatSettings {
   compact: boolean
 }
 
+// Ein Intl.NumberFormat anzulegen kostet in V8 ein Vielfaches des Formatierens selbst. Die Grafik formatiert
+// in jedem Bild jede Zahl neu: ohne Zwischenspeicher 1,8 s Rechenzeit in den ersten neun Sekunden auf einem
+// gedrosselten Telefon (Profil 10.12.2026). Die Einstellungen sind wenige, der Speicher bleibt klein.
+const FORMATE = new Map<string, Intl.NumberFormat>()
+
 export function formatValue(v: number, f: NumberFormatSettings): string {
+  const schluessel = `${f.locale}|${f.decimals}|${f.thousands ? 1 : 0}|${f.compact ? 1 : 0}`
+  let nf = FORMATE.get(schluessel)
+  if (!nf) {
+    nf = new Intl.NumberFormat(f.locale, formatOptionen(f))
+    if (FORMATE.size > 64) FORMATE.clear()
+    FORMATE.set(schluessel, nf)
+  }
+  const s = nf.format(v)
+  // Präfix „+“ markiert Veränderungen; ein negativer Wert trägt sein Minus selbst (sonst „+-2 %“).
+  const prefix = f.prefix === '+' && s.startsWith('-') ? '' : f.prefix
+  return `${prefix}${s}${f.suffix}`
+}
+
+function formatOptionen(f: NumberFormatSettings): Intl.NumberFormatOptions {
   const opts: Intl.NumberFormatOptions = {
     minimumFractionDigits: f.decimals,
     maximumFractionDigits: f.decimals,
@@ -49,8 +68,5 @@ export function formatValue(v: number, f: NumberFormatSettings): string {
     opts.minimumFractionDigits = 0
     opts.maximumFractionDigits = Math.max(1, f.decimals)
   }
-  const s = new Intl.NumberFormat(f.locale, opts).format(v)
-  // Präfix „+“ markiert Veränderungen; ein negativer Wert trägt sein Minus selbst (sonst „+-2 %“).
-  const prefix = f.prefix === '+' && s.startsWith('-') ? '' : f.prefix
-  return `${prefix}${s}${f.suffix}`
+  return opts
 }

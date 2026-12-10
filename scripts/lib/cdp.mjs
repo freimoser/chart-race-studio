@@ -16,6 +16,7 @@ import { spawn } from 'node:child_process'
 
 const CHROME = process.env.CHROME_BIN ?? [
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium',
+  'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
 ].find((p) => fs.existsSync(p))
 
 const warte = (ms) => new Promise((r) => setTimeout(r, ms))

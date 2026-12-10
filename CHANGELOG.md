@@ -4,6 +4,23 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Ladezeit und Ruckler (10.12.2026, Kern, betrifft beide Seiten)
+
+- **Kern, betrifft beide Seiten:** Eingebettete Grafiken tragen ihre Adresse als `data-src`; `src/lib/grafik-laden.ts`
+  setzt sie erst, wenn der Rahmen bis auf eine halbe Bildschirmhöhe herankommt, nach dem Laden der Seite, frühestens
+  nach 1,5 s und im Leerlauf. Natives `loading="lazy"` lud ab gut 1.250 px Abstand jede Grafik und blockierte auf
+  dem Telefon bis zu 2 s den Hauptthread. Das iframe blendet erst ein, wenn die Grafik zeichnet (`data-bereit`),
+  bis dahin steht das Standbild. Handgeschriebene Seiten mit Grafik: `<iframe data-src=…>` ohne `loading`.
+- **Kern:** `formatValue` und `formatPeriod` halten ihre `Intl`-Formatierer im Zwischenspeicher (vorher je Zahl und
+  Bild neu angelegt, 1,8 s von 9 s Rechenzeit bei vierfach gedrosselter CPU); Textmessung setzt `ctx.font` nur beim
+  Wechsel. Ausgabe unverändert.
+- **Kern:** Hauptschrift der Farbrichtung wird vorgeladen (`<link rel="preload">`, grafik/export: Inter); für Manrope
+  („signal“) gibt es jetzt eine maßgleiche Ersatzschrift wie für Inter. Layout-Shift der Humanmedizin-Übersicht
+  0,24 → 0.
+- Lighthouse mobil (lokal, Produktions-Build Humanmedizin): Artikel TBT 1.990 → 180 ms, Start 660 → 310 ms, CLS 0.
+- Windows: `scripts/site.mjs` legt `sites/aktiv` als Junction an (Symlinks brauchen dort Adminrechte),
+  `scripts/lib/cdp.mjs` findet Chrome/Edge unter Windows.
+
 ### SEO-Audit 26.11.2026 (Kern, betrifft beide Seiten)
 
 - **Kern, betrifft beide Seiten:** Alternativtext der Standbilder nennt bei Zeitreihen zusätzlich den Verlauf der größten Reihe (Anfang, Höchststand). Dataset-Schema: Beschreibung aus dem Kachel-Text des Datensatzes statt aus dem Artikel, `datePublished`, `variableMeasured` als PropertyValue mit Einheit. Tippziele Brotkrumen (mobil) und Kapitel-Links der Startseite mindestens 44 px.

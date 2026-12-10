@@ -164,12 +164,26 @@ export function periodForLabel(periods: Period[], index: number): Period {
   return p
 }
 
+// formatPeriod läuft in der Grafik für jedes Bild. toLocaleDateString mit Optionen legt jedes Mal einen neuen
+// Formatierer an (teuer); das Ergebnis hängt nur an Periode, Vorlage und Sprache – also einmal rechnen.
+const PERIODEN_TEXT = new Map<string, string>()
+
 export function formatPeriod(p: Period, template: string, locale = 'de-DE'): string {
   if (p.kind === 'ordinal' || template === 'LABEL' || !template) return p.label
+  const schluessel = `${p.iso}|${p.label}|${template}|${locale}`
+  const fertig = PERIODEN_TEXT.get(schluessel)
+  if (fertig !== undefined) return fertig
+  if (PERIODEN_TEXT.size > 5000) PERIODEN_TEXT.clear()
+  const text = formatPeriodNeu(p, template, locale)
+  PERIODEN_TEXT.set(schluessel, text)
+  return text
+}
+
+function formatPeriodNeu(p: Period, template: string, locale: string): string {
   const [y, m, d] = p.iso.split('-').map(Number)
   const date = new Date(Date.UTC(y, m - 1, d))
-  const monthLong = date.toLocaleDateString(locale, { month: 'long', timeZone: 'UTC' })
-  const monthShort = date.toLocaleDateString(locale, { month: 'short', timeZone: 'UTC' }).replace('.', '')
+  const monthLong = /MMMM/.test(template) ? date.toLocaleDateString(locale, { month: 'long', timeZone: 'UTC' }) : ''
+  const monthShort = /MMM/.test(template) ? date.toLocaleDateString(locale, { month: 'short', timeZone: 'UTC' }).replace('.', '') : ''
   const q = Math.floor((m - 1) / 3) + 1
   // In einem einzigen Durchgang ersetzen: Nacheinander ersetzt, traf `\bM\b` das „M“ im schon eingesetzten
   // „Mär“/„März“ (das „ä“ zählt für \b nicht als Buchstabe) und machte daraus „3är 2022“.

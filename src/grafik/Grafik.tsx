@@ -98,6 +98,18 @@ export function Grafik({ id, art }: { id: string; art?: ChartType }) {
 
   useEffect(() => controller.subscribe(() => { if (controller.getSnapshot().playing) setLief(true) }), [controller])
 
+  // Dem Artikel melden, dass die Grafik zeichnet: Erst dann blendet er das iframe über dem Standbild ein
+  // (src/lib/grafik-laden.ts). Nach zwei Bildern, damit das erste gezeichnete Bild schon steht. Bei nicht
+  // freigegebenen Datensätzen bleibt das Standbild stehen.
+  useEffect(() => {
+    if (snap.total === 0) return
+    let r2 = 0
+    const r1 = requestAnimationFrame(() => { r2 = requestAnimationFrame(() => {
+      try { window.frameElement?.setAttribute('data-bereit', '') } catch { /* fremder Ursprung: nichts zu tun */ }
+    }) })
+    return () => { cancelAnimationFrame(r1); cancelAnimationFrame(r2) }
+  }, [snap.total])
+
   // Während der Datensatz lädt: leere Fläche statt Hinweis, sonst blitzt „nicht freigegeben“ kurz auf.
   if (sample === undefined) return <div className="h-full" aria-busy="true" />
   if (!sample || !geladen) {

@@ -14,8 +14,13 @@ import path from 'node:path'
 import { SITE, SITE_DIR } from './lib/site.mjs'
 
 const AKTIV = path.join('sites', 'aktiv')
-fs.rmSync(AKTIV, { force: true, recursive: true })
-fs.symlinkSync(SITE, AKTIV)
+// Verweis zuerst als Verweis entfernen (nie rekursiv durch ihn hindurch löschen).
+const alt = fs.lstatSync(AKTIV, { throwIfNoEntry: false })
+if (alt?.isSymbolicLink()) fs.unlinkSync(AKTIV)
+else if (alt) fs.rmSync(AKTIV, { force: true, recursive: true })
+// Windows erlaubt Symlinks nur mit Entwicklermodus; eine Junction (absoluter Pfad) geht immer.
+if (process.platform === 'win32') fs.symlinkSync(path.resolve('sites', SITE), AKTIV, 'junction')
+else fs.symlinkSync(SITE, AKTIV)
 
 const LISTE = '.seite-aktiv.json'
 if (fs.existsSync(LISTE)) {
