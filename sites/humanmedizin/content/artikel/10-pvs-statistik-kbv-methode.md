@@ -1,7 +1,7 @@
 ---
 post: 10
 slug: pvs-statistik-kbv-methode
-titel: Wer zählt die Praxissoftware? Die KBV-Statistik erklärt
+titel: KBV-Installationsstatistik: Was sie zählt und was nicht
 beschreibung: Die KBV zählt 116.954 Installationen in 126 Zeilen, aber nur rund 98.000 Praxen. Was die Statistik misst und warum Herstellerangaben abweichen.
 frage: Wie wird der Marktanteil von Praxissoftware gemessen?
 suchbegriffe: kbv installationsstatistik, pvs marktanteil quelle, praxissoftware statistik, prüfnummer kbv, praxisverwaltungssystem marktanteil berechnen

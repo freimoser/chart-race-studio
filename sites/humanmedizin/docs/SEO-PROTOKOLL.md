@@ -77,3 +77,24 @@ des Plugins claude-seo 2.5.0 (parse_html, content_quality; agentic_check sperrt 
 | GEO | robots.txt erlaubt alle Crawler, Sitemap verlinkt; llms.txt und llms-full.txt vorhanden | in Ordnung |
 | Leistung | Startseite rund 70 KB (Standbild 33, Schrift 24, CSS 7), Grafiken per `loading="lazy"` | in Ordnung |
 | Mobil | 320 und 360 px ohne Überlauf | in Ordnung |
+
+## Runde nach dem Livegang (10.12.2026)
+
+Ausgangslage live: Antwortzeit 0,15 s (GitHub Pages/Fastly), Lighthouse SEO/Barrierefreiheit/Best Practices 100, aber
+im Suchindex nur Start und Übersicht (2 von 18 Seiten). Search Console per DNS-TXT bestätigt; keine eigene Messung
+(`HUMAN_GA_ID`, `HUMAN_CF_BEACON` fehlen – Cloudflare Web Analytics zeigt deshalb fast nichts).
+
+| Hebel | Ergebnis |
+|---|---|
+| Grafiken erst laden, wenn sie in die Nähe kommen (Kern) | TBT Artikel live 1.990 → 490 ms, Übersicht 230 ms, Score 72 → 88/95 |
+| Formatierer-Cache, Textmessung (Kern) | 1,8 s weniger Rechenzeit je Grafik bei 4× gedrosselter CPU |
+| Manrope-Ersatzschrift, Schrift-Preload | CLS 0,24 → 0 |
+| IndexNow (Kern, beide Seiten) | alle URLs beider Seiten angenommen (202/200); jeder Deploy meldet geänderte Seiten |
+| Tiermedizin verlinkt Humanmedizin (Fuß, Über-Seite, llms.txt, sameAs) | erster Link von einer etablierten Domain (56 Seiten im Index) |
+| llms.txt „Kurze Antworten mit Zahl“ | 11 geprüfte Frage-Antwort-Paare mit Link für Antwortmaschinen |
+| Post 10 heißt „KBV-Installationsstatistik: Was sie zählt und was nicht“ | Suchbegriff der Zielgruppe im Titel, Vorschaubild neu |
+| KBV-Quelle geprüft | neuester Stand weiter 31.12.2025 (Datei vom 04.10.2026) – Seite aktuell |
+
+**Offen, nur Thomas kann es:** Sitemap in der Search Console einreichen und die 18 URLs zur Indexierung beantragen;
+Bing Webmaster Tools (Import aus der Search Console); `HUMAN_CF_BEACON` (Token aus Cloudflare Web Analytics) als
+Repository-Variable setzen; Link von flexchange-medical.de (Fuß „Marktdaten“, FLX-Suite-Seite).
