@@ -67,3 +67,9 @@ jobs:
           user_name: github-actions[bot]
           user_email: github-actions[bot]@users.noreply.github.com
           commit_message: Build aus chart-race-studio
+      - name: Geänderte Seiten an IndexNow melden (Bing, ChatGPT-Suche, Copilot)
+        # Wartet, bis die Seite ausgeliefert ist, und meldet Seiten mit lastmod der letzten 3 Tage.
+        # Ein Fehler hier lässt die Seite online (scripts/indexnow.mjs).
+        continue-on-error: true
+        timeout-minutes: 8
+        run: node scripts/indexnow.mjs

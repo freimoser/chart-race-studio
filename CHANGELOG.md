@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Gefunden werden (10.12.2026)
+
+- **Kern, betrifft beide Seiten:** IndexNow. Je Seite ein Schlüssel `sites/<seite>/public/<schlüssel>.txt`;
+  `scripts/indexnow.mjs` meldet nach jedem Deploy die Seiten mit lastmod der letzten 3 Tage an Bing (Index hinter
+  ChatGPT-Suche und Copilot), Yandex, Seznam, Naver (`--alle` für alle). Schritt in beiden Deploy-Workflows,
+  Fehler lassen die Seite online.
+- **Betrifft Tiermedizin (Hinweis an den Tiermedizin-Chat):** Die in `docs/VERLINKUNG.md` seit dem 25.11. fällige
+  Verlinkung zur Humanmedizin ist gesetzt: Fuß („Schwesterseiten“), Über-Seite „Wo es weitergeht“, llms.txt,
+  `sameAs` der Person. Keine FleXChange-Nennung.
+- Humanmedizin: `llms.txt` mit „Kurze Antworten“ aus den geprüften Startseiten-Fragen (nur live Artikel).
+
 ### Ladezeit und Ruckler (10.12.2026, Kern, betrifft beide Seiten)
 
 - **Kern, betrifft beide Seiten:** Eingebettete Grafiken tragen ihre Adresse als `data-src`; `src/lib/grafik-laden.ts`

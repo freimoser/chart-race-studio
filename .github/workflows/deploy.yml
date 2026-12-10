@@ -72,3 +72,19 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    # Geänderte Seiten an IndexNow melden (Bing, ChatGPT-Suche, Copilot), nachdem Pages ausgeliefert hat.
+    # Ein Fehler hier lässt die Seite online (scripts/indexnow.mjs).
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/site.mjs && node scripts/indexnow.mjs

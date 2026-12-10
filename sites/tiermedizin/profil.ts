@@ -17,7 +17,8 @@ const profil: SeitenProfil = {
   fussText: 'Zahlen zu Tierärzten, Praxen und Haustieren in Deutschland, jede mit Quelle. Ein privates Projekt von Thomas Freimoser.',
   fussLinks: (hoch) => `<a href="${hoch}">Startseite</a> · <a href="${hoch}beitrag/">Alle Artikel</a> · <a href="${hoch}artikel/tierarztketten-deutschland.html">Tierarztketten</a> ·
           <a href="${hoch}datenformat/">Datenformat</a> · <a href="${hoch}artikel/datenherkunft.html">Datenherkunft</a> · <a href="${hoch}studio/#redaktionsplan">Redaktionsplan</a> · <a href="${hoch}studio/">Studio</a>`,
-  schwester: 'Schwesterseite: <a href="https://tiermedizin-in-digital.org/">Tiermedizin in digital</a> – welche digitalen Lösungen es für Tierarztpraxen gibt, vom selben Herausgeber.',
+  // Humanmedizin-Link seit 10.12.2026 (docs/VERLINKUNG.md: fällig, seit die Seite am 25.11.2026 live ging).
+  schwester: 'Schwesterseiten: <a href="https://tiermedizin-in-digital.org/">Tiermedizin in digital</a> – welche digitalen Lösungen es für Tierarztpraxen gibt; <a href="https://humanmedizin-in-zahlen.org/">Humanmedizin in Zahlen</a> – dieselbe Methode für Arztpraxen und Praxissoftware. Beide vom selben Herausgeber.',
   navigation: (hoch, aktiv) => `<a href="${hoch}beitrag/"${aktiv('beitrag/')}>Artikel</a>
           <a href="${hoch}datenformat/"${aktiv('datenformat/')}>Datenformat</a>
           <a href="${hoch}artikel/datenherkunft.html"${aktiv('artikel/datenherkunft')}>Datenherkunft</a>
@@ -28,7 +29,7 @@ const profil: SeitenProfil = {
   // bewusst nicht genannt: Die Seite ist privat (sites/tiermedizin/CLAUDE.md); freimoser.de nennt sie.
   autor: {
     name: 'Thomas Freimoser',
-    sameAs: ['https://www.linkedin.com/in/thomas-freimoser', 'https://freimoser.de/'],
+    sameAs: ['https://www.linkedin.com/in/thomas-freimoser', 'https://freimoser.de/', 'https://humanmedizin-in-zahlen.org/ueber-das-projekt.html'],
     extra: {
       jobTitle: 'Unternehmer in der Gesundheits-IT, Schwerpunkt Schnittstellen und Datenauswertung',
       knowsAbout: ['Gesundheits-IT', 'Tiermedizin-IT', 'Schnittstellen im Gesundheitswesen', 'Datenauswertung', 'Statistik der Tierärzteschaft', 'Tierarztpraxen in Deutschland', 'Heimtiermarkt', 'Datenvisualisierung'],
@@ -102,6 +103,7 @@ Ein privates Projekt von [Thomas Freimoser](${url}/ueber-das-projekt.html). Jede
 - [Liste der Tierarztketten in Deutschland](${url}/artikel/tierarztketten-deutschland.html): Praxisketten und Klinikgruppen mit belegten Standortzahlen und verlinkten Quellen, und die Abgrenzung zu Einkaufsgemeinschaften, die keine Praxis besitzen.
 - [Über das Projekt](${url}/ueber-das-projekt.html): wer hinter der Seite steht, wie die Zahlen entstehen, was gerechnet ist und wie Fehler korrigiert werden.
 - [Woher die Zahlen kommen](${url}/artikel/datenherkunft.html): Quelle, Zeitraum, Annahmen und Prüfdatum für jeden Datensatz dieser Seite.
+- Schwesterseite für die Humanmedizin: [Humanmedizin in Zahlen](https://humanmedizin-in-zahlen.org/) – Arztpraxen, Praxissoftware (KBV-Installationsstatistik) und Vernetzung der ambulanten Versorgung, mit derselben Methode und vom selben Herausgeber.
 ${datenformat.length ? `\n## Eigene Daten für das Studio vorbereiten\n\nWie eine Tabelle aussehen muss, damit das Studio daraus ein Bar Race, ein Line Race oder eine animierte Karte macht. Alle Regeln in einer Datei, zum Erzeugen solcher Tabellen: [datenformat.md](${url}/datenformat/datenformat.md). Die Tabellen werden im Browser verarbeitet und nicht hochgeladen.\n\n${datenformat.map((d) => `- [${d.frage}](${url}/${d.pfad}) (Stand ${d.stand}): ${d.beschreibung}`).join('\n')}\n` : ''}${beitraege.length ? `\n## Einzelne Fragen, jeweils mit Zahl, Jahr und Quelle\n\nÜbersicht: [Tiermedizin in Zahlen](${url}/beitrag/). Volltext aller Artikel: [llms-full.txt](${url}/llms-full.txt). Zu jedem Artikel gibt es die Daten als CSV.\n\n${beitraege.map((b) => `- [${b.frage}](${url}/beitrag/${b.slug}.html) (Stand ${b.stand}): ${b.beschreibung}`).join('\n')}\n` : ''}
 ## Grenzen dieser Quelle
 
