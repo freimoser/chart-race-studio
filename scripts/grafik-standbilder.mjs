@@ -38,6 +38,8 @@ const FORMATE = [
   { name: '169', breite: 704, hoehe: 396 + 52, skala: 1.5 },
   { name: '45', breite: 400, hoehe: 500 + 52, skala: 2 },
 ]
+// cwebp (libwebp) komprimiert etwas besser; fehlt es, schreibt Chrome das WebP selbst.
+const CWEBP = (() => { try { execFileSync('cwebp', ['-version'], { stdio: 'ignore' }); return true } catch { return false } })()
 fs.mkdirSync(ZIEL, { recursive: true })
 let n = 0
 for (const f of FORMATE) {
@@ -49,9 +51,11 @@ for (const f of FORMATE) {
       const ok = await b.js(`(() => { document.querySelectorAll('span[aria-hidden].absolute').forEach((e) => e.remove()); return document.querySelectorAll('[data-buehne] svg *').length > 0 })()`)
       if (!ok) { console.log(`✗ ${name}: Grafik zeichnet nicht`); continue }
       const png = path.join(ZIEL, `${name}-${f.name}.png`)
-      await b.foto(png, { selektor: '[data-buehne]' })
-      execFileSync('cwebp', ['-quiet', '-q', '80', png, '-o', png.replace(/\.png$/, '.webp')])
-      fs.rmSync(png)
+      if (CWEBP) {
+        await b.foto(png, { selektor: '[data-buehne]' })
+        execFileSync('cwebp', ['-quiet', '-q', '80', png, '-o', png.replace(/\.png$/, '.webp')])
+        fs.rmSync(png)
+      } else await b.foto(png.replace(/\.png$/, '.webp'), { selektor: '[data-buehne]' }) // ohne cwebp (Windows): Chrome schreibt WebP
       n++
       console.log(`✓ ${name}-${f.name}.webp`)
     }

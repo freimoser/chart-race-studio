@@ -59,7 +59,10 @@ export function computeLayout(format: VideoFormat, s: ChartSettings, measure: Me
   const titleFont = fontString(p.titleSize, 700, family)
   const subFont = fontString(p.subtitleSize, 400, family)
   // Bei Datum oben rechts: Titelbreite reduzieren, damit sich nichts überlappt
-  const dateW = s.showDate && p.dateTopRight ? measure('0000', fontString(p.dateSize, 700, family)) + pad * 0.5 : 0
+  // Platzhalter nach Muster ersetzen, mit breiten Ziffern und Monatsnamen („Nov 2026“ ist doppelt so breit wie „2026“).
+  const ERSATZ: Record<string, string> = { YYYY: '0000', YY: '00', MMMM: 'September', MMM: 'Nov', MM: '00', DD: '00', M: '00', D: '00', Q: 'Q0' }
+  const datumsMuster = (s.dateTemplate && s.dateTemplate !== 'LABEL' ? s.dateTemplate : 'YYYY').replace(/YYYY|YY|MMMM|MMM|MM|DD|\bM\b|\bD\b|\bQ\b/g, (t) => ERSATZ[t])
+  const dateW = s.showDate && p.dateTopRight ? measure(datumsMuster, fontString(p.dateSize, 700, family)) + pad * 0.5 : 0
   const textW = contentW - dateW
 
   let title: StageLayout['title'] = null
@@ -71,7 +74,9 @@ export function computeLayout(format: VideoFormat, s: ChartSettings, measure: Me
   }
   let subtitle: StageLayout['subtitle'] = null
   if (s.subtitle.trim()) {
-    const lines = wrapText(s.subtitle, textW, subFont, measure, p.subtitleLines ?? 2)
+    // Beginnt der Untertitel unter der Datumsanzeige (zweizeiliger Titel im Hochformat), hat er die volle Breite.
+    const subW = !(s.showDate && p.dateTopRight) || y >= pad + p.dateSize * 1.05 ? contentW : textW
+    const lines = wrapText(s.subtitle, subW, subFont, measure, p.subtitleLines ?? 2)
     const lh = p.subtitleSize * 1.3
     subtitle = { x: s.titleAlign === 'center' ? W / 2 : pad, y, size: p.subtitleSize, lines, lineHeight: lh, align: s.titleAlign }
     y += lines.length * lh

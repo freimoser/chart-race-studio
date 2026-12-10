@@ -82,7 +82,9 @@ export async function starteChrome({ breite = 1440, hoehe = 900, skala = 2, port
         if (!r) throw new Error(`Selektor ${selektor} nicht gefunden`)
         clip = { x: Math.max(0, r.x - rand), y: Math.max(0, r.y - rand), width: r.width + 2 * rand, height: r.height + 2 * rand, scale: 1 }
       }
-      const { data } = await cdp('Page.captureScreenshot', { format: 'png', ...(clip ? { clip, captureBeyondViewport: true } : {}) })
+      // Format nach Endung: .webp (Qualität 80) oder .jpg, sonst PNG.
+      const format = /\.webp$/i.test(datei) ? 'webp' : /\.jpe?g$/i.test(datei) ? 'jpeg' : 'png'
+      const { data } = await cdp('Page.captureScreenshot', { format, ...(format === 'png' ? {} : { quality: 80 }), ...(clip ? { clip, captureBeyondViewport: true } : {}) })
       fs.mkdirSync(path.dirname(datei), { recursive: true })
       fs.writeFileSync(datei, Buffer.from(data, 'base64'))
     },

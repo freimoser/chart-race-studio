@@ -162,15 +162,19 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
 
   // x-Achse: nur echte Perioden, ausgedünnt
   const realIdx = periods.map((p, i) => (p.real ? i : -1)).filter((i) => i >= 0)
-  const maxTicks = Math.max(2, Math.floor(plotW / (input.labelSize * 4)))
+  const defaultTpl = (kind: string) => (kind === 'year' ? 'YYYY' : kind === 'quarter' ? 'Q YYYY' : kind === 'month' ? 'MMM YYYY' : kind === 'day' ? 'DD.MM.YY' : 'LABEL')
+  const tickText = (i: number) => formatPeriod(periods[i], defaultTpl(periods[i].kind))
+  // Platz je Beschriftung nach ihrer echten Breite: „Mär 2022“ braucht doppelt so viel wie „2024“. Faktor 1,5, weil
+  // erste und letzte Beschriftung bündig stehen und ganz zur Seite ihres Nachbarn hin ragen.
+  const breitesteTick = realIdx.reduce((m, i) => Math.max(m, measure(tickText(i), tickFont)), 0)
+  const maxTicks = Math.max(2, Math.floor(plotW / Math.max(input.labelSize * 4, breitesteTick * 1.5 + input.labelSize * 0.6)))
   const every = Math.ceil(realIdx.length / maxTicks)
   // Regelmäßige Ticks plus letztes Jahr; ein zu nah am Ende liegender Regel-Tick entfällt (sonst „2024 2025“ übereinander)
   const regular = realIdx.filter((_, k) => k % every === 0)
   const lastIdx = realIdx[realIdx.length - 1]
   const tickIdx = regular.filter((v, k) => k === 0 || lastIdx - v >= every || v === lastIdx)
   if (tickIdx[tickIdx.length - 1] !== lastIdx) tickIdx.push(lastIdx)
-  const defaultTpl = (kind: string) => (kind === 'year' ? 'YYYY' : kind === 'quarter' ? 'Q YYYY' : kind === 'month' ? 'MMM YYYY' : kind === 'day' ? 'DD.MM.YY' : 'LABEL')
-  xAxisG.call(d3.axisBottom(x).tickValues(tickIdx).tickFormat((v) => formatPeriod(periods[Number(v)], defaultTpl(periods[Number(v)].kind))).tickSize(0).tickPadding(10))
+  xAxisG.call(d3.axisBottom(x).tickValues(tickIdx).tickFormat((v) => tickText(Number(v))).tickSize(0).tickPadding(10))
   xAxisG.select('.domain').attr('stroke', gridColor)
   xAxisG.selectAll('text').attr('fill', axisColor).style('font', tickFont)
   // Erstes/letztes Jahr nach innen ausrichten: kollidiert sonst mit dem „0“ der Y-Achse bzw. der Label-Spalte

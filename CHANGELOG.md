@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Diagramme: Achse und Datum (10.12.2026, Kern, betrifft beide Seiten)
+
+- **Line Race, x-Achse:** Der Abstand der Beschriftungen richtet sich nach ihrer echten Breite. Bei Monatsreihen
+  überlappten „Mär 2022“ und „Okt 2022“ sowie die letzten beiden Beschriftungen.
+- **Kopf:** Der Platz für die Datumsanzeige oben rechts wird am Datumsmuster gemessen („Nov 2026“ statt „0000“).
+  Ein Untertitel, der unter der Datumsanzeige beginnt (Hochformat mit zweizeiligem Titel), hat die volle Breite und
+  wird nicht mehr abgeschnitten.
+- Glätteprüfung beider Seiten: 0 Sprünge (je 29 Datensätze). Standbilder der Tiermedizin sind nicht neu erzeugt;
+  bei Monats- oder Quartalsreihen dort `node scripts/grafik-standbilder.mjs` laufen lassen.
+- `grafik-standbilder.mjs` läuft ohne `cwebp` (Windows): Chrome schreibt das WebP dann selbst; `cdp.foto` wählt das
+  Format nach der Dateiendung.
+
 ### Gefunden werden (10.12.2026)
 
 - **Kern, betrifft beide Seiten:** IndexNow. Je Seite ein Schlüssel `sites/<seite>/public/<schlüssel>.txt`;
