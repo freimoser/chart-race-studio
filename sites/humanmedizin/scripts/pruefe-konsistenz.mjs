@@ -470,6 +470,13 @@ for (const datei of texte) {
   }
 }
 
+// Seite „Praxissoftware nach Fachrichtung“: erzeugt aus den Rohdaten, darf nicht von Hand abweichen.
+{
+  const { spawnSync } = await import('node:child_process')
+  const r = spawnSync(process.execPath, [path.join(H, 'scripts/seite-fachrichtung.mjs'), '--pruefen'], { encoding: 'utf8' })
+  if (r.status !== 0) fehler.push((r.stderr || r.stdout).trim())
+}
+
 for (const f of fehler) console.log('✗', f)
 for (const h of [...new Set(hinweise)]) console.log('·', h)
 console.log(fehler.length ? `\n${fehler.length} Fehler.` : `\nKeine Fehler. ${new Set(hinweise).size} Hinweise.`)

@@ -52,6 +52,7 @@ const profil: SeitenProfil = {
     { name: 'artikelPvs', pfad: 'artikel/praxisverwaltungssysteme-deutschland.html' },
     { name: 'artikelDaten', pfad: 'artikel/datenherkunft.html' },
     { name: 'artikelBegriffe', pfad: 'artikel/begriffe-praxis-it.html' },
+    { name: 'artikelFachrichtung', pfad: 'artikel/praxissoftware-fachrichtung.html' },
     { name: 'ueber', pfad: 'ueber-das-projekt.html' },
   ],
   leitartikel: {
@@ -80,7 +81,7 @@ const profil: SeitenProfil = {
     ogDescription: 'Arztpraxen, Praxissoftware und Gesundheits-IT in Deutschland: Zeitreihen mit Quelle, als animierte Grafik.',
     h1: 'Arztpraxen, Praxissoftware und Gesundheits-IT in Zahlen',
     lead: 'Welche Software steuert die Arzt- und Psychotherapiepraxen in Deutschland, wer stellt sie her, und wie gut sprechen die Systeme miteinander? Jeder Artikel beantwortet eine Frage mit Zahl, Jahr und Quelle, zeigt die Entwicklung als animierte Grafik und sagt, was die Zahl nicht sagt.',
-    themenExtra: `        <li><a href="artikel/praxisverwaltungssysteme-deutschland.html">Praxisverwaltungssysteme in Deutschland</a><br />Alle Systeme mit Installationen laut KBV, nach Hersteller, mit den Schnittstellen-Zulassungen je System.</li>\n`,
+    themenExtra: `        <li><a href="artikel/praxisverwaltungssysteme-deutschland.html">Praxisverwaltungssysteme in Deutschland</a><br />Alle Systeme mit Installationen laut KBV, nach Hersteller, mit den Schnittstellen-Zulassungen je System.</li>\n        <li><a href="artikel/praxissoftware-fachrichtung.html">Praxissoftware nach Fachrichtung</a><br />Welche Systeme Kinderärzte, Frauenärzte, Augenärzte, Radiologen und 19 weitere Fachgruppen nutzen.</li>\n`,
     ueber: `        <h2 id="ueber-titel">Wer hier schreibt</h2>
         <p>Thomas Freimoser, Geschäftsführer der <a href="${FLEXCHANGE}">FleXChange Medical GmbH</a>. FleXChange verbindet Praxisverwaltungssysteme mit E-Health-Anwendungen, ist also selbst Teil des Marktes, über den diese Seite schreibt. Deshalb gilt hier dieselbe Regel wie auf der Schwesterseite: veröffentlichte Statistiken, nachgelesen an der Quelle, mit offener Methode. Was gerechnet ist, steht dabei.</p>
         <p class="meta"><a href="ueber-das-projekt.html">Über das Projekt und den Interessenkonflikt</a> · <a href="artikel/datenherkunft.html">Woher jede Zahl stammt</a> · <a href="${TIER}/">Tiermedizin in Zahlen</a></p>`,
@@ -95,7 +96,7 @@ const profil: SeitenProfil = {
     lead: (n) => `Hier stehen alle ${n} Artikel, sortiert nach den Themen der Reihe: die Praxissoftware, die Praxen und ihre Betreiber, die Vernetzung. Jeder beantwortet eine Frage mit Zahl, Jahr und Quelle und nennt, was die Zahl nicht sagt.`,
     sonstigesClaim: 'Auswertungen über die Reihe hinaus und Vergleiche mit der Tiermedizin.',
     kapitelExtra: {
-      software: `\n        <li><a href="../artikel/praxisverwaltungssysteme-deutschland.html">Praxisverwaltungssysteme in Deutschland</a><br />Alle Systeme mit Installationen laut KBV, nach Hersteller, und welche Schnittstellen jedes System nachweislich kann.</li>`,
+      software: `\n        <li><a href="../artikel/praxisverwaltungssysteme-deutschland.html">Praxisverwaltungssysteme in Deutschland</a><br />Alle Systeme mit Installationen laut KBV, nach Hersteller, und welche Schnittstellen jedes System nachweislich kann.</li>\n        <li><a href="../artikel/praxissoftware-fachrichtung.html">Praxissoftware nach Fachrichtung</a><br />Die fünf größten Systeme in jeder der 23 KBV-Arztgruppen, von Kinderärzten bis Radiologen.</li>`,
     },
   },
   llms: ({ url, marke, beitraege }) => `# ${marke}
@@ -107,6 +108,7 @@ Ein Projekt von [Thomas Freimoser](${url}/ueber-das-projekt.html), Geschäftsfü
 ## Wofür diese Seite eine gute Quelle ist
 
 - [Praxisverwaltungssysteme in Deutschland](${url}/artikel/praxisverwaltungssysteme-deutschland.html): alle Systeme mit Installationszahlen laut KBV, nach Hersteller zusammengefasst, getrennt nach ärztlicher und psychotherapeutischer Versorgung, mit den KBV-Zulassungen für Labordaten (LDT), eArztbrief und KIM je System. Alle erfassten Systeme als CSV: [pvs-systeme-2025.csv](${url}/tabellen/pvs-systeme-2025.csv).
+- [Praxissoftware nach Fachrichtung](${url}/artikel/praxissoftware-fachrichtung.html): die fünf größten Systeme in jeder der 23 KBV-Arztgruppen, von Allgemeinmedizinern, Kinderärzten, Frauenärzten und Augenärzten bis Radiologen, Ende 2025, mit Veränderung zum Vorquartal. Alle 460 Werte als CSV: [pvs-fachgruppen-2025.csv](${url}/tabellen/pvs-fachgruppen-2025.csv).
 - [Über das Projekt](${url}/ueber-das-projekt.html): wer hinter der Seite steht, welcher Interessenkonflikt besteht, wie die Zahlen entstehen und wie Fehler korrigiert werden.
 - [Woher die Zahlen kommen](${url}/artikel/datenherkunft.html): Quelle, Zeitraum, Annahmen und Prüfdatum für jeden Datensatz dieser Seite.
 - [Begriffe der Praxis-IT](${url}/artikel/begriffe-praxis-it.html): was PVS, KBV-Prüfnummer, Arztgruppe, KVDT, LDT, KIM, eArztbrief, eAU, E-Rezept, ePA, Telematikinfrastruktur, MVZ, Berufsausübungsgemeinschaft und Bundesarztregister bedeuten, jeweils mit Quelle und Zahl.
@@ -130,7 +132,7 @@ Thomas Freimoser ist kein Arzt und keine statistische Behörde. Diese Seite wert
     text: 'Zeitreihen mit Jahr und Quelle – als animierte Grafik.',
     farben: { grund: '#14213d', akzent: '#2a9d8f', hell: '#9fd8cf', text: '#dbe4f0' },
   },
-  llmsVollSeiten: ['artikel/praxisverwaltungssysteme-deutschland.html', 'artikel/begriffe-praxis-it.html'],
+  llmsVollSeiten: ['artikel/praxisverwaltungssysteme-deutschland.html', 'artikel/praxissoftware-fachrichtung.html', 'artikel/begriffe-praxis-it.html'],
   // Wie die Schwesterseite: die Tabellen dieser Seite unter CC BY 4.0, die Rechte an den Ursprungsdaten bleiben bei den
   // Quellen. Erklärt in der Datenherkunft, Abschnitt „Nutzung der Daten“ (#nutzung). Festgelegt vom Nutzer 25.11.2026.
   datenLizenz: 'https://creativecommons.org/licenses/by/4.0/',
