@@ -10,6 +10,8 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
   `scripts/indexnow.mjs` meldet nach jedem Deploy die Seiten mit lastmod der letzten 3 Tage an Bing (Index hinter
   ChatGPT-Suche und Copilot), Yandex, Seznam, Naver (`--alle` für alle). Schritt in beiden Deploy-Workflows,
   Fehler lassen die Seite online.
+- **Kern, betrifft beide Seiten:** `indexnow.mjs` wartet, bis die Live-Sitemap dem Build (`dist/sitemap.xml`)
+  gleicht. Beim Push in einen gh-pages-Zweig baut Pages erst danach; die alte Sitemap hatte keine neuen lastmod.
 - **Betrifft Tiermedizin (Hinweis an den Tiermedizin-Chat):** Die in `docs/VERLINKUNG.md` seit dem 25.11. fällige
   Verlinkung zur Humanmedizin ist gesetzt: Fuß („Schwesterseiten“), Über-Seite „Wo es weitergeht“, llms.txt,
   `sameAs` der Person. Keine FleXChange-Nennung.

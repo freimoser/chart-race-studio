@@ -43,7 +43,15 @@ for (let i = 0; i < 30 && !live; i++) {
 }
 if (!live) { console.log(`Schlüsseldatei ${keyLocation} nicht erreichbar – keine Meldung.`); process.exit(0) }
 
-const sitemap = await holen(`${basis}/sitemap.xml?v=${Date.now()}`)
+// Liegt der eben gebaute Stand vor (dist/sitemap.xml), warten, bis die Live-Sitemap ihm gleicht: Bei einem Push in
+// einen gh-pages-Zweig baut Pages erst danach, und die alte Sitemap hätte keine neuen lastmod (Fehler vom 10.12.2026).
+const gebaut = [fs.existsSync('dist/sitemap.xml') && fs.readFileSync('dist/sitemap.xml', 'utf8')].find((s) => s?.includes(`<loc>${basis}/`)) ?? null
+let sitemap = await holen(`${basis}/sitemap.xml?v=${Date.now()}`)
+for (let i = 0; gebaut && sitemap !== gebaut && i < 30; i++) {
+  await warte(10_000)
+  sitemap = await holen(`${basis}/sitemap.xml?v=${Date.now()}`)
+}
+if (gebaut && sitemap !== gebaut) console.log('Live-Sitemap gleicht nach 5 Minuten noch nicht dem Build – melde den Live-Stand.')
 if (!sitemap) { console.log('Sitemap nicht erreichbar – keine Meldung.'); process.exit(0) }
 const grenze = new Date(Date.now() - TAGE * 864e5).toISOString().slice(0, 10)
 const urls = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]+)<\/lastmod>)?/g)]
