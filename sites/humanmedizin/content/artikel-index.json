@@ -141,5 +141,16 @@
     "geaendert": "2026-12-15",
     "bereit": true,
     "live": true
+  },
+  {
+    "post": 14,
+    "slug": "praxisbarometer-digitalisierung-arztpraxen",
+    "titel": "PraxisBarometer Digitalisierung 2026: Zahlen zu Arztpraxen",
+    "beschreibung": "PraxisBarometer 2026: 51,4 Prozent der Praxen kommunizieren untereinander überwiegend digital, mit Krankenhäusern 14,0 Prozent.",
+    "frage": "Was zeigt das PraxisBarometer Digitalisierung 2026?",
+    "stand": "2026-12-15",
+    "geaendert": "2026-12-15",
+    "bereit": true,
+    "live": true
   }
 ]

@@ -28,7 +28,7 @@ Der Weg zwischen den Praxen ist inzwischen überwiegend digital, der zum Kranken
 
 ::grafik kommunikation-digital line
 
-Die Prozentwerte sind die Summe der beiden Antworten „(nahezu) komplett“ und „mehrheitlich digitalisiert“. Für 2020 gibt es keinen verlässlichen Wert; die Grafik verbindet 2019 und 2021 linear.
+Die Prozentwerte sind die Summe der beiden Antworten „(nahezu) komplett“ und „mehrheitlich digitalisiert“. Für 2020 gibt es keinen verlässlichen Wert; die Grafik verbindet 2019 und 2021 linear. Alle Ergebnisse der Befragung 2026 stehen in [PraxisBarometer Digitalisierung 2026](praxisbarometer-digitalisierung-arztpraxen.html).
 
 Für Schnittstellenanbieter heißt das: Der Transport über KIM ist in der Breite angekommen. Offen ist vor allem, was mit dem Brief beim Empfänger passiert – ob er als strukturiertes Dokument in die Akte kommt oder als PDF-Anhang.
 

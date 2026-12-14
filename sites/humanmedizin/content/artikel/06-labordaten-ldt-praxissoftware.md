@@ -52,4 +52,4 @@ Einen zertifizierten LDT-Auftrag-Export hat kein ärztliches Praxissystem. Digit
 
 ### Wie viele Arztpraxen empfangen Labordaten digital?
 
-Laut PraxisBarometer Digitalisierung 2026 79 Prozent der Arztpraxen (2025: 80 Prozent); 50 Prozent senden Labordaten digital (2025: 39 Prozent).
+Laut PraxisBarometer Digitalisierung 2026 79 Prozent der Arztpraxen (2025: 80 Prozent); 50 Prozent senden Labordaten digital (2025: 39 Prozent). Die übrigen Ergebnisse der Befragung stehen in [PraxisBarometer Digitalisierung 2026](praxisbarometer-digitalisierung-arztpraxen.html).

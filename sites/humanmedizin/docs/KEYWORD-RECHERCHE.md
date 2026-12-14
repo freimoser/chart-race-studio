@@ -17,6 +17,8 @@ Vorschläge zeigen, wonach gesucht wird, nicht wie oft. Suchvolumen fehlt (Searc
 | mvz anzahl | deutschland, deutschland 2024 | Post 8, Startseiten-FAQ |
 | sap is-h | nachfolger | Post 9 |
 | medistar, tomedo, t2med, turbomed, medatixx, medical office | überwiegend Navigation (Hotline, Login, Update, Download, Handbuch, Kosten) | nicht unser Suchzweck; Herstellernamen nur in Marktzahlen |
+| praxisbarometer (15.12.2026) | 2026, digitalisierung kbv, 2025, digitalisierung 2024, iges praxisbarometer | Post 14 (neu) |
+| digitalisierung arztpraxen (15.12.2026) | deutschland, förderung | Post 14; Förderung nicht unser Thema |
 | laborarzt | Laborpraxen nach Ort, Gehalt, Stellen | kein Ziel; Post 11 zielt auf die Berufsfrage |
 
 ## Folgerungen

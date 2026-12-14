@@ -409,7 +409,7 @@ for (const r of leseCsv(path.join(RAW, 'medizinstudium.csv'))) merke(Number(r.we
 for (const r of leseCsv(path.join(RAW, 'terminservicestellen.csv'))) merke(Number(r.wert))
 for (const r of leseCsv(path.join(RAW, 'erezept-quote.csv'))) merke(Number(r.wert))
 for (const r of leseCsv(path.join(RAW, 'praxis-kommunikation.csv'))) merke(Number(r.wert))
-for (const n of [51.4, 14, 41.2, 12.3, 6.2, 1.3, 8.1, 3.3, 1.6, 33.3, 42.4, 55, 63]) merke(n) // kommunikation-digital: Summen, 2020 gerechnet, DigitalRadar-Score
+for (const n of [51.4, 14, 41.2, 12.3, 6.2, 1.3, 8.1, 3.3, 1.6, 33.3, 42.4, 55, 63, 16, 9.5, 91, 71, 79, 50, 81, 87, 57, 83, 48, 30, 13, 12, 89, 40, 29, 21, 85, 20, 47, 97.7, 2282, 1719, 4.7, 10.5, 7]) merke(n) // kommunikation-digital: Summen, 2020 gerechnet, DigitalRadar-Score
 for (const r of leseCsv(path.join(RAW, 'weiterbildung-foerderung.csv'))) merke(Number(r.wert))
 merke(10841); merke(6130) // Ländersumme 2024, VZÄ 2024 gerundet
 for (const r of leseCsv(path.join(RAW, 'apotheken.csv'))) merke(Number(r.wert))

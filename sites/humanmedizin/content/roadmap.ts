@@ -142,4 +142,13 @@ export const POSTS: RoadmapPost[] = [
     dataNote: 'Datensätze pvs-augenaerzte (Line Race, 4 Linien), pvs-kinderaerzte, pvs-orthopaeden, pvs-frauenaerzte (Bar Race, je 8 Arztsysteme ohne Krankenhaussysteme), pvs-hautaerzte, pvs-urologen, pvs-nervenaerzte (Line Race, je 4 Systeme), pvs-internisten (Bar Race, 8 Systeme) aus data/raw/pvs-kbv-fachaerzte.csv: archivierte KBV-Berichte je Arztgruppe (Webarchiv, Datenstände 31.12.2020 bis 31.03.2025) und aktuelle Berichte (31.12.2025), 1.380 Werte, erhoben 15.12.2026. Gegenprobe: Q4 und Q3/2025 gleich dem Bericht „TOP 20 je Fachgruppe“ (280 von 280). 2022 und 2023 linear gerechnet (Augenärzte nur 2022), markieren. T2med fehlt bei Hautärzten und Urologen (Ende 2020 nicht in den Top 20). Frauenärzte ab Ende 2021 (Ende 2020 nicht archiviert). HNO-Ärzte (Ende 2024 nicht archiviert) vorerst nicht; Nervenärzte mit Lücke Q1/2022 bis Q4/2024 (linear). Keine Bewertung, keine Kaufempfehlung.',
     refs: [12, 1, 4],
   },
+  {
+    nr: 14, arc: 'vernetzung', status: 'geplant', vorabOnline: true,
+    title: 'Digital unter Praxen, auf Papier mit Kliniken',
+    hook: '2018 kommunizierten 6,2 Prozent der Praxen überwiegend digital mit anderen Praxen, 2026 sind es 51,4 Prozent. Mit Krankenhäusern sind es 14,0 Prozent – obwohl die Kliniken selbst deutlich digitaler geworden sind.',
+    figures: ['Praxen untereinander überwiegend digital: 6,2 (2018) → 41,2 (2025) → 51,4 Prozent (2026)', 'Mit Krankenhäusern: 1,3 → 12,3 → 14,0 Prozent; 63,0 Prozent überwiegend auf Papier (Arztpraxen allein: 16 Prozent digital)', 'Arztbrief digital empfangen 91, versendet 71 Prozent; Labordaten 79 und 50 Prozent (Arztpraxen, 2026)', 'KIM 81 Prozent der Arztpraxen, ePA 83 Prozent, KI 48 Prozent; TI-Störungen mit Folgen bei 89 Prozent der Praxen', 'DigitalRadar Krankenhaus: 33,3 (2021) → 55,0 Punkte (2026)'],
+    sampleId: 'kommunikation-digital', chart: 'line', dataStatus: 'belegt',
+    dataNote: 'Datensatz kommunikation-digital (KBV-Gesundheitsdaten I.1.7.2): Summe aus „(nahezu) komplett“ und „mehrheitlich digitalisiert“, gerechnet; 2020 linear (KBV zeigt für beide Gruppen identische Werte, IGES lässt das Jahr aus) – im Post markieren. Grundgesamtheit alle Praxen inkl. Psychotherapie; der Kurzbericht nennt für Arztpraxen 16 Prozent. Suchbegriffe gemessen 15.12.2026 (KEYWORD-RECHERCHE.md).',
+    refs: [7, 6, 1],
+  },
 ]
