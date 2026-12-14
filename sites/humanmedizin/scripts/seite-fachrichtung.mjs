@@ -38,8 +38,8 @@ const GRUPPEN = {
   'Chirurgen': { id: 'chirurgie', fach: 'Chirurgie' },
   'Augenärzte': { id: 'augenheilkunde', fach: 'Augenheilkunde', grafik: 'pvs-augenaerzte', artikel: 'praxissoftware-fachaerzte' },
   'HNO-Ärzte': { id: 'hno', fach: 'Hals-Nasen-Ohren-Heilkunde' },
-  'Hautärzte': { id: 'dermatologie', fach: 'Dermatologie' },
-  'Urologen': { id: 'urologie', fach: 'Urologie' },
+  'Hautärzte': { id: 'dermatologie', fach: 'Dermatologie', grafik: 'pvs-hautaerzte', linien: ['280', '457', '112', '462'], artikel: 'praxissoftware-fachaerzte' },
+  'Urologen': { id: 'urologie', fach: 'Urologie', grafik: 'pvs-urologen', linien: ['280', '112', '457', '462'], artikel: 'praxissoftware-fachaerzte' },
   'Praktiker': { id: 'praktische-aerzte', fach: 'Praktische Ärzte', hinweis: 'Praktische Ärzte ohne Facharztbezeichnung, eine kleiner werdende Gruppe.' },
   'Anästhesisten': { id: 'anaesthesie', fach: 'Anästhesiologie' },
   'Radiologen': { id: 'radiologie', fach: 'Radiologie' },
@@ -64,7 +64,7 @@ const art = (s) => (KRANKENHAUS.test(s) ? ' <span class="meta">(Krankenhaus)</sp
 
 const gruppen = Object.entries(GRUPPEN).map(([kbv, g]) => {
   const rs = ZEILEN.filter((r) => r.fachgruppe === kbv)
-    .map((r) => ({ system: r.system, anbieter: r.anbieter, n: Number(r.installationen), v: Number(r.installationen_vorquartal) }))
+    .map((r) => ({ kbvId: r.kbv_id, system: r.system, anbieter: r.anbieter, n: Number(r.installationen), v: Number(r.installationen_vorquartal) }))
     .sort((a, b) => b.n - a.n || a.system.localeCompare(b.system))
   if (rs.length !== 20) throw new Error(`${kbv}: ${rs.length} statt 20 Systeme`)
   const summe = rs.reduce((s, r) => s + r.n, 0)
@@ -91,12 +91,12 @@ const satz = (g) => {
 }
 const zeigen = (g) => (g.summe >= 1000 ? 5 : 3)
 // Verlauf als Grafik, wo es eine Zeitreihe gibt (Datensätze aus build-samples.mjs, Standbilder aus grafik-standbilder.mjs).
-// Der Alternativtext nennt die vier größten Arztsysteme Ende 2025, wie die Grafik (ohne Krankenhaussysteme).
+// Der Alternativtext nennt die vier größten Arztsysteme Ende 2025 (ohne Krankenhaussysteme) bzw. die Linien der Grafik.
 const grafik = (g) => {
   if (!g.grafik) return ''
   for (const f of ['169', '45']) if (!fs.existsSync(path.join(H, 'public/grafik-bild', `${g.grafik}-${f}.webp`))) throw new Error(`Standbild ${g.grafik}-${f}.webp fehlt`)
   const titel = `Praxissoftware der ${g.name}, ${g.seit ?? 2020} bis 2025`
-  const alt = esc(`Grafik: ${titel}. Stand 2025: ${g.rs.filter((r) => !KRANKENHAUS.test(r.system)).slice(0, 4).map((r) => `${r.system} ${de(r.n)}`).join(', ')} Installationen`)
+  const alt = esc(`Grafik: ${titel}. Stand 2025: ${(g.linien ? g.linien.map((k) => g.rs.find((r) => r.kbvId === k)) : g.rs.filter((r) => !KRANKENHAUS.test(r.system)).slice(0, 4)).map((r) => `${r.system} ${de(r.n)}`).join(', ')} Installationen`)
   return `
         <figure class="grafik">
           <div class="grafik-rahmen"><img class="standbild breit" src="../grafik-bild/${g.grafik}-169.webp" alt="${alt}" width="1056" height="594" loading="lazy" decoding="async" /><img class="standbild schmal" src="../grafik-bild/${g.grafik}-45.webp" alt="${alt}" width="800" height="1000" loading="lazy" decoding="async" /><iframe data-src="../grafik.html?d=${g.grafik}" title="Animierte Grafik: ${esc(titel)}"></iframe></div>

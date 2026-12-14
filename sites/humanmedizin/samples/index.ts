@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
+import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
 
 /**
  * Beispiel-Datensätze von „Humanmedizin in Zahlen“, alle mit recherchierten Zahlen.
@@ -453,6 +453,44 @@ export const SAMPLES: SampleDataset[] = [
     headers: PVS_AUGEN.headers,
     rows: PVS_AUGEN.rows,
     suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { FIDUS: '#8e44ad', 'CGM MEDISTAR': BLAU, 'IFA-AUGENARZT': '#eda100', DURIA: GRAU } },
+  },
+  {
+    id: 'pvs-hautaerzte',
+    erstellt: '2026-12-15', geprueft: '2026-12-15',
+    category: 'software',
+    title: 'Praxissoftware der Hautärzte',
+    subtitle: 'Installationen in der KBV-Arztgruppe Hautärzte, Jahresende 2020 bis 2025: zwei CGM-Systeme gegen tomedo und medatixx',
+    source: 'Quelle: KBV, Installationsstatistik je Arztgruppe (Hautärzte), Q4/2020–Q4/2025; 2022 und 2023 gerechnet',
+    sourceUrl: 'https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/',
+    unit: 'Installationen',
+    description: 'Bei Hautärzten hat tomedo 2025 CGM TURBOMED überholt und steht auf Platz 2; CGM MEDISTAR führt weiter, hat seit Ende 2020 aber ein Viertel verloren.',
+    dataInfo: [
+      'Gezählt werden Installationen in der KBV-Arztgruppe Hautärzte, also Abrechnungen mit der Prüfnummer eines Systems, nicht Praxen oder Ärzte. Gezeigt sind vier Systeme, die an jedem Stichtag unter den 20 größten der Gruppe stehen: CGM MEDISTAR (Platz 1 Ende 2025, 375), tomedo (Platz 2, 284), CGM TURBOMED (Platz 3, 223) und medatixx (111). Seit Ende 2020: MEDISTAR −24,7 %, TURBOMED −38,7 %, tomedo ×3,3, medatixx ×2,9.',
+      'Gerechnet: Für Ende 2022 und Ende 2023 ist kein Bericht archiviert. Die Werte sind linear zwischen den belegten Quartalen gerechnet (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024); 8 von 24 Werten, mit Methode in data/raw/pvs-gerechnet.json. Ende 2020, 2021, 2024 und 2025 sind belegt (archivierte KBV-Berichte, Fundstelle je Wert in data/raw/pvs-kbv-fachaerzte.csv).',
+      'Wann tomedo vorbeizog, zeigen die Quartale: Ende März 2025 lag CGM TURBOMED mit 247 zu 245 knapp vorn, Ende September 2025 tomedo mit 273 zu 228. T2med (91 Ende 2025) fehlt, weil es Ende 2020 nicht unter den Top 20 der Gruppe stand. Zweitquelle für Ende 2025: der KBV-Bericht „TOP 20 Systeme je Fachgruppe“, gleiche Werte.',
+    ],
+    headers: PVS_HAUT.headers,
+    rows: PVS_HAUT.rows,
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#7fb0ea', tomedo: ORANGE, medatixx: GRUEN } },
+  },
+  {
+    id: 'pvs-urologen',
+    erstellt: '2026-12-15', geprueft: '2026-12-15',
+    category: 'software',
+    title: 'Praxissoftware der Urologen',
+    subtitle: 'Installationen in der KBV-Arztgruppe Urologen, Jahresende 2020 bis 2025: zwei CGM-Systeme gegen tomedo und medatixx',
+    source: 'Quelle: KBV, Installationsstatistik je Arztgruppe (Urologen), Q4/2020–Q4/2025; 2022 und 2023 gerechnet',
+    sourceUrl: 'https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/',
+    unit: 'Installationen',
+    description: 'Bei Urologen hat CGM TURBOMED seit Ende 2020 40 Prozent verloren; tomedo und medatixx haben sich etwa verdreifacht, tomedo liegt nur noch 22 Installationen dahinter.',
+    dataInfo: [
+      'Gezählt werden Installationen in der KBV-Arztgruppe Urologen, also Abrechnungen mit der Prüfnummer eines Systems, nicht Praxen oder Ärzte. Gezeigt sind vier Systeme, die an jedem Stichtag unter den 20 größten der Gruppe stehen. Seit Ende 2020: CGM MEDISTAR 347 → 273 (−21,3 %), CGM TURBOMED 265 → 158 (−40,4 %), tomedo 47 → 136 (×2,9), medatixx 31 → 110 (×3,5). Nicht gezeigt: x.isynet, Ende 2025 mit 179 auf Platz 2 und seit 2020 fast unverändert (196), und das Krankenhaussystem ORBIS (108).',
+      'Gerechnet: Für Ende 2022 und Ende 2023 ist kein Bericht archiviert. Die Werte sind linear zwischen den belegten Quartalen gerechnet (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024); 8 von 24 Werten, mit Methode in data/raw/pvs-gerechnet.json. Ende 2020, 2021, 2024 und 2025 sind belegt (archivierte KBV-Berichte, Fundstelle je Wert in data/raw/pvs-kbv-fachaerzte.csv).',
+      'T2med (91 Ende 2025) fehlt, weil es Ende 2020 nicht unter den Top 20 der Gruppe stand. Zweitquelle für Ende 2025: der KBV-Bericht „TOP 20 Systeme je Fachgruppe“, gleiche Werte.',
+    ],
+    headers: PVS_URO.headers,
+    rows: PVS_URO.rows,
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#7fb0ea', tomedo: ORANGE, medatixx: GRUEN } },
   },
   {
     id: 'pvs-saldo',

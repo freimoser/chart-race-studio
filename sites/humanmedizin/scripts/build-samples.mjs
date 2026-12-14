@@ -389,7 +389,14 @@ const OR_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Orthopäden', 'pvs-
 // Augenärzte als Linien: die vier größten Systeme Ende 2025; FIDUS überholt CGM MEDISTAR erst im letzten Quartal.
 const AU_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Augenärzte', 'pvs-augenaerzte',
   [['403', 'FIDUS'], ['280', 'CGM MEDISTAR'], ['400', 'IFA-AUGENARZT'], ['086', 'DURIA']], 2020, 2025)
+// Hautärzte und Urologen als Linien: CGM MEDISTAR und CGM TURBOMED gegen tomedo und medatixx, die vier, die an jedem
+// Stichtag unter den Top 20 stehen und die Verschiebung zeigen (T2med stand Ende 2020 nicht in den Top 20).
+const HA_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Hautärzte', 'pvs-hautaerzte',
+  [['280', 'CGM MEDISTAR'], ['457', 'tomedo'], ['112', 'CGM TURBOMED'], ['462', 'medatixx']], 2020, 2025)
+const UR_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Urologen', 'pvs-urologen',
+  [['280', 'CGM MEDISTAR'], ['112', 'CGM TURBOMED'], ['457', 'tomedo'], ['462', 'medatixx']], 2020, 2025)
 const PVS_FRAUEN = FA_REIHE.tabelle, PVS_KINDER = KI_REIHE.tabelle, PVS_ORTHO = OR_REIHE.tabelle, PVS_AUGEN = AU_REIHE.tabelle
+const PVS_HAUT = HA_REIHE.tabelle, PVS_URO = UR_REIHE.tabelle
 
 // ---------- Frauenanteil nach Fachgruppe (KBV-Gesundheitsdaten, Bundesarztregister), 2016–2025 ----------
 // Alle Werte belegt, auf 0,1 Prozent gerundet (die KBV liefert für 2025 drei Nachkommastellen).
@@ -667,7 +674,7 @@ const GESAMT_1991 = Object.fromEntries(Object.entries(GESAMT).map(([j, v]) => [j
 // ---------- Ausgabe ----------
 const emit = (name, w) => `export const ${name} = {\n  headers: ${JSON.stringify(w.headers)},\n  rows: [\n${w.rows.map((r) => '    [' + r.map(lit).join(', ') + '],').join('\n')}\n  ],\n}\n`
 fs.writeFileSync('sites/humanmedizin/samples/data.ts', `// Automatisch erzeugt von sites/humanmedizin/scripts/build-samples.mjs aus sites/humanmedizin/data/raw/ – nicht von Hand editieren.\n/* eslint-disable */\n` +
-  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('PVS_FRAUEN', PVS_FRAUEN), emit('PVS_KINDER', PVS_KINDER), emit('PVS_ORTHO', PVS_ORTHO), emit('PVS_AUGEN', PVS_AUGEN), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
+  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('PVS_FRAUEN', PVS_FRAUEN), emit('PVS_KINDER', PVS_KINDER), emit('PVS_ORTHO', PVS_ORTHO), emit('PVS_AUGEN', PVS_AUGEN), emit('PVS_HAUT', PVS_HAUT), emit('PVS_URO', PVS_URO), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
 const sortiert = (l) => [...l].sort((a, b) => a.system.localeCompare(b.system) || a.jahr - b.jahr)
 fs.writeFileSync(path.join(RAW, 'pvs-gerechnet.json'), JSON.stringify({
   hinweis: 'Von sites/humanmedizin/scripts/build-samples.mjs erzeugt. Jeder Wert der Datensätze, der nicht direkt aus einem KBV-Bericht (Jahresende) stammt, mit Methode. pvs-hersteller ist die Summe von pvs-installationen und hat dieselben gerechneten Werte. Alles andere ist belegt (pvs-kbv-installationen.csv, pvs-kbv-luecken-1998-2012.csv).',
@@ -683,6 +690,8 @@ fs.writeFileSync(path.join(RAW, 'pvs-gerechnet.json'), JSON.stringify({
   'pvs-kinderaerzte': sortiert(KI_REIHE.gerechnet),
   'pvs-orthopaeden': sortiert(OR_REIHE.gerechnet),
   'pvs-augenaerzte': sortiert(AU_REIHE.gerechnet),
+  'pvs-hautaerzte': sortiert(HA_REIHE.gerechnet),
+  'pvs-urologen': sortiert(UR_REIHE.gerechnet),
   'apotheken-filialen': sortiert(apoGerechnet),
   'pvs-installationen-1991': sortiert(frGerechnet),
   gesamtbestand_1991_1997: GESAMT_1991,

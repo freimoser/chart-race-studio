@@ -3017,6 +3017,106 @@
    "methode": "linear zwischen 2022-03-31 (469) und 2023-03-31 (442), KBV-Bericht Arztgruppe Augenärzte"
   }
  ],
+ "pvs-hautaerzte": [
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 450,
+   "methode": "linear zwischen 2022-03-31 (473) und 2023-03-31 (443), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 426,
+   "methode": "linear zwischen 2023-06-30 (433) und 2024-12-31 (413), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 316,
+   "methode": "linear zwischen 2022-03-31 (336) und 2023-03-31 (309), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 284,
+   "methode": "linear zwischen 2023-06-30 (297) und 2024-12-31 (258), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 70,
+   "methode": "linear zwischen 2022-03-31 (58) und 2023-03-31 (74), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 85,
+   "methode": "linear zwischen 2023-06-30 (78) und 2024-12-31 (98), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "tomedo",
+   "wert": 141,
+   "methode": "linear zwischen 2022-03-31 (113) und 2023-03-31 (150), KBV-Bericht Arztgruppe Hautärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "tomedo",
+   "wert": 178,
+   "methode": "linear zwischen 2023-06-30 (158) und 2024-12-31 (218), KBV-Bericht Arztgruppe Hautärzte"
+  }
+ ],
+ "pvs-urologen": [
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 331,
+   "methode": "linear zwischen 2022-03-31 (338) und 2023-03-31 (329), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 318,
+   "methode": "linear zwischen 2023-06-30 (328) und 2024-12-31 (299), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 227,
+   "methode": "linear zwischen 2022-03-31 (240) und 2023-03-31 (223), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 204,
+   "methode": "linear zwischen 2023-06-30 (216) und 2024-12-31 (179), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 60,
+   "methode": "linear zwischen 2022-03-31 (46) und 2023-03-31 (64), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 74,
+   "methode": "linear zwischen 2023-06-30 (68) und 2024-12-31 (85), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2022,
+   "system": "tomedo",
+   "wert": 73,
+   "methode": "linear zwischen 2022-03-31 (63) und 2023-03-31 (76), KBV-Bericht Arztgruppe Urologen"
+  },
+  {
+   "jahr": 2023,
+   "system": "tomedo",
+   "wert": 82,
+   "methode": "linear zwischen 2023-06-30 (76) und 2024-12-31 (94), KBV-Bericht Arztgruppe Urologen"
+  }
+ ],
  "apotheken-filialen": [
   {
    "jahr": 2016,

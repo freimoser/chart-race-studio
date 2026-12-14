@@ -799,3 +799,403 @@ stichtag,fachgruppe,kbv_id,system,installationen,quelle_url
 2025-12-31,Orthopäden,208,NEXUS / KIS NEXUS AG,42,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Orthopaeden.pdf
 2025-12-31,Orthopäden,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,37,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Orthopaeden.pdf
 2025-12-31,Orthopäden,488,ETERNO Cloud (ehem. inSuite) Doc Cirrus GmbH,33,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Orthopaeden.pdf
+2020-09-30,Hautärzte,280,MEDISTAR,501,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,112,TURBOMED,373,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,203,ALBIS,201,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,216,x.isynet,158,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,243,x.concept,120,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,261,S3-Win,117,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,210,Medical Office,104,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,244,QUINCY WIN,94,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,252,CGM M1 PRO,88,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,457,tomedo,78,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,135,EL - Elaphe Longissima,65,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,266,x.comfort,60,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,254,ORBIS®,46,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,015,MEDYS,43,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,462,medatixx,35,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,023,DATA VITAL,32,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,086,DURIA,31,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,343,SAP Ambulatory Care Management,27,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,062,EVA,24,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Hautärzte,083,PegaMed,23,https://web.archive.org/web/20220122024923/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,280,MEDISTAR,498,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,112,TURBOMED,364,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,203,ALBIS,198,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,216,x.isynet,152,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,261,S3-Win,123,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,243,x.concept,119,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,210,Medical Office,105,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,244,QUINCY WIN,94,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,252,CGM M1 PRO,86,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,457,tomedo,86,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,135,EL - Elaphe Longissima,66,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,266,x.comfort,58,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,254,ORBIS®,46,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,015,MEDYS,44,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,462,medatixx,38,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,086,DURIA,31,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,023,DATA VITAL,30,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,343,SAP Ambulatory Care Management,27,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,083,PegaMed,25,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2020-12-31,Hautärzte,062,EVA,24,https://web.archive.org/web/20220122103855/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,280,MEDISTAR,472,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,112,TURBOMED,344,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,203,ALBIS,196,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,216,x.isynet,144,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,261,S3-Win,119,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,243,x.concept,116,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,457,tomedo,108,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,210,Medical Office,108,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,244,QUINCY WIN,91,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,252,CGM M1 PRO,86,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,135,EL - Elaphe Longissima,64,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,266,x.comfort,57,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,462,medatixx,54,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,015,MEDYS,43,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,254,ORBIS®,41,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,498,T2med,32,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,343,SAP Ambulatory Care Management,31,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,086,DURIA,29,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,030,Praxis-Programm,25,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2021-12-31,Hautärzte,083,PegaMed,24,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,280,MEDISTAR,473,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,112,TURBOMED,336,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,203,ALBIS,197,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,216,x.isynet,143,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,261,S3-Win,116,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,457,tomedo,113,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,243,x.concept,113,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,210,Medical Office,107,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,244,QUINCY WIN,89,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,252,CGM M1 PRO,87,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,135,EL - Elaphe Longissima,66,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,462,medatixx,58,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,266,x.comfort,53,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,254,ORBIS®,44,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,015,MEDYS,41,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,498,T2med,34,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,343,SAP Ambulatory Care Management,31,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,086,DURIA,30,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,083,PegaMed,24,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2022-03-31,Hautärzte,030,Praxis-Programm,24,https://web.archive.org/web/20230203103842/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,280,CGM MEDISTAR,443,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,112,TURBOMED,309,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,203,ALBIS,184,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,457,tomedo,150,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,216,x.isynet,133,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,243,x.concept,116,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,210,Medical Office,111,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,111,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,244,QUINCY WIN,86,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,252,CGM M1 PRO,83,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,462,medatixx,74,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,135,EL - Elaphe Longissima,64,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,498,T2med,53,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,266,x.comfort,47,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,254,ORBIS®,39,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,015,MEDYS,38,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,343,SAP Ambulatory Care Management,33,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,086,DURIA,32,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,26,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-03-31,Hautärzte,083,PegaMed,24,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,280,CGM MEDISTAR,433,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,112,TURBOMED,297,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,203,ALBIS,183,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,457,tomedo,158,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,216,x.isynet,131,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,210,Medical Office,116,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,243,x.concept,112,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,110,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,252,CGM M1 PRO,84,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,244,QUINCY WIN,83,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,462,medatixx,78,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,135,EL - Elaphe Longissima,63,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,498,T2med,56,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,266,x.comfort,47,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,015,MEDYS,39,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,254,ORBIS®,36,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,343,SAP Ambulatory Care Management,32,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,086,DURIA,31,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,26,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2023-06-30,Hautärzte,083,PegaMed,25,https://web.archive.org/web/20240626145827/https://www.kbv.de/media/sp/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,280,CGM MEDISTAR BLACK PRO,413,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,112,TURBOMED,258,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,457,tomedo,218,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,203,ALBIS,166,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,210,Medical Office,126,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,216,x.isynet,122,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,102,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,462,medatixx,98,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,243,x.concept,90,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,244,QUINCY WIN,79,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,252,CGM M1 PRO,75,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,498,T2med,72,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,135,EL - Elaphe Longissima,58,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,254,ORBIS®,41,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,266,x.comfort,39,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,015,MEDYS,38,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,086,DURIA,32,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,343,SAP Ambulatory Care Management,31,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,083,PegaMed,25,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2024-12-31,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,25,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,280,CGM MEDISTAR BLACK PRO,398,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,112,TURBOMED,247,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,457,tomedo,245,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,203,ALBIS,158,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,210,Medical Office,126,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,216,x.isynet,123,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,462,medatixx,102,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,100,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,243,x.concept,88,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,498,T2med,80,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,244,QUINCY WIN,77,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,252,CGM M1 PRO,73,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,135,EL - Elaphe Longissima,58,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,254,ORBIS®,42,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,266,x.comfort,37,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,015,MEDYS,37,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,343,SAP Ambulatory Care Management,32,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,086,DURIA,31,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,083,PegaMed,25,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-03-31,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,24,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,280,CGM MEDISTAR BLACK PRO,382,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,457,tomedo,273,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,112,TURBOMED,228,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,203,ALBIS,156,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,210,Medical Office,128,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,216,x.isynet,118,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,462,medatixx,106,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,99,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,498,T2med,88,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,243,x.concept,83,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,244,QUINCY WIN,77,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,252,CGM M1 PRO,69,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,135,EL - Elaphe Longissima,52,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,254,ORBIS®,41,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,015,MEDYS,37,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,266,x.comfort,33,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,086,DURIA,31,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,343,SAP Ambulatory Care Management,31,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,083,PegaMed,25,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-09-30,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,24,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,280,CGM MEDISTAR BLACK PRO,375,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,457,tomedo,284,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,112,TURBOMED,223,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,203,ALBIS,152,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,210,Medical Office,132,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,216,x.isynet,114,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,462,medatixx,111,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,261,S3-Win S3 Praxiscomputer GmbH / Maximilian Flender,99,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,498,T2med,91,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,243,x.concept,80,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,244,QUINCY WIN,75,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,252,CGM M1 PRO,68,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,135,EL - Elaphe Longissima,52,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,254,ORBIS®,43,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,015,MEDYS,36,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,086,DURIA,32,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,343,SAP Ambulatory Care Management,31,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,266,x.comfort,31,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,083,PegaMed,25,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2025-12-31,Hautärzte,030,Praxis-Programm MediSoftware Computersysteme für Ärzte,24,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Hautaerzte.pdf
+2020-09-30,Urologen,280,MEDISTAR,348,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,112,TURBOMED,265,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,216,x.isynet,195,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,243,x.concept,135,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,254,ORBIS®,114,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,203,ALBIS,108,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,210,Medical Office,94,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,244,QUINCY WIN,94,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,252,CGM M1 PRO,80,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,266,x.comfort,59,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,226,CGM MEDICO,44,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,457,tomedo,43,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,343,SAP Ambulatory Care Management,41,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,314,IMedOne,41,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,135,EL - Elaphe Longissima,33,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,136,InterARZT,33,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,015,MEDYS,30,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,462,medatixx,28,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,086,DURIA,28,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-09-30,Urologen,023,DATA VITAL,23,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,280,MEDISTAR,347,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,112,TURBOMED,265,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,216,x.isynet,196,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,243,x.concept,135,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,254,ORBIS®,110,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,203,ALBIS,103,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,210,Medical Office,97,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,244,QUINCY WIN,94,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,252,CGM M1 PRO,81,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,266,x.comfort,60,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,457,tomedo,47,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,226,CGM MEDICO,44,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,343,SAP Ambulatory Care Management,42,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,314,IMedOne,39,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,135,EL - Elaphe Longissima,33,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,136,InterARZT,31,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,462,medatixx,31,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,015,MEDYS,30,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,086,DURIA,28,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2020-12-31,Urologen,023,DATA VITAL,24,https://web.archive.org/web/20220122024627/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,280,MEDISTAR,338,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,112,TURBOMED,244,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,216,x.isynet,197,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,243,x.concept,131,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,254,ORBIS®,117,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,210,Medical Office,111,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,203,ALBIS,102,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,244,QUINCY WIN,92,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,252,CGM M1 PRO,82,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,457,tomedo,58,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,266,x.comfort,58,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,343,SAP Ambulatory Care Management,45,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,226,CGM MEDICO,43,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,462,medatixx,40,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,314,IMedOne,38,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,135,EL - Elaphe Longissima,35,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,136,InterARZT,33,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,498,T2med,30,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,086,DURIA,30,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2021-12-31,Urologen,015,MEDYS,29,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,280,MEDISTAR,338,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,112,TURBOMED,240,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,216,x.isynet,192,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,243,x.concept,128,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,254,ORBIS®,120,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,210,Medical Office,106,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,203,ALBIS,101,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,244,QUINCY WIN,91,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,252,CGM M1 PRO,81,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,457,tomedo,63,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,266,x.comfort,58,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,343,SAP Ambulatory Care Management,46,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,462,medatixx,46,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,226,CGM MEDICO,42,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,314,IMedOne,37,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,135,EL - Elaphe Longissima,35,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,136,InterARZT,33,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,498,T2med,31,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,086,DURIA,29,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2022-03-31,Urologen,015,MEDYS,26,https://web.archive.org/web/20230203100847/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,280,CGM MEDISTAR,329,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,112,TURBOMED,223,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,216,x.isynet,190,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,254,ORBIS®,125,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,243,x.concept,115,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,210,Medical Office,112,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,244,QUINCY WIN,92,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,203,ALBIS,92,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,252,CGM M1 PRO,82,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,457,tomedo,76,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,462,medatixx,64,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,266,x.comfort,52,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,498,T2med,45,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,343,SAP Ambulatory Care Management,44,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,226,CGM MEDICO,40,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,135,EL - Elaphe Longissima,36,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,314,IMedOne,35,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,136,InterARZT InterData Praxiscomputer GmbH,30,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,086,DURIA,28,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-03-31,Urologen,015,MEDYS,25,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,280,CGM MEDISTAR,328,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,112,TURBOMED,216,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,216,x.isynet,187,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,254,ORBIS®,127,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,243,x.concept,117,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,210,Medical Office,115,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,244,QUINCY WIN,92,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,203,ALBIS,92,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,252,CGM M1 PRO,82,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,457,tomedo,76,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,462,medatixx,68,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,498,T2med,52,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,266,x.comfort,50,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,226,CGM MEDICO,43,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,343,SAP Ambulatory Care Management,41,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,135,EL - Elaphe Longissima,36,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,136,InterARZT InterData Praxiscomputer GmbH,34,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,314,IMedOne,33,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,086,DURIA,28,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2023-06-30,Urologen,015,MEDYS,25,https://web.archive.org/web/20240627032119/https://www.kbv.de/media/sp/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,280,CGM MEDISTAR BLACK PRO,299,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,112,TURBOMED,179,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,216,x.isynet,177,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,210,Medical Office,122,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,254,ORBIS®,117,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,243,x.concept,108,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,457,tomedo,94,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,203,ALBIS,93,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,244,QUINCY WIN,88,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,462,medatixx,85,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,498,T2med,78,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,252,CGM M1 PRO,73,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,266,x.comfort,44,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,226,CGM MEDICO,43,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,343,SAP Ambulatory Care Management,41,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,135,EL - Elaphe Longissima,36,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,314,IMedOne,35,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,136,InterARZT InterData Praxiscomputer GmbH,34,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,086,DURIA,28,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2024-12-31,Urologen,015,MEDYS,22,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,280,CGM MEDISTAR BLACK PRO,294,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,216,x.isynet,179,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,112,TURBOMED,177,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,210,Medical Office,121,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,254,ORBIS®,117,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,243,x.concept,103,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,457,tomedo,103,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,462,medatixx,90,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,244,QUINCY WIN,87,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,203,ALBIS,87,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,498,T2med,84,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,252,CGM M1 PRO,69,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,226,CGM MEDICO,43,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,266,x.comfort,42,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,343,SAP Ambulatory Care Management,42,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,135,EL - Elaphe Longissima,34,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,314,IMedOne,34,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,136,InterARZT InterData Praxiscomputer GmbH,33,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,086,DURIA,28,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-03-31,Urologen,015,MEDYS,22,https://web.archive.org/web/20260324143850/https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,280,CGM MEDISTAR BLACK PRO,271,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,216,x.isynet,183,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,112,TURBOMED,164,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,210,Medical Office,130,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,457,tomedo,126,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,254,ORBIS®,112,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,243,x.concept,102,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,462,medatixx,100,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,498,T2med,87,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,203,ALBIS,86,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,244,QUINCY WIN,84,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,252,CGM M1 PRO,68,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,226,CGM MEDICO,45,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,266,x.comfort,43,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,343,SAP Ambulatory Care Management,35,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,135,EL - Elaphe Longissima,34,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,136,InterARZT InterData Praxiscomputer GmbH,34,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,314,IMedOne,28,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,086,DURIA,28,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-09-30,Urologen,208,NEXUS / KIS NEXUS AG,19,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,280,CGM MEDISTAR BLACK PRO,273,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,216,x.isynet,179,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,112,TURBOMED,158,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,457,tomedo,136,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,210,Medical Office,125,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,462,medatixx,110,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,254,ORBIS®,108,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,243,x.concept,98,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,498,T2med,91,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,244,QUINCY WIN,85,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,203,ALBIS,80,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,252,CGM M1 PRO,64,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,226,CGM MEDICO,46,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,266,x.comfort,39,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,343,SAP Ambulatory Care Management,37,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,135,EL - Elaphe Longissima,33,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,136,InterARZT InterData Praxiscomputer GmbH,32,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,314,IMedOne,29,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,086,DURIA,28,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf
+2025-12-31,Urologen,208,NEXUS / KIS NEXUS AG,19,https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/Arztgruppe_Urologen.pdf

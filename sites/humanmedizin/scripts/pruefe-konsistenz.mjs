@@ -280,7 +280,7 @@ const ERWARTET = {
   const dh = fs.readFileSync(`${H}/seiten/artikel/datenherkunft.html`, 'utf8')
   const ids = [...fs.readFileSync(`${H}/samples/index.ts`, 'utf8').matchAll(/^    id: '([a-z0-9-]+)'/gm)].map((m) => m[1])
   for (const id of ids) if (!dh.includes(`id="${id}"`)) fehler.push(`Datenherkunft: Abschnitt für Datensatz „${id}“ fehlt`)
-  for (const [id, T] of [['pvs-psychotherapie', D.PVS_PSYCHO], ['pvs-aufsteiger', D.PVS_AUFSTEIGER], ['pvs-kis', D.PVS_KIS], ['pvs-allgemeinmediziner', D.PVS_ALLGEMEIN], ['pvs-internisten', D.PVS_INTERNISTEN], ['pvs-frauenaerzte', D.PVS_FRAUEN], ['pvs-kinderaerzte', D.PVS_KINDER], ['pvs-orthopaeden', D.PVS_ORTHO], ['pvs-augenaerzte', D.PVS_AUGEN]]) {
+  for (const [id, T] of [['pvs-psychotherapie', D.PVS_PSYCHO], ['pvs-aufsteiger', D.PVS_AUFSTEIGER], ['pvs-kis', D.PVS_KIS], ['pvs-allgemeinmediziner', D.PVS_ALLGEMEIN], ['pvs-internisten', D.PVS_INTERNISTEN], ['pvs-frauenaerzte', D.PVS_FRAUEN], ['pvs-kinderaerzte', D.PVS_KINDER], ['pvs-orthopaeden', D.PVS_ORTHO], ['pvs-augenaerzte', D.PVS_AUGEN], ['pvs-hautaerzte', D.PVS_HAUT], ['pvs-urologen', D.PVS_URO]]) {
     const t = `${GERECHNET[id].length} von ${(T.headers.length - 1) * T.rows.length} Werten`
     if (!dh.includes(t)) fehler.push(`Datenherkunft: „${t}“ (${id}) steht nicht im Text`)
   }

@@ -593,6 +593,30 @@ export const PVS_AUGEN = {
   ],
 }
 
+export const PVS_HAUT = {
+  headers: ["Jahr","CGM MEDISTAR","tomedo","CGM TURBOMED","medatixx"],
+  rows: [
+    ["2020", 498, 86, 364, 38],
+    ["2021", 472, 108, 344, 54],
+    ["2022", 450, 141, 316, 70],
+    ["2023", 426, 178, 284, 85],
+    ["2024", 413, 218, 258, 98],
+    ["2025", 375, 284, 223, 111],
+  ],
+}
+
+export const PVS_URO = {
+  headers: ["Jahr","CGM MEDISTAR","CGM TURBOMED","tomedo","medatixx"],
+  rows: [
+    ["2020", 347, 265, 47, 31],
+    ["2021", 338, 244, 58, 40],
+    ["2022", 331, 227, 73, 60],
+    ["2023", 318, 204, 82, 74],
+    ["2024", 299, 179, 94, 85],
+    ["2025", 273, 158, 136, 110],
+  ],
+}
+
 export const MVZ_TYPEN = {
   headers: ["Jahr","Nur Angestellte","Gemischt","Nur Vertragsärzte"],
   rows: [
