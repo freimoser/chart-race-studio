@@ -3117,6 +3117,56 @@
    "methode": "linear zwischen 2023-06-30 (76) und 2024-12-31 (94), KBV-Bericht Arztgruppe Urologen"
   }
  ],
+ "pvs-nervenaerzte": [
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 386,
+   "methode": "linear zwischen 2022-03-31 (400) und 2024-12-31 (350), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 368,
+   "methode": "linear zwischen 2022-03-31 (400) und 2024-12-31 (350), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 495,
+   "methode": "linear zwischen 2022-03-31 (526) und 2024-12-31 (411), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 453,
+   "methode": "linear zwischen 2022-03-31 (526) und 2024-12-31 (411), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 179,
+   "methode": "linear zwischen 2022-03-31 (147) und 2024-12-31 (263), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 221,
+   "methode": "linear zwischen 2022-03-31 (147) und 2024-12-31 (263), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.isynet",
+   "wert": 395,
+   "methode": "linear zwischen 2022-03-31 (405) und 2024-12-31 (369), KBV-Bericht Arztgruppe Nervenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.isynet",
+   "wert": 382,
+   "methode": "linear zwischen 2022-03-31 (405) und 2024-12-31 (369), KBV-Bericht Arztgruppe Nervenärzte"
+  }
+ ],
  "apotheken-filialen": [
   {
    "jahr": 2016,

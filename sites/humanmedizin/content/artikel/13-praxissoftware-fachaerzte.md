@@ -4,7 +4,7 @@ slug: praxissoftware-fachaerzte
 titel: Praxissoftware bei Fachärzten: Kinder-, Frauen-, Augenärzte
 beschreibung: Welche Praxissoftware Frauen-, Kinder-, Augen-, Hautärzte, Orthopäden und Urologen nutzen und wie sie sich seit 2020 verschiebt, laut KBV.
 frage: Welche Praxissoftware nutzen Fachärzte?
-suchbegriffe: praxissoftware kinderarzt, praxissoftware augenarzt, praxissoftware frauenarzt, praxissoftware gynäkologie, praxissoftware orthopädie, praxissoftware hautarzt, praxissoftware dermatologie, praxissoftware urologie, pvs facharzt, fidus augenarzt
+suchbegriffe: praxissoftware kinderarzt, praxissoftware augenarzt, praxissoftware frauenarzt, praxissoftware gynäkologie, praxissoftware orthopädie, praxissoftware hautarzt, praxissoftware dermatologie, praxissoftware urologie, praxissoftware neurologie, praxissoftware psychiatrie, pvs facharzt, fidus augenarzt
 stand: 2026-12-15
 bereit: ja
 ---
@@ -55,6 +55,10 @@ In beiden Gruppen verlieren die zwei großen CGM-Systeme, und tomedo und medatix
 
 ::grafik pvs-urologen
 
+Ähnlich bei den Nervenärzten, zu denen die KBV auch Neurologen und Psychiater zählt: CGM TURBOMED verlor seit Ende 2020 ein Drittel (572 auf 376), medatixx wuchs von 94 auf 307. Die vier größten Systeme liegen Ende 2025 nur noch 69 Installationen auseinander. Für diese Gruppe ist zwischen Ende März 2022 und Ende 2024 kein Bericht archiviert; der Verlauf dazwischen ist gerechnet.
+
+::grafik pvs-nervenaerzte
+
 ## Internisten: Wechsel an der Spitze
 
 Die größte Gruppe nach den Allgemeinmedizinern sind die Internisten; die KBV zählt hausärztlich und fachärztlich tätige zusammen. Ende 2020 führte hier CGM TURBOMED (1.963 Installationen) vor CGM MEDISTAR (1.870). Zwischen Ende März 2022 und Ende März 2023 hat MEDISTAR übernommen, weil TURBOMED schneller verlor: bis Ende 2025 ein Drittel (auf 1.281), MEDISTAR ein Fünftel (auf 1.493). medatixx hat sich verdreifacht (384 auf 1.142), T2med mehr als vervierfacht (206 auf 918). tomedo fehlt in der Grafik, weil es Ende 2020 nicht unter den 20 größten Systemen der Gruppe stand; Ende 2025 waren es 637 Installationen.
@@ -70,11 +74,11 @@ Die größte Gruppe nach den Allgemeinmedizinern sind die Internisten; die KBV z
 
 ## Gerechnet
 
-Für Ende 2022 und Ende 2023 ist kein KBV-Bericht dieser Gruppen archiviert, bei den Augenärzten nur für Ende 2022. Die Werte der Grafiken für diese Jahre sind linear zwischen den nächsten belegten Quartalen gerechnet (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024): je 16 Werte bei Frauenärzten, Kinderärzten und Orthopäden, je 16 bei Internisten, je 8 bei Hautärzten und Urologen (vier Linien), 4 bei Augenärzten. Für die Frauenärzte ist Ende 2020 kein Bericht archiviert, ihre Grafik beginnt Ende 2021. Gerechnet sind außerdem die Herstelleranteile und Veränderungen. Die Werte für Ende 2025 und Ende September 2025 stimmen mit dem zweiten KBV-Bericht „TOP 20 Systeme je Fachgruppe“ überein, alle 240. Methode je Wert in der [Datenherkunft](../artikel/datenherkunft.html).
+Für Ende 2022 und Ende 2023 ist kein KBV-Bericht dieser Gruppen archiviert, bei den Augenärzten nur für Ende 2022. Die Werte der Grafiken für diese Jahre sind linear zwischen den nächsten belegten Quartalen gerechnet (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024): je 16 Werte bei Frauenärzten, Kinderärzten und Orthopäden, je 16 bei Internisten, je 8 bei Haut-, Nervenärzten und Urologen (vier Linien; bei Nervenärzten zwischen 31.03.2022 und 31.12.2024), 4 bei Augenärzten. Für die Frauenärzte ist Ende 2020 kein Bericht archiviert, ihre Grafik beginnt Ende 2021. Gerechnet sind außerdem die Herstelleranteile und Veränderungen. Die Werte für Ende 2025 und Ende September 2025 stimmen mit dem zweiten KBV-Bericht „TOP 20 Systeme je Fachgruppe“ überein, alle 280. Methode je Wert in der [Datenherkunft](../artikel/datenherkunft.html).
 
 ## Quelle und Methode
 
-Kassenärztliche Bundesvereinigung, [Installationsstatistiken je Arztgruppe](https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/) (Arztgruppen Internisten, Frauenärzte, Kinderärzte, Orthopäden, Augenärzte, Hautärzte und Urologen sowie „TOP 20 Systeme je Fachgruppe“, Datenstand 31.12.2025), abgerufen am 15. Dezember 2026; ältere Berichte über das [Webarchiv](https://web.archive.org/web/2022/https://www.kbv.de/media/sp/Arztgruppe_Kinderaerzte.pdf) (Datenstände 31.12.2020 bis 31.03.2025). Alle 23 Arztgruppen mit den fünf größten Systemen stehen in [Praxissoftware nach Fachrichtung](../artikel/praxissoftware-fachrichtung.html), die Allgemeinmediziner in [Praxissoftware der Allgemeinmediziner](praxissoftware-allgemeinmediziner.html), alle Systeme in [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html).
+Kassenärztliche Bundesvereinigung, [Installationsstatistiken je Arztgruppe](https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/) (Arztgruppen Internisten, Frauenärzte, Kinderärzte, Orthopäden, Augenärzte, Hautärzte, Nervenärzte und Urologen sowie „TOP 20 Systeme je Fachgruppe“, Datenstand 31.12.2025), abgerufen am 15. Dezember 2026; ältere Berichte über das [Webarchiv](https://web.archive.org/web/2022/https://www.kbv.de/media/sp/Arztgruppe_Kinderaerzte.pdf) (Datenstände 31.12.2020 bis 31.03.2025). Alle 23 Arztgruppen mit den fünf größten Systemen stehen in [Praxissoftware nach Fachrichtung](../artikel/praxissoftware-fachrichtung.html), die Allgemeinmediziner in [Praxissoftware der Allgemeinmediziner](praxissoftware-allgemeinmediziner.html), alle Systeme in [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html).
 
 ## Häufige Fragen
 
@@ -105,3 +109,7 @@ CGM MEDISTAR (273 Installationen), x.isynet (179), CGM TURBOMED (158), tomedo (1
 ### Welche Praxissoftware nutzen Internisten?
 
 CGM MEDISTAR (1.493 Installationen), x.isynet (1.351), CGM TURBOMED (1.281), medatixx (1.142) und Medical Office (1.053), Ende 2025 laut KBV-Statistik der Arztgruppe Internisten, hausärztlich und fachärztlich tätige zusammen.
+
+### Welche Praxissoftware nutzen Neurologen und Psychiater?
+
+Die KBV zählt sie mit den Nervenärzten. Ende 2025 führen dort CGM TURBOMED (376 Installationen), x.isynet (353), CGM MEDISTAR (332) und medatixx (307), dicht beieinander.

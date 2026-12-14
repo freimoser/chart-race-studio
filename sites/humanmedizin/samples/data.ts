@@ -617,6 +617,18 @@ export const PVS_URO = {
   ],
 }
 
+export const PVS_NERVEN = {
+  headers: ["Jahr","CGM TURBOMED","x.isynet","CGM MEDISTAR","medatixx"],
+  rows: [
+    ["2020", 572, 417, 402, 94],
+    ["2021", 525, 407, 399, 135],
+    ["2022", 495, 395, 386, 179],
+    ["2023", 453, 382, 368, 221],
+    ["2024", 411, 369, 350, 263],
+    ["2025", 376, 353, 332, 307],
+  ],
+}
+
 export const MVZ_TYPEN = {
   headers: ["Jahr","Nur Angestellte","Gemischt","Nur Vertragsärzte"],
   rows: [

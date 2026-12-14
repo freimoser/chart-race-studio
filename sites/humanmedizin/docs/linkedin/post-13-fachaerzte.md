@@ -30,9 +30,9 @@ Für Schnittstellenanbieter: Jede Fachgruppe ist ein eigener Markt. In der Augen
 Was die Zahl nicht sagt: Gezählt werden Installationen, nicht Praxen, und nur die 20 größten Systeme je Gruppe. Wer warum wechselt, steht nicht darin. Die Zahlen zeigen Verbreitung, nicht Qualität.
 
 **Gerechnet / Quellen**
-- Für Ende 2022 und Ende 2023 ist kein KBV-Bericht dieser Gruppen archiviert (Augenärzte: nur Ende 2022). Die Jahreswerte dazwischen sind linear zwischen den nächsten belegten Quartalen gerechnet: 4 von 24 Werten der Augenarzt-Grafik, je 8 bei Hautärzten und Urologen, je 16 bei Kinder-, Frauenärzten und Orthopäden.
+- Für Ende 2022 und Ende 2023 ist kein KBV-Bericht dieser Gruppen archiviert (Augenärzte: nur Ende 2022). Die Jahreswerte dazwischen sind linear zwischen den nächsten belegten Quartalen gerechnet: 4 von 24 Werten der Augenarzt-Grafik, je 8 bei Haut-, Nervenärzten und Urologen, je 16 bei Kinder-, Frauenärzten und Orthopäden.
 - Gerechnet sind außerdem die Herstelleranteile. Krankenhaussysteme (ORBIS, SAP, CGM MEDICO, iMedOne) sind in den Anteilen enthalten, in den Grafiken nicht gezeigt.
-- Quellen überschneiden sich: Für Ende 2025 und Ende September 2025 stimmen die Einzelberichte der Arztgruppen mit dem KBV-Bericht „TOP 20 Systeme je Fachgruppe“ überein, alle 240 Werte.
+- Quellen überschneiden sich: Für Ende 2025 und Ende September 2025 stimmen die Einzelberichte der Arztgruppen mit dem KBV-Bericht „TOP 20 Systeme je Fachgruppe“ überein, alle 280 Werte.
 - Quelle: Kassenärztliche Bundesvereinigung, Installationsstatistiken je Arztgruppe (Datenstand 31.12.2025), ältere Berichte über das Webarchiv (Datenstände 31.12.2020 bis 31.03.2025).
 
 Transparenz: Ich bin Geschäftsführer der FleXChange Medical GmbH, wir verbinden Praxissoftware mit E-Health-Anwendungen.

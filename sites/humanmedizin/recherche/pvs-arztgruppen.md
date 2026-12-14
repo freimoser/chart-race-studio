@@ -68,7 +68,11 @@ nicht erreichbar). Die URL jedes Werts steht in der Spalte `quelle_url`.
   Internisten mit demselben Parser gegen die vorhandene Rohdatei: 160 von 160.
 - Jahresende 2022 und 2023 linear zwischen den Nachbarquartalen (in `pvs-gerechnet.json`).
 
+- Ergänzt 15.12.2026: Hautärzte, Urologen (Stichtage wie oben) und Nervenärzte (31.12.2020, 30.09./31.12.2021,
+  31.03.2022, 31.12.2024, 2025); zusammen 1.380 Werte. Zwei Archivdateien waren abgeschnitten geladen (Hautärzte
+  2024-06-26, HNO 2022-01-22) und mussten neu geholt werden: vor dem Auslesen `pdftotext` auf Fehler prüfen.
+
 ## Offen
 
-- Hautärzte, HNO-Ärzte, Nervenärzte und Urologen: Berichte sind geladen, aber noch nicht ausgewertet (gleicher Weg).
+- HNO-Ärzte: Ende 2024 (Bericht mit Datenstand 31.03.2025) ist nicht archiviert, deshalb noch keine Zeitreihe.
 - Allgemeinmediziner: Line Race 2021–2025 ohne gerechnete Jahre, wenn sich Q4/2022 und Q4/2023 noch finden.

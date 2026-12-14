@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
+import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_NERVEN, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
 
 /**
  * Beispiel-Datensätze von „Humanmedizin in Zahlen“, alle mit recherchierten Zahlen.
@@ -492,6 +492,25 @@ export const SAMPLES: SampleDataset[] = [
     headers: PVS_URO.headers,
     rows: PVS_URO.rows,
     suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#7fb0ea', tomedo: ORANGE, medatixx: GRUEN } },
+  },
+  {
+    id: 'pvs-nervenaerzte',
+    erstellt: '2026-12-15', geprueft: '2026-12-15',
+    category: 'software',
+    title: 'Praxissoftware der Nervenärzte',
+    subtitle: 'Installationen in der KBV-Arztgruppe Nervenärzte (mit Neurologen und Psychiatern), Jahresende 2020 bis 2025',
+    source: 'Quelle: KBV, Installationsstatistik je Arztgruppe (Nervenärzte), Q4/2020–Q4/2025; 2022 und 2023 gerechnet',
+    sourceUrl: 'https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/',
+    unit: 'Installationen',
+    description: 'Bei Nervenärzten, Neurologen und Psychiatern rücken vier Systeme zusammen: CGM TURBOMED verlor seit 2020 ein Drittel, medatixx hat sich mehr als verdreifacht.',
+    dataInfo: [
+      'Gezählt werden Installationen in der KBV-Arztgruppe Nervenärzte, in der die KBV Nervenärzte, Neurologen und Psychiater zusammenfasst, also Abrechnungen mit der Prüfnummer eines Systems, nicht Praxen oder Ärzte. Gezeigt sind die vier größten Systeme Ende 2025, die an jedem Stichtag unter den Top 20 stehen. Seit Ende 2020: CGM TURBOMED 572 → 376 (−34,3 %), x.isynet 417 → 353 (−15,3 %), CGM MEDISTAR 402 → 332 (−17,4 %), medatixx 94 → 307 (×3,3).',
+      'Gerechnet: Für Ende 2022 und Ende 2023 ist kein Bericht dieser Gruppe archiviert, der nächste nach dem 31.03.2022 ist der vom 31.12.2024. Die Werte sind linear zwischen diesen beiden Belegen gerechnet; 8 von 24 Werten, mit Methode in data/raw/pvs-gerechnet.json. Der Verlauf dazwischen ist deshalb geglättet. Ende 2020, 2021, 2024 und 2025 sind belegt (Fundstelle je Wert in data/raw/pvs-kbv-fachaerzte.csv).',
+      'Nicht gezeigt: Medical Office (238), tomedo (219) und T2med (186) Ende 2025; tomedo und T2med standen Ende 2020 nicht unter den Top 20 der Gruppe. Das Psychotherapie-System psyprax (184) steht hier, weil Psychiater auch psychotherapeutisch abrechnen. Zweitquelle für Ende 2025: der KBV-Bericht „TOP 20 Systeme je Fachgruppe“, gleiche Werte.',
+    ],
+    headers: PVS_NERVEN.headers,
+    rows: PVS_NERVEN.rows,
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM TURBOMED': '#7fb0ea', 'x.isynet': '#0e7c5a', 'CGM MEDISTAR': BLAU, medatixx: GRUEN } },
   },
   {
     id: 'pvs-saldo',

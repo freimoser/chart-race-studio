@@ -34,7 +34,7 @@ const GRUPPEN = {
   'Frauenärzte': { id: 'gynaekologie', fach: 'Gynäkologie', grafik: 'pvs-frauenaerzte', seit: 2021, artikel: 'praxissoftware-fachaerzte' },
   'Kinderärzte': { id: 'kinderheilkunde', fach: 'Kinder- und Jugendmedizin', grafik: 'pvs-kinderaerzte', artikel: 'praxissoftware-fachaerzte' },
   'Orthopäden': { id: 'orthopaedie', fach: 'Orthopädie', grafik: 'pvs-orthopaeden', artikel: 'praxissoftware-fachaerzte' },
-  'Nervenärzte': { id: 'neurologie-psychiatrie', fach: 'Neurologie und Psychiatrie', hinweis: 'Die KBV fasst in dieser Gruppe Nervenärzte, Neurologen und Psychiater zusammen.' },
+  'Nervenärzte': { id: 'neurologie-psychiatrie', fach: 'Neurologie und Psychiatrie', grafik: 'pvs-nervenaerzte', artikel: 'praxissoftware-fachaerzte', hinweis: 'Die KBV fasst in dieser Gruppe Nervenärzte, Neurologen und Psychiater zusammen.' },
   'Chirurgen': { id: 'chirurgie', fach: 'Chirurgie' },
   'Augenärzte': { id: 'augenheilkunde', fach: 'Augenheilkunde', grafik: 'pvs-augenaerzte', artikel: 'praxissoftware-fachaerzte' },
   'HNO-Ärzte': { id: 'hno', fach: 'Hals-Nasen-Ohren-Heilkunde' },
