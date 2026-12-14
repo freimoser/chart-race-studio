@@ -475,8 +475,8 @@ const AU_FAELLE = {
 }
 for (const r of AU_FAELLE.rows) if (!(r[1] > 0)) throw new Error(`au-faelle: Wert fehlt ${r}`)
 
-// ---------- E-Rezept-Quote je Fachgruppe, Q1 2024 bis Q1 2026 (KBV aus GAMSI-Daten des GKV-SV) ----------
-// Alle neun Quartale belegt, auf 0,1 Prozentpunkte gerundet (Q4 2025 liefert die KBV mit drei Nachkommastellen).
+// ---------- E-Rezept-Quote je Fachgruppe, Q1 2024 bis Q2 2026 (KBV aus GAMSI-Daten des GKV-SV) ----------
+// Alle zehn Quartale belegt (Q1 2026 am 15.12.2026 von der KBV revidiert, alter Wert in der Rohdatei), auf 0,1 Prozentpunkte gerundet (Q4 2025 liefert die KBV mit drei Nachkommastellen).
 const EQ = csv('erezept-quote.csv')
 const eqQ = [...new Set(EQ.filter((z) => z.reihe === 'erezept_quote_gesamt').map((z) => z.stichtag))].sort()
 const eq = (st, n) => { const x = EQ.find((z) => z.stichtag === st && z.reihe === `erezept_quote_${n}`); return x ? Number(x.wert) : null }
@@ -484,7 +484,7 @@ const EREZEPT_QUOTE = {
   headers: ['Quartal', 'Frauenärzte', 'Hausärzte', 'Fachinternisten', 'Kinderärzte'],
   rows: eqQ.map((st) => { const [j, m] = st.split('-').map(Number); return [`${j}-Q${Math.ceil(m / 3)}`, eq(st, 'frauenaerzte'), eq(st, 'hausaerzte'), eq(st, 'fachinternisten'), eq(st, 'kinderaerzte')] }),
 }
-if (eqQ.length !== 9) throw new Error(`erezept-quote: ${eqQ.length} statt 9 Quartale`)
+if (eqQ.length !== 10) throw new Error(`erezept-quote: ${eqQ.length} statt 10 Quartale`)
 for (const r of EREZEPT_QUOTE.rows) if (r.slice(1).some((v) => !(v > 0 && v < 100))) throw new Error(`erezept-quote: Wert fehlt ${r}`)
 
 // ---------- Geförderte Weiterbildung Allgemeinmedizin je Land, 2015–2024 (KBV aus den Evaluationsberichten § 75a SGB V) ----------

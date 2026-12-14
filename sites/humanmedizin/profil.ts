@@ -127,7 +127,7 @@ Thomas Freimoser ist kein Arzt und keine statistische Behörde. Diese Seite wert
 - Krankenhausinformationssysteme (ORBIS, SAP, CGM MEDICO, iMedOne) stehen mit in der KBV-Liste, weil Krankenhausambulanzen und MVZ von Kliniken ambulant abrechnen. Sie sind keine Software für Arztpraxen.
 - „Die Einzelpraxis stirbt aus“ gilt nur für ärztliche Praxen: Ärztliche Einzelpraxen sanken von 62.524 (2015) auf 50.701 (2025), psychotherapeutische stiegen von 20.021 auf 29.577 (Bundesarztregister). Seit 2023 sind psychotherapeutische Einzelpraxen die größte Gruppe.
 - „Hausärzte nutzen vor allem CGM MEDISTAR“ stimmt so nicht: In der KBV-Arztgruppe Allgemeinmediziner führt Ende 2025 medatixx knapp vor MEDISTAR und TURBOMED; hausärztlich tätige Internisten zählt die KBV bei den Internisten.
-- „Die E-Rezept-Quote liegt über 90 Prozent“ hängt vom Nenner ab: Die KBV zählt alle Rezepte für verschreibungspflichtige Arzneimittel, auch die, die auf Papier bleiben müssen, und kommt bundesweit auf 77,9 Prozent im 1. Quartal 2026 (Frauenärzte 85,0, Kinderärzte 66,6 Prozent). Die ABDA nennt „mehr als 90 Prozent“ ohne Bezugsgröße.
+- „Die E-Rezept-Quote liegt über 90 Prozent“ hängt vom Nenner ab: Die KBV zählt alle Rezepte für verschreibungspflichtige Arzneimittel, auch die, die auf Papier bleiben müssen, und kommt bundesweit auf 77,8 Prozent im 2. Quartal 2026 (Frauenärzte 85,4, Kinderärzte 65,2 Prozent). Die ABDA nennt „mehr als 90 Prozent“ ohne Bezugsgröße.
 `,
   og: {
     titel: 'Arztpraxen, Praxissoftware und Gesundheits-IT in Deutschland',
