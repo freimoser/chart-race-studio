@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Balken: Schlussbild und Standbilder (15.12.2026, Kern, betrifft beide Seiten)
+
+- **Bar Race, Sprung ans Ende:** `goTo` springt bei mehr als einem Schritt erst auf das Datum davor. racing-bars
+  zeichnete Balken, die beim Sprung neu ins Bild kamen, mit dem Wert des Vordatums und ohne Übergang (Hauptgrafik der
+  Humanmedizin: medatixx 5.555 statt 6.121). Betraf das Schlussbild eingebetteter Grafiken, die beim Laden noch nicht
+  im Bild sind oder bei reduzierter Bewegung, und die Standbilder.
+- **Standbilder:** `grafik-standbilder.mjs` fotografiert erst, wenn sich die Bühne nicht mehr ändert (vorher feste
+  Wartezeit: überlappende Balken, Zwischenwerte). `cdp.foto` nutzt `captureBeyondViewport` nur noch, wenn das Element
+  über den Bildschirm hinausragt; die kurze Größenänderung ließ Grafiken leer im Bild (Frauenärzte 16:9).
+- Standbilder **beider** Seiten neu erzeugt (Humanmedizin 34, Tiermedizin 80) und stichprobenhaft angesehen.
+  Glätteprüfung beider Seiten 0 Sprünge, Tests 83 und 107 bestanden.
+
 ### Diagramme: Achse und Datum (10.12.2026, Kern, betrifft beide Seiten)
 
 - **Line Race, x-Achse:** Der Abstand der Beschriftungen richtet sich nach ihrer echten Breite. Bei Monatsreihen

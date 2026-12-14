@@ -52,7 +52,23 @@ x.concept 1.162, ALBIS 1.056, QUINCY WIN 1.018, tomedo 920.
 4. **Krankenhaussysteme in Facharztgruppen** (ORBIS bei Chirurgen, Frauenärzten, Orthopäden): Klinikambulanzen und
    Krankenhaus-MVZ rechnen in diesen Gruppen ab.
 
+## Zeitreihen der Facharztgruppen (15.12.2026)
+
+`data/raw/pvs-kbv-fachaerzte.csv`: Frauenärzte, Kinderärzte, Orthopäden, Augenärzte, je 20 Systeme je Stichtag, 800
+Werte. Quellen: Einzelberichte `Arztgruppe_<Name>.pdf` unter `update.kbv.de/ita-update/Service-Informationen/
+Installationsstatistiken/` (aktuell, Datenstand 31.12.2025) und ältere Fassungen unter `www.kbv.de/media/sp/` über das
+Webarchiv (`https://web.archive.org/web/<Zeitstempel>id_/<URL>` leitet auf den nächsten Schnappschuss; die CDX-API war
+nicht erreichbar). Die URL jedes Werts steht in der Spalte `quelle_url`.
+
+- Archivierte Datenstände: 31.12.2020 (nicht Frauenärzte), 31.12.2021 bzw. 31.03.2022, 31.03.2023, 30.06.2023,
+  31.12.2024, 31.03.2025, 30.09.2025, 31.12.2025; Augenärzte zusätzlich 31.12.2023 und 31.03.2024.
+- Auslesen mit `pdftotext -raw` (neues Format) bzw. `-layout` (Berichte 2020–2022, mit Prozentspalte). Formfeed und
+  weiche Trennstriche entfernen, sonst fehlt die Zeile nach dem Seitenumbruch. Jeder Bericht muss 20 Zeilen ergeben.
+- Gegenprobe: 30.09. und 31.12.2025 gleich dem Bericht „TOP 20 je Fachgruppe“ (160 von 160, `pruefe-konsistenz.mjs`).
+  Internisten mit demselben Parser gegen die vorhandene Rohdatei: 160 von 160.
+- Jahresende 2022 und 2023 linear zwischen den Nachbarquartalen (in `pvs-gerechnet.json`).
+
 ## Offen
 
-Zeitreihe: Archivierte Einzelberichte je Arztgruppe für Q4/2021 bis Q4/2024 (Webarchiv, wie für die Psychotherapeuten)
-erheben, dann ist für Allgemeinmediziner ein Line Race 2021–2025 ohne Lücke möglich.
+- Hautärzte, HNO-Ärzte, Nervenärzte und Urologen: Berichte sind geladen, aber noch nicht ausgewertet (gleicher Weg).
+- Allgemeinmediziner: Line Race 2021–2025 ohne gerechnete Jahre, wenn sich Q4/2022 und Q4/2023 noch finden.

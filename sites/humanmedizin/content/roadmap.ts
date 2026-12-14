@@ -131,6 +131,15 @@ export const POSTS: RoadmapPost[] = [
     figures: ['Allgemeinmediziner Q4/2025 (KBV, Top 20 je Fachgruppe): medatixx 1.892, CGM MEDISTAR 1.857, TURBOMED 1.850, T2med 1.737, Medical Office 1.548', 'Top 20 der Fachgruppe zusammen 18.909 Installationen (Mindestwert der Gruppe)', 'Spitzenreiter je Fachgruppe: Frauenärzte und Orthopäden MEDISTAR, Augenärzte FIDUS, Chirurgen ORBIS, Radiologen medavis RIS, Psychotherapeuten Elefant'],
     sampleId: 'pvs-allgemeinmediziner', chart: 'bar', dataStatus: 'belegt',
     dataNote: 'Datensatz pvs-allgemeinmediziner (Jahresende 2020–2025, 2022 und 2023 linear zwischen belegten Quartalen gerechnet, markieren) aus data/raw/pvs-kbv-allgemeinmediziner.csv (archivierte KBV-Berichte). medatixx überholt MEDISTAR und TURBOMED erst im 4. Quartal 2025 (Q3/2025 noch Platz 3). Rohdaten aller Fachgruppen data/raw/pvs-kbv-arztgruppen.csv (Q4 und Q3/2025, alle 23 Fachgruppen, je Top 20), Recherche recherche/pvs-arztgruppen.md, Suchnachfrage docs/KEYWORD-RECHERCHE.md („praxissoftware hausarzt vergleich“). Falle: „Allgemeinmediziner“ ist die KBV-Arztgruppe, nicht „Hausärzte“ – hausärztliche Internisten stehen bei den Internisten, Praktiker getrennt; im Titel die Arztgruppe nennen. Nur Top 20 je Gruppe, Summe ist Mindestwert. Für eine Zeitreihe die archivierten Berichte je Arztgruppe (Q4/2021–Q4/2024) erheben; bis dahin Balken für einen Stichtag. Keine Bewertung, keine Kaufempfehlung.',
-    refs: [1, 2, 4],
+    refs: [1, 2, 4, 13],
+  },
+  {
+    nr: 13, arc: 'software', status: 'geplant', vorabOnline: true,
+    title: 'Praxissoftware bei Fachärzten: Kinder-, Frauen-, Augenärzte',
+    hook: 'Bei den Augenärzten hat 2025 ein Spezialsystem die Führung übernommen: FIDUS liegt Ende 2025 mit 518 Installationen vor CGM MEDISTAR mit 506. In vier großen Facharztgruppen verliert CompuGroup Medical seit 2020 6 bis 11 Prozentpunkte, Medical Office, tomedo und T2med verdoppeln ihren Anteil ungefähr.',
+    figures: ['Augenärzte Ende 2025: FIDUS 518, CGM MEDISTAR 506 (Ende 2020: 503 und 648)', 'Kinderärzte Ende 2025: CGM MEDISTAR 677, Medical Office 601; T2med 77 → 289, tomedo 80 → 281 seit Ende 2020', 'Anteil CompuGroup Medical an den Top 20: Frauenärzte 51,6 → 42,4 %, Kinderärzte 39,7 → 28,8 %, Orthopäden 46,9 → 36,0 %, Augenärzte 35,3 → 29,6 %'],
+    sampleId: 'pvs-augenaerzte', chart: 'line', dataStatus: 'belegt',
+    dataNote: 'Datensätze pvs-augenaerzte (Line Race, 4 Linien), pvs-kinderaerzte, pvs-orthopaeden, pvs-frauenaerzte (Bar Race, je 8 Arztsysteme ohne Krankenhaussysteme) aus data/raw/pvs-kbv-fachaerzte.csv: archivierte KBV-Berichte je Arztgruppe (Webarchiv, Datenstände 31.12.2020 bis 31.03.2025) und aktuelle Berichte (31.12.2025), 800 Werte, erhoben 15.12.2026. Gegenprobe: Q4 und Q3/2025 gleich dem Bericht „TOP 20 je Fachgruppe“ (160 von 160). 2022 und 2023 linear gerechnet (Augenärzte nur 2022), markieren. Frauenärzte ab Ende 2021 (Ende 2020 nicht archiviert). Weitere Gruppen (Hautärzte, HNO, Nervenärzte, Urologen) können mit demselben Parser folgen. Keine Bewertung, keine Kaufempfehlung.',
+    refs: [12, 1, 4],
   },
 ]

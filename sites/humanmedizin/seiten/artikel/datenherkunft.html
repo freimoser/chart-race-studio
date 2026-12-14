@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Datenherkunft: Quellen und Methode aller Datensätze</title>
-    <meta name="dcterms.modified" content="2026-12-10" />
+    <meta name="dcterms.modified" content="2026-12-15" />
     <meta name="description" content="Für jeden Datensatz von Humanmedizin in Zahlen: Quelle, Zeitraum, Annahmen, was gerechnet ist und wann zuletzt gegen die Quelle geprüft." />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="../favicon-96.png" sizes="96x96" type="image/png" />
@@ -249,7 +249,8 @@
           Anbieter, aus dem KBV-Bericht „TOP 20 Systeme je Fachgruppe“ (460 Zeilen, nur belegte Werte, nichts gerechnet).
           Gezeigt auf <a href="praxissoftware-fachrichtung.html">Praxissoftware nach Fachrichtung</a>, erzeugt aus
           <code>data/raw/pvs-kbv-arztgruppen.csv</code>; als CSV: <a href="../tabellen/pvs-fachgruppen-2025.csv" download>pvs-fachgruppen-2025.csv</a>.
-          Gegenproben: Summe der Psychotherapeuten gleich dem Einzelbericht, kein System über alle Gruppen größer als in der Gesamtliste.
+          Gegenproben: Summe der Psychotherapeuten gleich dem Einzelbericht, kein System über alle Gruppen größer als in der Gesamtliste,
+          und für Frauen-, Kinder-, Augenärzte und Orthopäden gleich den Einzelberichten der Arztgruppen (160 von 160 Werten).
         </p>
         <p><strong>Erstellt</strong> 26.10.2026 · <strong>Seite</strong> 10.12.2026 · <strong>geprüft</strong> 10.12.2026</p>
 
@@ -264,6 +265,42 @@
           Quartalen (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024).
         </p>
         <p><strong>Erstellt</strong> 29.10.2026 · <strong>geprüft</strong> 29.10.2026</p>
+
+        <h2 id="pvs-frauenaerzte">Datensatz: Praxissoftware der Frauenärzte</h2>
+        <p>
+          <strong>Inhalt:</strong> Installationen der acht größten Arztsysteme Ende 2025 in der KBV-Arztgruppe Frauenärzte, Jahresende 2021 bis 2025, aus den Berichten der KBV je Arztgruppe (aktuell und Webarchiv). Krankenhaussysteme wie ORBIS sind nicht gezeigt. Für Ende 2020 ist kein Bericht archiviert. Fundstelle je Wert in <code>data/raw/pvs-kbv-fachaerzte.csv</code>.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> 16 von 40 Werten, die Jahresenden 2022 und 2023: linear zwischen den nächsten belegten Quartalen (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024).
+        </p>
+        <p><strong>Erstellt</strong> 15.12.2026 · <strong>geprüft</strong> 15.12.2026</p>
+
+        <h2 id="pvs-kinderaerzte">Datensatz: Praxissoftware der Kinderärzte</h2>
+        <p>
+          <strong>Inhalt:</strong> Installationen der acht größten Arztsysteme Ende 2025 in der KBV-Arztgruppe Kinderärzte, Jahresende 2020 bis 2025, aus den Berichten der KBV je Arztgruppe (aktuell und Webarchiv). Krankenhaussysteme wie ORBIS sind nicht gezeigt. Fundstelle je Wert in <code>data/raw/pvs-kbv-fachaerzte.csv</code>.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> 16 von 48 Werten, die Jahresenden 2022 und 2023: linear zwischen den nächsten belegten Quartalen (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024).
+        </p>
+        <p><strong>Erstellt</strong> 15.12.2026 · <strong>geprüft</strong> 15.12.2026</p>
+
+        <h2 id="pvs-orthopaeden">Datensatz: Praxissoftware der Orthopäden</h2>
+        <p>
+          <strong>Inhalt:</strong> Installationen der acht größten Arztsysteme Ende 2025 in der KBV-Arztgruppe Orthopäden, Jahresende 2020 bis 2025, aus den Berichten der KBV je Arztgruppe (aktuell und Webarchiv). Krankenhaussysteme wie ORBIS sind nicht gezeigt. Fundstelle je Wert in <code>data/raw/pvs-kbv-fachaerzte.csv</code>.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> 16 von 48 Werten, die Jahresenden 2022 und 2023: linear zwischen den nächsten belegten Quartalen (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024).
+        </p>
+        <p><strong>Erstellt</strong> 15.12.2026 · <strong>geprüft</strong> 15.12.2026</p>
+
+        <h2 id="pvs-augenaerzte">Datensatz: Praxissoftware der Augenärzte</h2>
+        <p>
+          <strong>Inhalt:</strong> Installationen der vier größten Systeme Ende 2025 (FIDUS, CGM MEDISTAR, IFA-AUGENARZT, DURIA) in der KBV-Arztgruppe Augenärzte, Jahresende 2020 bis 2025, aus den Berichten der KBV je Arztgruppe (aktuell und Webarchiv). Fundstelle je Wert in <code>data/raw/pvs-kbv-fachaerzte.csv</code>.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> 4 von 24 Werten, das Jahresende 2022: linear zwischen 31.03.2022 und 31.03.2023. Ende 2023 ist für diese Gruppe belegt.
+        </p>
+        <p><strong>Erstellt</strong> 15.12.2026 · <strong>geprüft</strong> 15.12.2026</p>
 
         <h2 id="pvs-saldo">Datensatz: Gewinner und Verlierer seit Ende 2021</h2>
         <p>

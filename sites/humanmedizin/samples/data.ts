@@ -546,6 +546,53 @@ export const PVS_INTERNISTEN = {
   ],
 }
 
+export const PVS_FRAUEN = {
+  headers: ["Jahr","CGM MEDISTAR","CGM TURBOMED","x.isynet","medatixx","tomedo","Medical Office","CGM ALBIS","x.concept"],
+  rows: [
+    ["2021", 2022, 1015, 590, 204, 144, 308, 373, 388],
+    ["2022", 1933, 943, 567, 281, 198, 318, 354, 377],
+    ["2023", 1849, 886, 538, 329, 258, 340, 338, 357],
+    ["2024", 1770, 821, 504, 365, 310, 363, 321, 329],
+    ["2025", 1643, 748, 463, 422, 407, 380, 303, 296],
+  ],
+}
+
+export const PVS_KINDER = {
+  headers: ["Jahr","CGM MEDISTAR","Medical Office","CGM TURBOMED","medatixx","x.concept","x.isynet","T2med","tomedo"],
+  rows: [
+    ["2020", 845, 492, 621, 138, 429, 375, 77, 80],
+    ["2021", 820, 528, 588, 177, 430, 365, 103, 103],
+    ["2022", 800, 506, 533, 229, 407, 350, 136, 132],
+    ["2023", 765, 577, 480, 273, 385, 328, 186, 173],
+    ["2024", 718, 610, 429, 305, 366, 307, 236, 205],
+    ["2025", 677, 601, 375, 368, 334, 290, 289, 281],
+  ],
+}
+
+export const PVS_ORTHO = {
+  headers: ["Jahr","CGM MEDISTAR","x.isynet","Medical Office","tomedo","medatixx","CGM TURBOMED","x.concept","CGM M1 PRO"],
+  rows: [
+    ["2020", 1106, 459, 181, 74, 68, 316, 237, 167],
+    ["2021", 1075, 457, 205, 97, 91, 291, 227, 163],
+    ["2022", 1042, 443, 224, 124, 131, 280, 219, 160],
+    ["2023", 988, 436, 239, 159, 152, 246, 203, 147],
+    ["2024", 951, 423, 266, 194, 172, 217, 187, 134],
+    ["2025", 894, 401, 278, 273, 209, 198, 172, 127],
+  ],
+}
+
+export const PVS_AUGEN = {
+  headers: ["Jahr","FIDUS","CGM MEDISTAR","IFA-AUGENARZT","DURIA"],
+  rows: [
+    ["2020", 503, 648, 510, 319],
+    ["2021", 511, 629, 478, 305],
+    ["2022", 509, 588, 449, 305],
+    ["2023", 511, 565, 425, 313],
+    ["2024", 512, 545, 410, 319],
+    ["2025", 518, 506, 386, 322],
+  ],
+}
+
 export const MVZ_TYPEN = {
   headers: ["Jahr","Nur Angestellte","Gemischt","Nur Vertragsärzte"],
   rows: [

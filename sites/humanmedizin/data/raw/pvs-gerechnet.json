@@ -2697,6 +2697,326 @@
    "methode": "linear zwischen 2023-06-30 (1536) und 2024-12-31 (1440), KBV-Bericht Arztgruppe Internisten"
   }
  ],
+ "pvs-frauenaerzte": [
+  {
+   "jahr": 2022,
+   "system": "CGM ALBIS",
+   "wert": 354,
+   "methode": "linear zwischen 2022-03-31 (368) und 2023-03-31 (350), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM ALBIS",
+   "wert": 338,
+   "methode": "linear zwischen 2023-06-30 (347) und 2024-12-31 (321), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 1933,
+   "methode": "linear zwischen 2022-03-31 (1998) und 2023-03-31 (1912), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 1849,
+   "methode": "linear zwischen 2023-06-30 (1888) und 2024-12-31 (1770), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 943,
+   "methode": "linear zwischen 2022-03-31 (1006) und 2023-03-31 (923), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 886,
+   "methode": "linear zwischen 2023-06-30 (918) und 2024-12-31 (821), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 281,
+   "methode": "linear zwischen 2022-03-31 (224) und 2023-03-31 (300), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 329,
+   "methode": "linear zwischen 2023-06-30 (311) und 2024-12-31 (365), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "Medical Office",
+   "wert": 318,
+   "methode": "linear zwischen 2022-03-31 (303) und 2023-03-31 (323), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "Medical Office",
+   "wert": 340,
+   "methode": "linear zwischen 2023-06-30 (328) und 2024-12-31 (363), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "tomedo",
+   "wert": 198,
+   "methode": "linear zwischen 2022-03-31 (153) und 2023-03-31 (213), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "tomedo",
+   "wert": 258,
+   "methode": "linear zwischen 2023-06-30 (232) und 2024-12-31 (310), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.concept",
+   "wert": 377,
+   "methode": "linear zwischen 2022-03-31 (376) und 2023-03-31 (377), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.concept",
+   "wert": 357,
+   "methode": "linear zwischen 2023-06-30 (371) und 2024-12-31 (329), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.isynet",
+   "wert": 567,
+   "methode": "linear zwischen 2022-03-31 (587) und 2023-03-31 (560), KBV-Bericht Arztgruppe Frauenärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.isynet",
+   "wert": 538,
+   "methode": "linear zwischen 2023-06-30 (555) und 2024-12-31 (504), KBV-Bericht Arztgruppe Frauenärzte"
+  }
+ ],
+ "pvs-kinderaerzte": [
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 800,
+   "methode": "linear zwischen 2022-03-31 (811) und 2023-03-31 (796), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 765,
+   "methode": "linear zwischen 2023-06-30 (789) und 2024-12-31 (718), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 533,
+   "methode": "linear zwischen 2022-03-31 (569) und 2023-03-31 (521), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 480,
+   "methode": "linear zwischen 2023-06-30 (505) und 2024-12-31 (429), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 229,
+   "methode": "linear zwischen 2022-03-31 (196) und 2023-03-31 (240), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 273,
+   "methode": "linear zwischen 2023-06-30 (257) und 2024-12-31 (305), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "Medical Office",
+   "wert": 506,
+   "methode": "linear zwischen 2022-03-31 (516) und 2023-03-31 (503), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "Medical Office",
+   "wert": 577,
+   "methode": "linear zwischen 2023-06-30 (561) und 2024-12-31 (610), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "T2med",
+   "wert": 136,
+   "methode": "linear zwischen 2022-03-31 (107) und 2023-03-31 (146), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "T2med",
+   "wert": 186,
+   "methode": "linear zwischen 2023-06-30 (161) und 2024-12-31 (236), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "tomedo",
+   "wert": 132,
+   "methode": "linear zwischen 2022-03-31 (107) und 2023-03-31 (140), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "tomedo",
+   "wert": 173,
+   "methode": "linear zwischen 2023-06-30 (157) und 2024-12-31 (205), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.concept",
+   "wert": 407,
+   "methode": "linear zwischen 2022-03-31 (418) und 2023-03-31 (403), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.concept",
+   "wert": 385,
+   "methode": "linear zwischen 2023-06-30 (394) und 2024-12-31 (366), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.isynet",
+   "wert": 350,
+   "methode": "linear zwischen 2022-03-31 (367) und 2023-03-31 (344), KBV-Bericht Arztgruppe Kinderärzte"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.isynet",
+   "wert": 328,
+   "methode": "linear zwischen 2023-06-30 (339) und 2024-12-31 (307), KBV-Bericht Arztgruppe Kinderärzte"
+  }
+ ],
+ "pvs-orthopaeden": [
+  {
+   "jahr": 2022,
+   "system": "CGM M1 PRO",
+   "wert": 160,
+   "methode": "linear zwischen 2022-03-31 (166) und 2023-03-31 (158), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM M1 PRO",
+   "wert": 147,
+   "methode": "linear zwischen 2023-06-30 (154) und 2024-12-31 (134), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 1042,
+   "methode": "linear zwischen 2022-03-31 (1070) und 2023-03-31 (1033), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM MEDISTAR",
+   "wert": 988,
+   "methode": "linear zwischen 2023-06-30 (1007) und 2024-12-31 (951), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "CGM TURBOMED",
+   "wert": 280,
+   "methode": "linear zwischen 2022-03-31 (291) und 2023-03-31 (277), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "CGM TURBOMED",
+   "wert": 246,
+   "methode": "linear zwischen 2023-06-30 (261) und 2024-12-31 (217), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "medatixx",
+   "wert": 131,
+   "methode": "linear zwischen 2022-03-31 (101) und 2023-03-31 (141), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "medatixx",
+   "wert": 152,
+   "methode": "linear zwischen 2023-06-30 (142) und 2024-12-31 (172), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "Medical Office",
+   "wert": 224,
+   "methode": "linear zwischen 2022-03-31 (204) und 2023-03-31 (230), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "Medical Office",
+   "wert": 239,
+   "methode": "linear zwischen 2023-06-30 (226) und 2024-12-31 (266), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "tomedo",
+   "wert": 124,
+   "methode": "linear zwischen 2022-03-31 (101) und 2023-03-31 (131), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "tomedo",
+   "wert": 159,
+   "methode": "linear zwischen 2023-06-30 (142) und 2024-12-31 (194), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.concept",
+   "wert": 219,
+   "methode": "linear zwischen 2022-03-31 (224) und 2023-03-31 (218), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.concept",
+   "wert": 203,
+   "methode": "linear zwischen 2023-06-30 (211) und 2024-12-31 (187), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2022,
+   "system": "x.isynet",
+   "wert": 443,
+   "methode": "linear zwischen 2022-03-31 (455) und 2023-03-31 (439), KBV-Bericht Arztgruppe Orthopäden"
+  },
+  {
+   "jahr": 2023,
+   "system": "x.isynet",
+   "wert": 436,
+   "methode": "linear zwischen 2023-06-30 (443) und 2024-12-31 (423), KBV-Bericht Arztgruppe Orthopäden"
+  }
+ ],
+ "pvs-augenaerzte": [
+  {
+   "jahr": 2022,
+   "system": "CGM MEDISTAR",
+   "wert": 588,
+   "methode": "linear zwischen 2022-03-31 (612) und 2023-03-31 (580), KBV-Bericht Arztgruppe Augenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "DURIA",
+   "wert": 305,
+   "methode": "linear zwischen 2022-03-31 (311) und 2023-03-31 (303), KBV-Bericht Arztgruppe Augenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "FIDUS",
+   "wert": 509,
+   "methode": "linear zwischen 2022-03-31 (507) und 2023-03-31 (509), KBV-Bericht Arztgruppe Augenärzte"
+  },
+  {
+   "jahr": 2022,
+   "system": "IFA-AUGENARZT",
+   "wert": 449,
+   "methode": "linear zwischen 2022-03-31 (469) und 2023-03-31 (442), KBV-Bericht Arztgruppe Augenärzte"
+  }
+ ],
  "apotheken-filialen": [
   {
    "jahr": 2016,

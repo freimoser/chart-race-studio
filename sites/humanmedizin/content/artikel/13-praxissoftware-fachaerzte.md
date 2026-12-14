@@ -1,0 +1,77 @@
+---
+post: 13
+slug: praxissoftware-fachaerzte
+titel: Praxissoftware bei Fachärzten: Kinder-, Frauen-, Augenärzte
+beschreibung: Wie sich die Praxissoftware bei Frauenärzten, Kinderärzten, Orthopäden und Augenärzten seit 2020 verschoben hat, laut KBV-Statistik je Arztgruppe.
+frage: Welche Praxissoftware nutzen Fachärzte?
+suchbegriffe: praxissoftware kinderarzt, praxissoftware augenarzt, praxissoftware frauenarzt, praxissoftware gynäkologie, praxissoftware orthopädie, pvs facharzt, fidus augenarzt
+stand: 2026-12-15
+bereit: ja
+---
+In vier großen Facharztgruppen der Kassenärztlichen Bundesvereinigung (KBV) zeigt sich seit 2020 dasselbe Muster: CompuGroup Medical verliert Anteile, Medical Office, tomedo und T2med gewinnen. Bei den Augenärzten hat 2025 sogar ein Spezialsystem die Führung übernommen: FIDUS liegt Ende 2025 mit 518 Installationen vor CGM MEDISTAR mit 506.
+
+## Das Wichtigste in Kürze
+
+- **Augenärzte:** FIDUS blieb seit Ende 2020 fast unverändert (503 auf 518), CGM MEDISTAR fiel von 648 auf 506 (minus 21,9 Prozent). Vorbeigezogen ist FIDUS zwischen Ende März und Ende September 2025.
+- **Kinderärzte:** CGM MEDISTAR führt weiter (677), Medical Office ist bis auf 76 Installationen herangerückt (601). T2med und tomedo haben sich seit Ende 2020 mehr als verdreifacht, CGM TURBOMED verlor 39,6 Prozent.
+- **Orthopäden:** CGM MEDISTAR hat mit 894 mehr als doppelt so viele Installationen wie x.isynet auf Platz 2. tomedo wuchs von 74 auf 273 und liegt fast gleichauf mit Medical Office (278).
+- **Frauenärzte:** CGM MEDISTAR führt mit 1.643 deutlich, hat seit Ende 2021 aber 18,7 Prozent verloren. medatixx hat sich verdoppelt (204 auf 422), tomedo fast verdreifacht (144 auf 407).
+- **Hersteller:** Der Anteil von CompuGroup Medical an den 20 größten Systemen sank in allen vier Gruppen um 6 bis 11 Prozentpunkte. Medical Office, tomedo und T2med verdoppelten ihren Anteil ungefähr.
+
+::grafik pvs-kinderaerzte
+
+## Vier Gruppen, ein Muster
+
+Die KBV zählt Installationen je [Arztgruppe](../artikel/begriffe-praxis-it.html#arztgruppe) und veröffentlicht für jede Gruppe die 20 größten Systeme. Gerechnet auf diese 20 Systeme:
+
+| Arztgruppe | CompuGroup Medical | Medical Office, tomedo, T2med | Krankenhaussysteme |
+|---|---|---|---|
+| Frauenärzte (Ende 2021 → Ende 2025) | 51,6 → 42,4 % | 7,5 → 15,1 % | 13,4 → 15,2 % |
+| Kinderärzte (Ende 2020 → Ende 2025) | 39,7 → 28,8 % | 13,6 → 24,9 % | 13,9 → 14,5 % |
+| Orthopäden (Ende 2020 → Ende 2025) | 46,9 → 36,0 % | 6,8 → 18,0 % | 15,9 → 17,3 % |
+| Augenärzte (Ende 2020 → Ende 2025) | 35,3 → 29,6 % | 6,2 → 10,4 % | 5,5 → 5,1 % |
+
+Bei den Kinderärzten sind die drei Neuen zusammen fast so groß wie alle CGM-Systeme. Zu CompuGroup Medical zählen hier CGM MEDISTAR, CGM TURBOMED, CGM ALBIS und CGM M1 PRO. Krankenhaussysteme sind ORBIS, SAP, CGM MEDICO und iMedOne; mit ihnen rechnen Klinikambulanzen und Krankenhaus-MVZ ab. Bei Frauenärzten stünde ORBIS mit 576 Installationen auf Platz 3, deshalb zeigen die Grafiken nur die Arztsysteme.
+
+::grafik pvs-orthopaeden
+
+## Augenheilkunde: ein eigener Markt
+
+In der Augenheilkunde stehen auf den Plätzen 1, 3 und 4 Systeme, die auf das Fach ausgerichtet sind oder aus ihm kommen: FIDUS, IFA-AUGENARZT und DURIA. CGM MEDISTAR, ein System für alle Fachrichtungen, verliert hier wie anderswo. FIDUS und DURIA halten ihren Bestand, IFA-AUGENARZT verlor seit Ende 2020 ein Viertel (510 auf 386). tomedo wuchs von 99 auf 181.
+
+Für Anbieter von Schnittstellen heißt das: Wer Augenarztpraxen erreichen will, braucht andere Systeme als in der Allgemeinmedizin. In den übrigen drei Gruppen führt dagegen dasselbe System wie in der Gesamtliste, mit kleiner werdendem Abstand.
+
+::grafik pvs-frauenaerzte
+
+## Was die Zahl nicht sagt
+
+- **Installationen, keine Praxen.** Gezählt werden Abrechnungen mit der Prüfnummer eines Systems. Eine Gemeinschaftspraxis mit zwei Fachrichtungen kann in zwei Gruppen zählen.
+- **Nur die 20 größten Systeme.** Die KBV veröffentlicht je Arztgruppe nur diese; Anteile beziehen sich auf sie. Ihre Summe ist ein Mindestwert der Gruppe und sank bei Augenärzten von 3.078 auf 2.670.
+- **Salden, keine Wechsel.** Die Statistik zeigt nicht, welche Praxis von welchem System zu welchem wechselt, und nicht, warum.
+- **Keine Bewertung.** Die Zahlen zeigen Verbreitung, nicht Qualität. Diese Seite empfiehlt keine Software.
+
+## Gerechnet
+
+Für Ende 2022 und Ende 2023 ist kein KBV-Bericht dieser Gruppen archiviert, bei den Augenärzten nur für Ende 2022. Die Werte der Grafiken für diese Jahre sind linear zwischen den nächsten belegten Quartalen gerechnet (31.03.2022 und 31.03.2023 bzw. 30.06.2023 und 31.12.2024): je 16 Werte bei Frauenärzten, Kinderärzten und Orthopäden, 4 bei Augenärzten. Für die Frauenärzte ist Ende 2020 kein Bericht archiviert, ihre Grafik beginnt Ende 2021. Gerechnet sind außerdem die Herstelleranteile und Veränderungen. Die Werte für Ende 2025 und Ende September 2025 stimmen mit dem zweiten KBV-Bericht „TOP 20 Systeme je Fachgruppe“ überein, alle 160. Methode je Wert in der [Datenherkunft](../artikel/datenherkunft.html).
+
+## Quelle und Methode
+
+Kassenärztliche Bundesvereinigung, [Installationsstatistiken je Arztgruppe](https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/) (Arztgruppen Frauenärzte, Kinderärzte, Orthopäden und Augenärzte sowie „TOP 20 Systeme je Fachgruppe“, Datenstand 31.12.2025), abgerufen am 15. Dezember 2026; ältere Berichte über das [Webarchiv](https://web.archive.org/web/2022/https://www.kbv.de/media/sp/Arztgruppe_Kinderaerzte.pdf) (Datenstände 31.12.2020 bis 31.03.2025). Alle 23 Arztgruppen mit den fünf größten Systemen stehen in [Praxissoftware nach Fachrichtung](../artikel/praxissoftware-fachrichtung.html), die Allgemeinmediziner in [Praxissoftware der Allgemeinmediziner](praxissoftware-allgemeinmediziner.html), alle Systeme in [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html).
+
+## Häufige Fragen
+
+### Welche Praxissoftware nutzen Augenärzte?
+
+Ende 2025 am häufigsten FIDUS (518 Installationen), CGM MEDISTAR (506), IFA-AUGENARZT (386) und DURIA (322), laut KBV-Statistik der Arztgruppe Augenärzte.
+
+### Welche Praxissoftware nutzen Kinderärzte?
+
+Ende 2025 am häufigsten CGM MEDISTAR (677 Installationen) und Medical Office (601), dahinter CGM TURBOMED (375), medatixx (368) und x.concept (334). T2med und tomedo haben sich seit Ende 2020 mehr als verdreifacht.
+
+### Welche Praxissoftware nutzen Frauenärzte?
+
+CGM MEDISTAR mit 1.643 Installationen Ende 2025, mit großem Abstand vor CGM TURBOMED (748). Unter den Krankenhaussystemen ist ORBIS mit 576 am größten.
+
+### Welche Praxissoftware nutzen Orthopäden?
+
+CGM MEDISTAR (894 Installationen), x.isynet (401), Medical Office (278) und tomedo (273), Ende 2025 laut KBV.

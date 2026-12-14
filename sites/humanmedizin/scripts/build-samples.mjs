@@ -348,7 +348,9 @@ for (let i = 1; i < hbQ.length; i++) {
 // Jahresenden belegt, wo ein Bericht sie nennt; sonst linear zwischen den nächsten belegten Quartalen, mit Methode.
 const tag = (st) => Date.parse(st) / 864e5
 function arztgruppenReihe(datei, gruppe, id, systeme, von, bis) {
-  const R = csv(datei), gerechnet = []
+  // Eine Datei kann mehrere Arztgruppen enthalten (pvs-kbv-fachaerzte.csv); nur die eigene zählt.
+  const R = csv(datei).filter((x) => x.fachgruppe === gruppe), gerechnet = []
+  if (!R.length) throw new Error(`${id}: keine Zeilen für ${gruppe} in ${datei}`)
   const wert = (k, st) => { const r = R.find((x) => x.kbv_id === k && x.stichtag === st); return r ? Number(r.installationen) : null }
   const jahr = (k, name, j) => {
     const st = `${j}-12-31`, belegt = wert(k, st)
@@ -375,6 +377,19 @@ const PVS_ALLGEMEIN = AM_REIHE.tabelle, amGerechnet = AM_REIHE.gerechnet
 const INT_REIHE = arztgruppenReihe('pvs-kbv-internisten.csv', 'Internisten', 'pvs-internisten',
   [['280', 'CGM MEDISTAR'], ['216', 'x.isynet'], ['112', 'CGM TURBOMED'], ['462', 'medatixx'], ['210', 'Medical Office'], ['498', 'T2med'], ['203', 'CGM ALBIS'], ['243', 'x.concept']], 2020, 2025)
 const PVS_INTERNISTEN = INT_REIHE.tabelle
+// Fachärzte (archivierte KBV-Berichte je Arztgruppe, data/raw/pvs-kbv-fachaerzte.csv): die acht größten Arztsysteme
+// Ende 2025, die an jedem Stichtag unter den Top 20 der Gruppe stehen. Krankenhaussysteme (ORBIS, SAP, CGM MEDICO,
+// iMedOne) getrennt: Sie rechnen Klinikambulanzen ab und stünden sonst zwischen der Praxissoftware.
+const FA_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Frauenärzte', 'pvs-frauenaerzte',
+  [['280', 'CGM MEDISTAR'], ['112', 'CGM TURBOMED'], ['216', 'x.isynet'], ['462', 'medatixx'], ['457', 'tomedo'], ['210', 'Medical Office'], ['203', 'CGM ALBIS'], ['243', 'x.concept']], 2021, 2025)
+const KI_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Kinderärzte', 'pvs-kinderaerzte',
+  [['280', 'CGM MEDISTAR'], ['210', 'Medical Office'], ['112', 'CGM TURBOMED'], ['462', 'medatixx'], ['243', 'x.concept'], ['216', 'x.isynet'], ['498', 'T2med'], ['457', 'tomedo']], 2020, 2025)
+const OR_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Orthopäden', 'pvs-orthopaeden',
+  [['280', 'CGM MEDISTAR'], ['216', 'x.isynet'], ['210', 'Medical Office'], ['457', 'tomedo'], ['462', 'medatixx'], ['112', 'CGM TURBOMED'], ['243', 'x.concept'], ['252', 'CGM M1 PRO']], 2020, 2025)
+// Augenärzte als Linien: die vier größten Systeme Ende 2025; FIDUS überholt CGM MEDISTAR erst im letzten Quartal.
+const AU_REIHE = arztgruppenReihe('pvs-kbv-fachaerzte.csv', 'Augenärzte', 'pvs-augenaerzte',
+  [['403', 'FIDUS'], ['280', 'CGM MEDISTAR'], ['400', 'IFA-AUGENARZT'], ['086', 'DURIA']], 2020, 2025)
+const PVS_FRAUEN = FA_REIHE.tabelle, PVS_KINDER = KI_REIHE.tabelle, PVS_ORTHO = OR_REIHE.tabelle, PVS_AUGEN = AU_REIHE.tabelle
 
 // ---------- Frauenanteil nach Fachgruppe (KBV-Gesundheitsdaten, Bundesarztregister), 2016–2025 ----------
 // Alle Werte belegt, auf 0,1 Prozent gerundet (die KBV liefert für 2025 drei Nachkommastellen).
@@ -652,7 +667,7 @@ const GESAMT_1991 = Object.fromEntries(Object.entries(GESAMT).map(([j, v]) => [j
 // ---------- Ausgabe ----------
 const emit = (name, w) => `export const ${name} = {\n  headers: ${JSON.stringify(w.headers)},\n  rows: [\n${w.rows.map((r) => '    [' + r.map(lit).join(', ') + '],').join('\n')}\n  ],\n}\n`
 fs.writeFileSync('sites/humanmedizin/samples/data.ts', `// Automatisch erzeugt von sites/humanmedizin/scripts/build-samples.mjs aus sites/humanmedizin/data/raw/ – nicht von Hand editieren.\n/* eslint-disable */\n` +
-  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
+  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('PVS_FRAUEN', PVS_FRAUEN), emit('PVS_KINDER', PVS_KINDER), emit('PVS_ORTHO', PVS_ORTHO), emit('PVS_AUGEN', PVS_AUGEN), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
 const sortiert = (l) => [...l].sort((a, b) => a.system.localeCompare(b.system) || a.jahr - b.jahr)
 fs.writeFileSync(path.join(RAW, 'pvs-gerechnet.json'), JSON.stringify({
   hinweis: 'Von sites/humanmedizin/scripts/build-samples.mjs erzeugt. Jeder Wert der Datensätze, der nicht direkt aus einem KBV-Bericht (Jahresende) stammt, mit Methode. pvs-hersteller ist die Summe von pvs-installationen und hat dieselben gerechneten Werte. Alles andere ist belegt (pvs-kbv-installationen.csv, pvs-kbv-luecken-1998-2012.csv).',
@@ -664,6 +679,10 @@ fs.writeFileSync(path.join(RAW, 'pvs-gerechnet.json'), JSON.stringify({
   'pvs-kis': sortiert(D6.gerechnet),
   'pvs-allgemeinmediziner': sortiert(amGerechnet),
   'pvs-internisten': sortiert(INT_REIHE.gerechnet),
+  'pvs-frauenaerzte': sortiert(FA_REIHE.gerechnet),
+  'pvs-kinderaerzte': sortiert(KI_REIHE.gerechnet),
+  'pvs-orthopaeden': sortiert(OR_REIHE.gerechnet),
+  'pvs-augenaerzte': sortiert(AU_REIHE.gerechnet),
   'apotheken-filialen': sortiert(apoGerechnet),
   'pvs-installationen-1991': sortiert(frGerechnet),
   gesamtbestand_1991_1997: GESAMT_1991,

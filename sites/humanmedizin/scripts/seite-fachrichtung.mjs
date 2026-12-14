@@ -20,7 +20,7 @@ const ZIEL_CSV = path.join(H, 'public/tabellen/pvs-fachgruppen-2025.csv')
 const BASIS = 'https://humanmedizin-in-zahlen.org'
 const SEITE = `${BASIS}/artikel/praxissoftware-fachrichtung.html`
 const QUELLE = 'https://update.kbv.de/ita-update/Service-Informationen/Installationsstatistiken/TOP_20_je_Fachgruppe.pdf'
-const STAND = '2026-12-10'
+const STAND = '2026-12-15'
 const ABRUF = '26. Oktober 2026'
 
 const ZEILEN = leseCsv(path.join(H, 'data/raw/pvs-kbv-arztgruppen.csv'))
@@ -28,15 +28,15 @@ if (ZEILEN.length !== 460) throw new Error(`erwartet 460 Zeilen, gefunden ${ZEIL
 
 /** KBV-Arztgruppe → Anker, Überschrift (Gruppe und Fachgebiet, wie gesucht wird), Hinweis zur Abgrenzung. */
 const GRUPPEN = {
-  'Allgemeinmediziner': { id: 'allgemeinmedizin', fach: 'Allgemeinmedizin', hinweis: 'Hausärztlich tätige Internisten zählt die KBV bei den Internisten, nicht hier.' },
+  'Allgemeinmediziner': { id: 'allgemeinmedizin', fach: 'Allgemeinmedizin', grafik: 'pvs-allgemeinmediziner', artikel: 'praxissoftware-allgemeinmediziner', hinweis: 'Hausärztlich tätige Internisten zählt die KBV bei den Internisten, nicht hier.' },
   'Internisten': { id: 'innere-medizin', fach: 'Innere Medizin', hinweis: 'Die Gruppe umfasst fachärztliche und hausärztlich tätige Internisten.' },
   'Psychotherapeuten': { id: 'psychotherapie', fach: 'Psychotherapie', hinweis: 'Fast alle Installationen von Elefant und psyprax stehen in dieser Gruppe.' },
-  'Frauenärzte': { id: 'gynaekologie', fach: 'Gynäkologie' },
-  'Kinderärzte': { id: 'kinderheilkunde', fach: 'Kinder- und Jugendmedizin' },
-  'Orthopäden': { id: 'orthopaedie', fach: 'Orthopädie' },
+  'Frauenärzte': { id: 'gynaekologie', fach: 'Gynäkologie', grafik: 'pvs-frauenaerzte', seit: 2021, artikel: 'praxissoftware-fachaerzte' },
+  'Kinderärzte': { id: 'kinderheilkunde', fach: 'Kinder- und Jugendmedizin', grafik: 'pvs-kinderaerzte', artikel: 'praxissoftware-fachaerzte' },
+  'Orthopäden': { id: 'orthopaedie', fach: 'Orthopädie', grafik: 'pvs-orthopaeden', artikel: 'praxissoftware-fachaerzte' },
   'Nervenärzte': { id: 'neurologie-psychiatrie', fach: 'Neurologie und Psychiatrie', hinweis: 'Die KBV fasst in dieser Gruppe Nervenärzte, Neurologen und Psychiater zusammen.' },
   'Chirurgen': { id: 'chirurgie', fach: 'Chirurgie' },
-  'Augenärzte': { id: 'augenheilkunde', fach: 'Augenheilkunde' },
+  'Augenärzte': { id: 'augenheilkunde', fach: 'Augenheilkunde', grafik: 'pvs-augenaerzte', artikel: 'praxissoftware-fachaerzte' },
   'HNO-Ärzte': { id: 'hno', fach: 'Hals-Nasen-Ohren-Heilkunde' },
   'Hautärzte': { id: 'dermatologie', fach: 'Dermatologie' },
   'Urologen': { id: 'urologie', fach: 'Urologie' },
@@ -90,6 +90,20 @@ const satz = (g) => {
   return `Ende 2025 führt <strong>${esc(a.system)}</strong> mit ${de(a.n)} Installationen, ${pz(a.n, g.summe)} Prozent der 20 größten Systeme der Gruppe. Dahinter folgen ${esc(b.system)} (${de(b.n)}) und ${esc(c.system)} (${de(c.n)}).${wachs}`
 }
 const zeigen = (g) => (g.summe >= 1000 ? 5 : 3)
+// Verlauf als Grafik, wo es eine Zeitreihe gibt (Datensätze aus build-samples.mjs, Standbilder aus grafik-standbilder.mjs).
+// Der Alternativtext nennt die vier größten Arztsysteme Ende 2025, wie die Grafik (ohne Krankenhaussysteme).
+const grafik = (g) => {
+  if (!g.grafik) return ''
+  for (const f of ['169', '45']) if (!fs.existsSync(path.join(H, 'public/grafik-bild', `${g.grafik}-${f}.webp`))) throw new Error(`Standbild ${g.grafik}-${f}.webp fehlt`)
+  const titel = `Praxissoftware der ${g.name}, ${g.seit ?? 2020} bis 2025`
+  const alt = esc(`Grafik: ${titel}. Stand 2025: ${g.rs.filter((r) => !KRANKENHAUS.test(r.system)).slice(0, 4).map((r) => `${r.system} ${de(r.n)}`).join(', ')} Installationen`)
+  return `
+        <figure class="grafik">
+          <div class="grafik-rahmen"><img class="standbild breit" src="../grafik-bild/${g.grafik}-169.webp" alt="${alt}" width="1056" height="594" loading="lazy" decoding="async" /><img class="standbild schmal" src="../grafik-bild/${g.grafik}-45.webp" alt="${alt}" width="800" height="1000" loading="lazy" decoding="async" /><iframe data-src="../grafik.html?d=${g.grafik}" title="Animierte Grafik: ${esc(titel)}"></iframe></div>
+          <figcaption><span>${esc(titel)} · <a href="../daten/${g.grafik}.csv" download>Daten als CSV</a></span><a class="knopf" href="../studio/?beispiel=${g.grafik}">Im Studio öffnen</a></figcaption>
+        </figure>
+        <p>Wie sich die Gruppe seit ${g.seit ?? 2020} verschoben hat: <a href="../beitrag/${g.artikel}.html">${g.artikel === 'praxissoftware-fachaerzte' ? 'Praxissoftware bei Fachärzten' : 'Praxissoftware der Allgemeinmediziner'}</a>.</p>`
+}
 const abschnitt = (g) => `
         <h2 id="${g.id}">${esc(g.name)}: Praxissoftware in der ${esc(g.fach)}</h2>
         <p>${satz(g)}${g.hinweis ? ` ${esc(g.hinweis)}` : ''}</p>
@@ -98,7 +112,7 @@ const abschnitt = (g) => `
           <tbody>
 ${g.rs.slice(0, zeigen(g)).map((r, i) => `            <tr><td class="num">${i + 1}</td><td>${esc(r.system)}${art(r.system)}</td><td>${esc(r.anbieter)}</td><td class="num">${de(r.n)}</td><td class="num">${vorz(r.n - r.v)}</td></tr>`).join('\n')}
           </tbody>
-        </table></div>`
+        </table></div>${grafik(g)}`
 
 const FRAGEN = ['Kinderärzte', 'Frauenärzte', 'Augenärzte', 'Hautärzte', 'Orthopäden', 'Radiologen', 'Nervenärzte', 'Urologen', 'HNO-Ärzte'].map((k) => {
   const g = G[k], [a, b, c] = g.rs
@@ -177,7 +191,7 @@ const html = `<!doctype html>
           Systemen jeder Gruppe. Ende 2025 führt <strong>CGM MEDISTAR</strong> in ${medistarVorn.length} der ${gross.length} Gruppen
           mit mindestens 1.000 Installationen. Andere Systeme führen in den Gruppen ${andereVorn.map((g) => `${esc(g.name)} (${esc(g.rs[0].system)})`).join(', ').replace(/, ([^,]*)$/, ' und $1')}.
         </p>
-        <p class="meta">Stand 10. Dezember 2026, Datenstand der KBV 31.12.2025 (Q4/2025), Quelle abgerufen am ${ABRUF} · von <a href="../ueber-das-projekt.html">Thomas Freimoser</a></p>
+        <p class="meta">Stand ${new Date(STAND).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}, Datenstand der KBV 31.12.2025 (Q4/2025), Quelle abgerufen am ${ABRUF} · von <a href="../ueber-das-projekt.html">Thomas Freimoser</a></p>
 
         <nav class="meta" aria-label="Fachgruppen">Springen zu: ${nachGroesse.map((g) => `<a href="#${g.id}">${esc(g.name)}</a>`).join(' · ')} · <a href="#fragen">Häufige Fragen</a> · <a href="#methode">Quelle und Methode</a></nav>
 

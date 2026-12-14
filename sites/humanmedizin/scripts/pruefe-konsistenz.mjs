@@ -280,7 +280,7 @@ const ERWARTET = {
   const dh = fs.readFileSync(`${H}/seiten/artikel/datenherkunft.html`, 'utf8')
   const ids = [...fs.readFileSync(`${H}/samples/index.ts`, 'utf8').matchAll(/^    id: '([a-z0-9-]+)'/gm)].map((m) => m[1])
   for (const id of ids) if (!dh.includes(`id="${id}"`)) fehler.push(`Datenherkunft: Abschnitt für Datensatz „${id}“ fehlt`)
-  for (const [id, T] of [['pvs-psychotherapie', D.PVS_PSYCHO], ['pvs-aufsteiger', D.PVS_AUFSTEIGER], ['pvs-kis', D.PVS_KIS], ['pvs-allgemeinmediziner', D.PVS_ALLGEMEIN], ['pvs-internisten', D.PVS_INTERNISTEN]]) {
+  for (const [id, T] of [['pvs-psychotherapie', D.PVS_PSYCHO], ['pvs-aufsteiger', D.PVS_AUFSTEIGER], ['pvs-kis', D.PVS_KIS], ['pvs-allgemeinmediziner', D.PVS_ALLGEMEIN], ['pvs-internisten', D.PVS_INTERNISTEN], ['pvs-frauenaerzte', D.PVS_FRAUEN], ['pvs-kinderaerzte', D.PVS_KINDER], ['pvs-orthopaeden', D.PVS_ORTHO], ['pvs-augenaerzte', D.PVS_AUGEN]]) {
     const t = `${GERECHNET[id].length} von ${(T.headers.length - 1) * T.rows.length} Werten`
     if (!dh.includes(t)) fehler.push(`Datenherkunft: „${t}“ (${id}) steht nicht im Text`)
   }
@@ -467,6 +467,24 @@ for (const datei of texte) {
   const roh = fs.readFileSync(datei, 'utf8').replace(/https?:\/\/\S+/g, '')
   for (const [z] of roh.matchAll(/\b\d{1,3}(?:\.\d{3})+\b/g)) {
     if (!bekannt.has(z) && !ERLAUBT.has(z)) hinweise.push(`${datei}: Zahl ${z} in keiner Datenquelle gefunden – von Hand prüfen`)
+  }
+}
+
+// Fachärzte-Zeitreihen (archivierte Einzelberichte je Arztgruppe) gegen den unabhängig ausgelesenen Gesamtbericht
+// „TOP 20 je Fachgruppe“ (Q4 und Q3/2025): jeder Wert gleich, jede Gruppe mit 20 Systemen je Stichtag.
+if (fs.existsSync(path.join(RAW, 'pvs-kbv-fachaerzte.csv'))) {
+  const FA = leseCsv(path.join(RAW, 'pvs-kbv-fachaerzte.csv')), AG = leseCsv(path.join(RAW, 'pvs-kbv-arztgruppen.csv'))
+  for (const g of new Set(FA.map((r) => r.fachgruppe))) {
+    for (const st of new Set(FA.filter((r) => r.fachgruppe === g).map((r) => r.stichtag))) {
+      const n = FA.filter((r) => r.fachgruppe === g && r.stichtag === st).length
+      if (n !== 20) fehler.push(`Fachärzte: ${g} ${st} hat ${n} statt 20 Systeme`)
+    }
+    for (const r of AG.filter((x) => x.fachgruppe === g)) {
+      for (const [st, w] of [['2025-12-31', r.installationen], ['2025-09-30', r.installationen_vorquartal]]) {
+        const f = FA.find((x) => x.fachgruppe === g && x.kbv_id === r.kbv_id && x.stichtag === st)
+        if (!f || f.installationen !== w) fehler.push(`Fachärzte: ${g} ${r.system} ${st} ${f?.installationen} ≠ TOP-20-Bericht ${w}`)
+      }
+    }
   }
 }
 

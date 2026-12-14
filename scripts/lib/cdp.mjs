@@ -76,15 +76,18 @@ export async function starteChrome({ breite = 1440, hoehe = 900, skala = 2, port
       await warte(500)
     },
     async foto(datei, { selektor, rand = 0 } = {}) {
-      let clip
+      let clip, jenseits = false
       if (selektor) {
-        const r = await js(`(() => { const e = document.querySelector(${JSON.stringify(selektor)}); if (!e) return null; e.scrollIntoView({ block: 'center' }); const b = e.getBoundingClientRect(); return { x: b.x + scrollX, y: b.y + scrollY, width: b.width, height: b.height } })()`)
+        const r = await js(`(() => { const e = document.querySelector(${JSON.stringify(selektor)}); if (!e) return null; e.scrollIntoView({ block: 'center' }); const b = e.getBoundingClientRect(); return { x: b.x + scrollX, y: b.y + scrollY, width: b.width, height: b.height, passt: b.x >= 0 && b.y >= 0 && b.right <= innerWidth && b.bottom <= innerHeight } })()`)
         if (!r) throw new Error(`Selektor ${selektor} nicht gefunden`)
         clip = { x: Math.max(0, r.x - rand), y: Math.max(0, r.y - rand), width: r.width + 2 * rand, height: r.height + 2 * rand, scale: 1 }
+        // Nur wenn das Element über den Bildschirm hinausragt: captureBeyondViewport ändert kurz die Fenstergröße, und
+        // eine Seite, die auf resize neu zeichnet (die eingebettete Grafik), stand dann leer im Bild (15.12.2026).
+        jenseits = !r.passt
       }
       // Format nach Endung: .webp (Qualität 80) oder .jpg, sonst PNG.
       const format = /\.webp$/i.test(datei) ? 'webp' : /\.jpe?g$/i.test(datei) ? 'jpeg' : 'png'
-      const { data } = await cdp('Page.captureScreenshot', { format, ...(format === 'png' ? {} : { quality: 80 }), ...(clip ? { clip, captureBeyondViewport: true } : {}) })
+      const { data } = await cdp('Page.captureScreenshot', { format, ...(format === 'png' ? {} : { quality: 80 }), ...(clip ? { clip, ...(jenseits ? { captureBeyondViewport: true } : {}) } : {}) })
       fs.mkdirSync(path.dirname(datei), { recursive: true })
       fs.writeFileSync(datei, Buffer.from(data, 'base64'))
     },

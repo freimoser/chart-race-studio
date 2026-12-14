@@ -50,6 +50,16 @@ for (const f of FORMATE) {
       await b.oeffne(`${BASIS}grafik.html?d=${g.id}${g.art ? `&art=${g.art}` : ''}`, { warteMs: 2500 })
       const ok = await b.js(`(() => { document.querySelectorAll('span[aria-hidden].absolute').forEach((e) => e.remove()); return document.querySelectorAll('[data-buehne] svg *').length > 0 })()`)
       if (!ok) { console.log(`✗ ${name}: Grafik zeichnet nicht`); continue }
+      // Erst fotografieren, wenn das Bild steht: Der Sprung ans Ende (seek) ist beim Bar Race selbst eine kurze
+      // Animation; mit fester Wartezeit zeigten die Standbilder Zwischenstände (überlappende Balken, Zwischenwerte).
+      let vorher = '', ruhig = false
+      for (let i = 0; i < 40 && !ruhig; i++) {
+        const jetzt = await b.js(`document.querySelector('[data-buehne]')?.innerHTML ?? ''`)
+        ruhig = jetzt !== '' && jetzt === vorher
+        vorher = jetzt
+        if (!ruhig) await b.warte(300)
+      }
+      if (!ruhig) { console.log(`✗ ${name}: Grafik kommt nicht zur Ruhe`); continue }
       const png = path.join(ZIEL, `${name}-${f.name}.png`)
       if (CWEBP) {
         await b.foto(png, { selektor: '[data-buehne]' })

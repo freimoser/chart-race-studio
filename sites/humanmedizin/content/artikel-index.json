@@ -130,5 +130,16 @@
     "geaendert": "2026-10-29",
     "bereit": true,
     "live": true
+  },
+  {
+    "post": 13,
+    "slug": "praxissoftware-fachaerzte",
+    "titel": "Praxissoftware bei Fachärzten: Kinder-, Frauen-, Augenärzte",
+    "beschreibung": "Wie sich die Praxissoftware bei Frauenärzten, Kinderärzten, Orthopäden und Augenärzten seit 2020 verschoben hat, laut KBV-Statistik je Arztgruppe.",
+    "frage": "Welche Praxissoftware nutzen Fachärzte?",
+    "stand": "2026-12-15",
+    "geaendert": "2026-12-15",
+    "bereit": true,
+    "live": true
   }
 ]

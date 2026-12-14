@@ -218,7 +218,16 @@ export async function createBarRace(container: HTMLElement, input: ChartInput): 
   return {
     kind: 'bar',
     dates,
-    goTo: (i) => racer.setDate(dates[Math.min(dates.length - 1, Math.max(0, i))]),
+    // Bei einem Sprung (Schlussbild bei reduzierter Bewegung, Standbilder) zuerst auf das Datum davor: racing-bars
+    // zeichnet Balken, die neu ins Bild kommen, mit dem Wert des Vordatums und ohne Übergang zum Zielwert. Beim
+    // Sprung vom ersten aufs letzte Jahr blieben so alle Aufsteiger beim Vorjahreswert stehen (medatixx 5.555 statt
+    // 6.121, bis 15.12.2026). Ein Schritt davor macht sie zu bestehenden Balken, die bis zum Zielwert laufen.
+    goTo: (i) => {
+      const ziel = Math.min(dates.length - 1, Math.max(0, i))
+      const jetzt = dates.indexOf(racer.getDate())
+      if (ziel > 0 && Math.abs(ziel - jetzt) > 1) racer.setDate(dates[ziel - 1])
+      racer.setDate(dates[ziel])
+    },
     play: () => racer.play(),
     pause: () => racer.pause(),
     isRunning: () => racer.isRunning(),
