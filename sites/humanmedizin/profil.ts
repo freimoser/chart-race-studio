@@ -28,6 +28,7 @@ const FAQ = [
   { frage: 'Welche Praxissoftware nutzen Allgemeinmediziner?', antwort: 'Ende 2025 führt medatixx mit 1.892 Installationen knapp vor CGM MEDISTAR (1.857) und CGM TURBOMED (1.850), dahinter T2med (1.737), laut KBV-Statistik der Arztgruppe Allgemeinmediziner. Hausärztlich tätige Internisten zählt die KBV bei den Internisten.', slug: 'praxissoftware-allgemeinmediziner' },
   { frage: 'Welche Praxissoftware nutzen Fachärzte?', antwort: 'Das hängt von der Fachgruppe ab: Bei Augenärzten führt seit 2025 FIDUS (518 Installationen) vor CGM MEDISTAR (506), bei Hautärzten steht tomedo inzwischen auf Platz 2 (284). In den Arztgruppen Frauen-, Kinder-, Haut- und Augenärzte, Orthopäden und Urologen verlor CompuGroup Medical seit 2020 Anteile, bei Hautärzten von 51,8 auf 39,4 Prozent der 20 größten Systeme.', slug: 'praxissoftware-fachaerzte' },
   { frage: 'Sind Laborärzte angestellt oder selbstständig?', antwort: 'Ende 2025 waren 88,5 Prozent der Laborärztinnen und -ärzte in der Kassenversorgung angestellt, fast alle im MVZ; 2013 waren es 68,0 Prozent.', slug: 'labor-angestellte-laboraerzte' },
+  { frage: 'Was zeigt das PraxisBarometer Digitalisierung 2026?', antwort: '51,4 Prozent der Praxen kommunizieren überwiegend digital mit anderen Praxen, 2018 waren es 6,2 Prozent; mit Krankenhäusern sind es 14,0 Prozent. 83 Prozent der Arztpraxen setzen die ePA ein, 48 Prozent nutzen KI-Anwendungen (IGES/KBV, 2.282 Praxen).', slug: 'praxisbarometer-digitalisierung-arztpraxen' },
 ]
 
 const profil: SeitenProfil = {
