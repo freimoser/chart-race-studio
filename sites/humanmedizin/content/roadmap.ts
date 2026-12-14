@@ -74,7 +74,7 @@ export const POSTS: RoadmapPost[] = [
     nr: 6, arc: 'vernetzung', status: 'geplant', vorabOnline: true,
     title: 'Laborbefunde kommen digital, Aufträge nicht',
     hook: 'Systeme mit Zulassung für den LDT-3-Befund-Import tragen 95,8 Prozent der Installationen ärztlicher Systeme. Den digitalen Laborauftrag hat kein einziges ärztliches Praxissystem bei der KBV zertifiziert.',
-    figures: ['LDT-Befund-Import zugelassen: 22 von 28 ärztlichen Systemen, 95,8 Prozent der Installationen (KBV, Stand 21.10.2026)', 'LDT-Auftrag-Export: kein ärztliches Praxissystem, nur Epikur und Laborsysteme', 'PraxisBarometer 2025: 80 Prozent der Arztpraxen empfangen Labordaten digital, 39 Prozent senden (2018: 69 und 15)', 'Ab 2024 geänderte Antwortformulierung (inkl. Aufträgen) – Sprung beim Senden teils Methodik'],
+    figures: ['LDT-Befund-Import zugelassen: 22 von 28 ärztlichen Systemen, 95,8 Prozent der Installationen (KBV, Stand 21.10.2026)', 'LDT-Auftrag-Export: kein ärztliches Praxissystem, nur Epikur und Laborsysteme', 'PraxisBarometer 2026: 79 Prozent der Arztpraxen empfangen Labordaten digital, 50 Prozent senden (2025: 80 und 39; 2018: 69 und 15)', 'Ab 2024 geänderte Antwortformulierung (inkl. Aufträgen) – Sprung beim Senden teils Methodik'],
     sampleId: 'labordaten-praxisbarometer', chart: 'line', dataStatus: 'belegt',
     dataNote: 'Recherche fertig: recherche/schnittstellen.md, data/raw/pvs-zulassungen.csv, ti-nutzung.csv. Basis der Anteile: die 28 ärztlichen Systeme mit mindestens 500 Installationen (Recherche nennt 96,2 Prozent über alle 51 Systeme). Wie viele Praxen tatsächlich LDT 3 statt LDT 2 nutzen, ist nicht belegt – nicht behaupten.',
     refs: [1, 7, 11],

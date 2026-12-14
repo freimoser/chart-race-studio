@@ -247,13 +247,13 @@ const LABORDATEN_PB = {
   headers: ['Jahr', 'Digital empfangen', 'Digital gesendet'],
   rows: Object.keys(empfang).sort().map((j) => [j, empfang[j], versand[j]]),
 }
-// Arztbriefe digital empfangen bzw. versendet (PraxisBarometer, Arztpraxen ohne PT, jeder digitale Kanal ohne Fax), 2018–2025.
+// Arztbriefe digital empfangen bzw. versendet (PraxisBarometer, Arztpraxen ohne PT, jeder digitale Kanal ohne Fax), 2018–2026.
 const briefE = pb('pb_arztbrief_digital_empfang_arztpraxen'), briefV = pb('pb_arztbrief_digital_versand_arztpraxen')
 const ARZTBRIEF_PB = {
   headers: ['Jahr', 'Arztbriefe digital empfangen', 'Arztbriefe digital versendet'],
   rows: Object.keys(briefE).sort().map((j) => [j, briefE[j], briefV[j]]),
 }
-if (ARZTBRIEF_PB.rows.map((r) => r[0]).join() !== '2018,2019,2020,2021,2022,2023,2024,2025' || ARZTBRIEF_PB.rows.some((r) => !Number.isFinite(r[2]))) throw new Error('arztbrief-praxisbarometer: Jahre fehlen')
+if (ARZTBRIEF_PB.rows.map((r) => r[0]).join() !== '2018,2019,2020,2021,2022,2023,2024,2025,2026' || ARZTBRIEF_PB.rows.some((r) => !Number.isFinite(r[2]))) throw new Error('arztbrief-praxisbarometer: Jahre fehlen')
 
 // ---------- MVZ und Praxisformen (Post 8) ----------
 // Quellen und Definitionen: recherche/mvz.md. MVZ-Statistik (KBV) und Bundesarztregister weichen bei Personen bis
