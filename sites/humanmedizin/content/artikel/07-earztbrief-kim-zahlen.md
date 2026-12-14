@@ -23,6 +23,12 @@ Der eArztbrief ist nicht der Hauptgrund, warum Praxen KIM einsetzen. 2025 gingen
 
 Das zeigt auch das PraxisBarometer: Den Arztbrief empfingen 2018 13 Prozent der Arztpraxen überwiegend digital, 2025 87 und 2026 91 Prozent; digital versendet haben ihn 13, 65 und 71 Prozent. Empfangen ist leichter als Senden – für den Versand muss der Brief in der Praxissoftware entstehen, signiert und an die richtige KIM-Adresse adressiert werden.
 
+Der Weg zwischen den Praxen ist inzwischen überwiegend digital, der zum Krankenhaus nicht. 2026 kommunizieren 51,4 Prozent der Praxen mit anderen Praxen (nahezu) komplett oder mehrheitlich digital, 2018 waren es 6,2 Prozent. Mit Krankenhäusern sind es 14,0 Prozent; 63,0 Prozent der Praxen tauschen sich mit Kliniken noch überwiegend auf Papier aus. Dabei digitalisieren die Häuser selbst deutlich: Der [DigitalRadar Krankenhaus](https://www.digitalradar-krankenhaus.de/pressemitteilung-zu-den-ersten-ergebnissen-der-dritten-erhebung/) stieg von 33,3 Punkten (2021) auf 55,0 Punkte (2026). Nur kommt das bei den Praxen bisher kaum an.
+
+::grafik kommunikation-digital line
+
+Die Prozentwerte sind die Summe der beiden Antworten „(nahezu) komplett“ und „mehrheitlich digitalisiert“. Für 2020 gibt es keinen verlässlichen Wert; die Grafik verbindet 2019 und 2021 linear.
+
 Für Schnittstellenanbieter heißt das: Der Transport über KIM ist in der Breite angekommen. Offen ist vor allem, was mit dem Brief beim Empfänger passiert – ob er als strukturiertes Dokument in die Akte kommt oder als PDF-Anhang.
 
 ## Was die Zahl nicht sagt

@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_NERVEN, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
+import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, KOMMUNIKATION, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_NERVEN, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
 
 /**
  * Beispiel-Datensätze von „Humanmedizin in Zahlen“, alle mit recherchierten Zahlen.
@@ -204,6 +204,26 @@ export const SAMPLES: SampleDataset[] = [
     headers: DIGITALE_ANGEBOTE.headers,
     rows: DIGITALE_ANGEBOTE.rows,
     suggested: { chartType: 'line', topN: 3, decimals: 1, primaryAxisLabel: 'Prozent der Hausarztpraxen', colors: { 'Online-Rezeptbestellung': GRUEN, 'Online-Terminbuchung': BLAU, Terminerinnerung: '#eda100' } },
+  },
+  {
+    id: 'kommunikation-digital',
+    erstellt: '2026-12-15', geprueft: '2026-12-15',
+    category: 'vernetzung',
+    title: 'Digital unter Praxen, auf Papier mit Kliniken',
+    subtitle: 'Praxen, die überwiegend digital kommunizieren, in Prozent, 2018 bis 2026',
+    source: 'Quelle: PraxisBarometer Digitalisierung (KBV/IGES), über KBV-Gesundheitsdaten',
+    sourceUrl: 'https://www.kbv.de/infothek/zahlen-und-fakten/gesundheitsdaten/digitale-inneraerztliche-kommunikation',
+    unit: 'Prozent der Praxen',
+    description: '2026 kommuniziert gut jede zweite Praxis überwiegend digital mit anderen Praxen (51,4 Prozent), mit Krankenhäusern nur jede siebte (14,0 Prozent).',
+    dataInfo: [
+      'Gezählt wird der Anteil befragter vertragsärztlicher und -psychotherapeutischer Praxen, die ihre Kommunikation mit anderen Praxen (ambulant) bzw. mit Krankenhäusern als „(nahezu) komplett“ oder „mehrheitlich“ digitalisiert angeben. Gerechnet: Die Grafik zeigt die Summe dieser beiden veröffentlichten Anteile, auf 0,1 gerundet. Es ist eine jährliche Befragung, keine Vollerhebung.',
+      'Gerechnet und markiert: 2020 ist nicht belegt. Die KBV-Tabelle zeigt für Praxen und Krankenhäuser 2020 dieselben Werte (zusammen 1,6 Prozent), die IGES-Folien vom 10.11.2026 lassen das Jahr aus. Beide Werte 2020 sind linear zwischen 2019 und 2021 gerechnet (8,1 und 3,3 Prozent).',
+      'Gegenprobe: Die IGES-Folien 2026 nennen dieselbe Verteilung (ambulant „über 50 Prozent“, mit Kliniken „nur 14 Prozent“). Unabhängig davon steigt die Zahl der eArztbriefe über KIM laut gematik von 14,4 Millionen (2023) auf 45,2 Millionen (2025) – dieselbe Richtung wie die Kurve der Praxen.',
+      'Gegenläufiger Beleg: Die Krankenhäuser selbst digitalisieren deutlich. Der DigitalRadar-Score stieg von 33,3 Punkten (2021) über 42,4 auf 55,0 Punkte (2026, von 100). Er misst den digitalen Reifegrad im Haus, nicht den Austausch mit den Praxen – bei den Praxen kommt davon bisher wenig an. Mit Krankenhäusern kommunizieren 2026 noch 63,0 Prozent der Praxen überwiegend auf Papier (mehrheitlich 30,1, komplett 32,9 Prozent).',
+    ],
+    headers: KOMMUNIKATION.headers,
+    rows: KOMMUNIKATION.rows,
+    suggested: { chartType: 'line', topN: 2, decimals: 1, suffix: ' %', primaryAxisLabel: 'Prozent der Praxen', colors: { 'Mit anderen Praxen': GRUEN, 'Mit Krankenhäusern': ORANGE } },
   },
   {
     id: 'epa-nutzung',

@@ -731,6 +731,21 @@ export const DIGITALE_ANGEBOTE = {
   ],
 }
 
+export const KOMMUNIKATION = {
+  headers: ["Jahr","Mit anderen Praxen","Mit Krankenhäusern"],
+  rows: [
+    ["2018", 6.2, 1.3],
+    ["2019", 5.5, 1.5],
+    ["2020", 8.1, 3.3],
+    ["2021", 10.8, 5],
+    ["2022", 15.5, 6.3],
+    ["2023", 22.7, 7],
+    ["2024", 30.7, 6.6],
+    ["2025", 41.2, 12.3],
+    ["2026", 51.4, 14],
+  ],
+}
+
 export const PRAXISNETZE = {
   headers: ["Jahr","Basisstufe","Stufe 1","Stufe 2"],
   rows: [

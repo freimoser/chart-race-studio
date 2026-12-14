@@ -446,6 +446,20 @@ const DIGITALE_ANGEBOTE = {
 }
 for (const r of DIGITALE_ANGEBOTE.rows) if (r.slice(1).some((v) => v == null)) throw new Error(`digitale-angebote: Wert fehlt ${r}`)
 
+// ---------- Digitale Kommunikation: mit anderen Praxen und mit Krankenhäusern, 2018–2026 (PraxisBarometer, KBV I.1.7.2) ----------
+// Gezeigt: Anteil der Praxen, die (nahezu) komplett oder mehrheitlich digital kommunizieren = Summe zweier veröffentlichter
+// Anteile (gerechnet, auf 0,1 gerundet). 2020 ist nicht belegt: Die KBV zeigt für beide Gruppen dieselben Werte, die
+// IGES-Folien lassen das Jahr aus – linear zwischen 2019 und 2021 (stuetze), markiert in der Rohdatei und der Dateninfo.
+const KO = csv('praxis-kommunikation.csv')
+const ko = (j, g) => { const w = (k) => { const x = KO.find((z) => z.stichtag === `${j}-12-31` && z.reihe === `kommunikation_${g}_${k}`); return x ? Number(x.wert) : null }; const a = w('komplett_digital'), b = w('mehrheitlich_digital'); return a == null || b == null ? null : a + b }
+const koReihe = (g) => { const p = {}; for (const j of [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]) p[j] = ko(j, g); return (j) => Math.round(stuetze(p, j) * 10) / 10 }
+const koP = koReihe('praxen'), koK = koReihe('krankenhaeuser')
+const KOMMUNIKATION = {
+  headers: ['Jahr', 'Mit anderen Praxen', 'Mit Krankenhäusern'],
+  rows: Array.from({ length: 9 }, (_, i) => 2018 + i).map((j) => [String(j), koP(j), koK(j)]),
+}
+if (KOMMUNIKATION.rows.some((r) => r.slice(1).some((v) => !Number.isFinite(v)))) throw new Error('kommunikation-digital: Wert fehlt')
+
 // ---------- Anerkannte Praxisnetze nach Stufe, 2015–2024 (KBV-Monitoring) ----------
 // Alle Werte belegt; die drei Stufen ergeben in jedem Jahr die Gesamtzahl (geprüft).
 const PN = csv('praxisnetze.csv')
@@ -679,7 +693,7 @@ const GESAMT_1991 = Object.fromEntries(Object.entries(GESAMT).map(([j, v]) => [j
 // ---------- Ausgabe ----------
 const emit = (name, w) => `export const ${name} = {\n  headers: ${JSON.stringify(w.headers)},\n  rows: [\n${w.rows.map((r) => '    [' + r.map(lit).join(', ') + '],').join('\n')}\n  ],\n}\n`
 fs.writeFileSync('sites/humanmedizin/samples/data.ts', `// Automatisch erzeugt von sites/humanmedizin/scripts/build-samples.mjs aus sites/humanmedizin/data/raw/ – nicht von Hand editieren.\n/* eslint-disable */\n` +
-  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('PVS_FRAUEN', PVS_FRAUEN), emit('PVS_KINDER', PVS_KINDER), emit('PVS_ORTHO', PVS_ORTHO), emit('PVS_AUGEN', PVS_AUGEN), emit('PVS_HAUT', PVS_HAUT), emit('PVS_URO', PVS_URO), emit('PVS_NERVEN', PVS_NERVEN), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
+  [emit('PVS_ARZT', PVS_ARZT), emit('PVS_HERSTELLER', PVS_HERSTELLER), emit('PVS_ARZT_2007', PVS_ARZT_2007), emit('PVS_PSYCHO', PVS_PSYCHO), emit('PVS_AUFSTEIGER', PVS_AUFSTEIGER), emit('PVS_KIS', PVS_KIS), emit('PVS_SALDO', PVS_SALDO), emit('EARZTBRIEF_MONAT', EARZTBRIEF_MONAT), emit('AERZTE_PRAXISFORM', AERZTE_PRAXISFORM), emit('MVZ_ANZAHL', MVZ_ANZAHL), emit('LABOR_AERZTE', LABOR_AERZTE), emit('LABORDATEN_PB', LABORDATEN_PB), emit('PVS_ALLGEMEIN', PVS_ALLGEMEIN), emit('EREZEPT_MONAT', EREZEPT_MONAT), emit('KIM_NUTZUNG', KIM_NUTZUNG), emit('MVZ_STATUS', MVZ_STATUS), emit('LABOR_HONORAR', LABOR_HONORAR), emit('EINZELPRAXEN', EINZELPRAXEN), emit('ARZTBRIEF_PB', ARZTBRIEF_PB), emit('EAU_MONAT', EAU_MONAT), emit('PVS_INTERNISTEN', PVS_INTERNISTEN), emit('PVS_FRAUEN', PVS_FRAUEN), emit('PVS_KINDER', PVS_KINDER), emit('PVS_ORTHO', PVS_ORTHO), emit('PVS_AUGEN', PVS_AUGEN), emit('PVS_HAUT', PVS_HAUT), emit('PVS_URO', PVS_URO), emit('PVS_NERVEN', PVS_NERVEN), emit('MVZ_TYPEN', MVZ_TYPEN), emit('EPA_NUTZUNG', EPA_NUTZUNG), emit('FRAUENANTEIL', FRAUENANTEIL), emit('ANERKENNUNGEN', ANERKENNUNGEN), emit('MEDIZINSTUDIUM', MEDIZINSTUDIUM), emit('DIGITALE_ANGEBOTE', DIGITALE_ANGEBOTE), emit('KOMMUNIKATION', KOMMUNIKATION), emit('PRAXISNETZE', PRAXISNETZE), emit('TSS', TSS), emit('AU_FAELLE', AU_FAELLE), emit('EREZEPT_QUOTE', EREZEPT_QUOTE), emit('WEITERBILDUNG_AM', WEITERBILDUNG_AM), emit('APOTHEKEN', APOTHEKEN), emit('PVS_1991', PVS_1991)].join('\n'))
 const sortiert = (l) => [...l].sort((a, b) => a.system.localeCompare(b.system) || a.jahr - b.jahr)
 fs.writeFileSync(path.join(RAW, 'pvs-gerechnet.json'), JSON.stringify({
   hinweis: 'Von sites/humanmedizin/scripts/build-samples.mjs erzeugt. Jeder Wert der Datensätze, der nicht direkt aus einem KBV-Bericht (Jahresende) stammt, mit Methode. pvs-hersteller ist die Summe von pvs-installationen und hat dieselben gerechneten Werte. Alles andere ist belegt (pvs-kbv-installationen.csv, pvs-kbv-luecken-1998-2012.csv).',
