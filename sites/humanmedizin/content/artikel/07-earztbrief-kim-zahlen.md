@@ -15,6 +15,7 @@ bereit: ja
 - **Menge:** 14,4 Mio. eArztbriefe (2023), 32,3 Mio. (2024), 45,2 Mio. (2025), 51,4 Mio. Januar bis November 2026. Der bisher stärkste Monat war der Oktober 2026 mit 5,4 Millionen, vor dem März 2026 mit 5,2 Millionen.
 - **Kein gleichmäßiges Wachstum:** Von April bis September 2026 lagen die Monate zwischen 4,3 und 5,0 Millionen, im Oktober waren es 5,4 Millionen, so viele wie nie. Im November waren es wieder 4,6 Millionen, so viele wie im November 2025. Der Oktober war damit eher ein Ausreißer als ein neuer Anstieg; das Wachstum zum Vorjahr hat sich 2026 bei etwa einem Viertel eingependelt.
 - **Nutzung:** Laut PraxisBarometer Digitalisierung 2025 nutzen 82 Prozent der Arztpraxen mit TI-Anschluss den eArztbrief über [KIM](../artikel/begriffe-praxis-it.html#kim), in psychotherapeutischen Praxen 22 Prozent. Laut Kurzbericht 2026 tauschen 87 Prozent der Arztpraxen eArztbriefe über KIM aus (plus 5 Punkte).
+- **Praxen und Kliniken:** 51,4 Prozent der Praxen kommunizieren 2026 überwiegend digital mit anderen Praxen, nur 14,0 Prozent mit Krankenhäusern (PraxisBarometer).
 - **Software:** Systeme mit 88,9 Prozent der Installationen ärztlicher Systeme haben die KBV-Zulassung für den eArztbrief. [1-Click-Abrechnung](../artikel/begriffe-praxis-it.html#1-click-abrechnung) über KIM können alle, seit KV-Connect am 20.10.2025 abgeschaltet wurde.
 
 ## Ein Teil des KIM-Verkehrs, nicht der größte
@@ -42,6 +43,8 @@ Für Schnittstellenanbieter heißt das: Der Transport über KIM ist in der Breit
 
 Die gematik veröffentlicht einen Zähler seit 01.08.2021, jeweils um 0 Uhr UTC. Jeder Monatswert der Grafik ist die Differenz zweier Monatsendstände, ein Monat reicht dadurch vom Vortag des Monatsletzten bis zum Vortag des nächsten. Die Jahressummen sind gleich den Differenzen der Jahresendstände. Der Anteil der Installationen mit Zulassung ist aus der KBV-Installationsstatistik (Ende 2025) und dem Zulassungsverzeichnis (Stand 21.10.2026) gerechnet, der Anteil des eArztbriefs am KIM-Verkehr aus den beiden Zählern. Die Werte des PraxisBarometers sind veröffentlichte Prozente.
 
+Die Grafik zur Kommunikation mit Praxen und Krankenhäusern addiert zwei veröffentlichte Anteile („(nahezu) komplett“ und „mehrheitlich digitalisiert“). Das Jahr 2020 ist nicht belegt: Die KBV-Tabelle zeigt für beide Gruppen dieselben Werte, die IGES-Folien lassen das Jahr aus. Beide Werte 2020 sind deshalb linear zwischen 2019 und 2021 gerechnet (8,1 und 3,3 Prozent).
+
 ## Quelle und Methode
 
 gematik, [TI-Dashboard, Verlauf KIM](https://ti-lage.prod.ccs.gematik.solutions/d/_v5YC1HVk/ti-dashboard-verlauf-kim); KBV/IGES, [PraxisBarometer Digitalisierung](https://www.kbv.de/infothek/zahlen-und-fakten/studien-und-berichte/praxisbarometer-digitalisierung) 2018–2026 (Welle 2026: IGES, [Kurzbericht](https://www.iges.com/sites/igesgruppe/iges/content/e2622/e2634/e16852/e45347/e16696/e16698/attr_objs16700/KurzberichtPraxisbarometer2026_cov_ger.pdf) und [Folien](https://www.iges.com/sites/igesgruppe/iges/content/e2622/e2634/e16852/e45347/e16696/e16698/attr_objs16704/Pressegespraech_Praxisbarometer_20261110_IGES_ger.pdf) vom 10.11.2026, abgerufen am 15. Dezember 2026); Kassenärztliche Bundesvereinigung, [Zulassungsverzeichnisse](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/) (eArztbrief, Stand 21.10.2026) und [Installationsstatistiken](https://www.kbv.de/infothek/zahlen-und-fakten/pvs-installationsstatistiken); Vergütung und Empfangspflicht laut [KBV, eArztbrief](https://www.kbv.de/praxis/digitalisierung/anwendungen/earztbrief); Abschaltung von KV-Connect laut [KV Bayerns](https://www.kvb.de/fileadmin/kvb/Mitglieder/Service/Serviceschreiben/2025-DS/KVB-RS-250821-Abschaltung-KV-Connect-ab-201025.pdf). TI-Dashboard abgerufen am 10. Dezember 2026, alle anderen Quellen am 22. Oktober 2026. Welche Systeme welche Zulassung haben, steht in [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html); wie es bei den Labordaten aussieht, in [LDT-Befunde ja, Aufträge kaum](labordaten-ldt-praxissoftware.html).
@@ -63,3 +66,7 @@ Seltener: Laut PraxisBarometer 2025 nutzen 22 Prozent der psychotherapeutischen 
 ### Was bekommt eine Praxis für einen eArztbrief?
 
 Laut KBV 28 Cent für den Versand (GOP 86900) und 27 Cent für den Empfang (GOP 86901), zusammen höchstens 23,40 Euro je Quartal und Arzt. Seit 30. Juni 2024 müssen Praxen eArztbriefe mindestens empfangen können.
+
+### Kommunizieren Arztpraxen digital mit Krankenhäusern?
+
+Selten. Laut PraxisBarometer Digitalisierung 2026 tauschen sich 14,0 Prozent der Praxen (nahezu) komplett oder mehrheitlich digital mit Krankenhäusern aus, 63,0 Prozent überwiegend auf Papier. Mit anderen Praxen sind es 51,4 Prozent digital. Die Kliniken selbst digitalisieren: Ihr DigitalRadar-Score stieg von 33,3 Punkten (2021) auf 55,0 Punkte (2026).
