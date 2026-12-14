@@ -2,5 +2,5 @@
   "beispieleErstNachVeroeffentlichung": true,
   "artikelLive": true,
   "vorschauPosts": 4,
-  "datensaetzeOhnePost": ["pvs-installationen-2007", "mvz-anzahl", "pvs-frauenaerzte", "pvs-kinderaerzte", "pvs-orthopaeden", "pvs-augenaerzte", "pvs-hautaerzte", "pvs-urologen"]
+  "datensaetzeOhnePost": ["pvs-installationen-2007", "mvz-anzahl", "pvs-frauenaerzte", "pvs-kinderaerzte", "pvs-orthopaeden", "pvs-augenaerzte", "pvs-hautaerzte", "pvs-urologen", "pvs-internisten"]
 }

@@ -29,7 +29,7 @@ if (ZEILEN.length !== 460) throw new Error(`erwartet 460 Zeilen, gefunden ${ZEIL
 /** KBV-Arztgruppe → Anker, Überschrift (Gruppe und Fachgebiet, wie gesucht wird), Hinweis zur Abgrenzung. */
 const GRUPPEN = {
   'Allgemeinmediziner': { id: 'allgemeinmedizin', fach: 'Allgemeinmedizin', grafik: 'pvs-allgemeinmediziner', artikel: 'praxissoftware-allgemeinmediziner', hinweis: 'Hausärztlich tätige Internisten zählt die KBV bei den Internisten, nicht hier.' },
-  'Internisten': { id: 'innere-medizin', fach: 'Innere Medizin', hinweis: 'Die Gruppe umfasst fachärztliche und hausärztlich tätige Internisten.' },
+  'Internisten': { id: 'innere-medizin', fach: 'Innere Medizin', grafik: 'pvs-internisten', artikel: 'praxissoftware-fachaerzte', hinweis: 'Die Gruppe umfasst fachärztliche und hausärztlich tätige Internisten.' },
   'Psychotherapeuten': { id: 'psychotherapie', fach: 'Psychotherapie', hinweis: 'Fast alle Installationen von Elefant und psyprax stehen in dieser Gruppe.' },
   'Frauenärzte': { id: 'gynaekologie', fach: 'Gynäkologie', grafik: 'pvs-frauenaerzte', seit: 2021, artikel: 'praxissoftware-fachaerzte' },
   'Kinderärzte': { id: 'kinderheilkunde', fach: 'Kinder- und Jugendmedizin', grafik: 'pvs-kinderaerzte', artikel: 'praxissoftware-fachaerzte' },
