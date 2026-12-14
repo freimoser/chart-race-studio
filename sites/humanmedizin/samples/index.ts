@@ -187,7 +187,7 @@ export const SAMPLES: SampleDataset[] = [
   },
   {
     id: 'digitale-angebote',
-    erstellt: '2026-10-29', geprueft: '2026-10-29',
+    erstellt: '2026-10-29', geprueft: '2026-12-15',
     category: 'vernetzung',
     title: 'Hausarztpraxis online: Rezept vor Termin',
     subtitle: 'Hausärztliche Praxen mit digitalem Angebot für Patienten, in Prozent, 2018 bis 2025',
@@ -198,6 +198,7 @@ export const SAMPLES: SampleDataset[] = [
     dataInfo: [
       'Gezählt wird der Anteil befragter hausärztlicher Praxen, die ihren Patientinnen und Patienten das jeweilige digitale Angebot machen (PraxisBarometer Digitalisierung, jährliche Befragung; KBV-Gesundheitsdaten, gerundet auf 0,1). Alle Werte sind belegt, keiner ist gerechnet; der Einbruch der Terminerinnerung 2019 steht so in der Befragung.',
       'Nicht im Bild: die Videosprechstunde (erst ab 2020 abgefragt, bei Hausärzten 2025 25,3 Prozent) und die Verordnung digitaler Gesundheitsanwendungen (ab 2022). Gezeigt werden nur Angebote, die alle acht Jahre abgefragt wurden.',
+      'Neue Welle 2026 (geprüft 15.12.2026): Die KBV zeigt die Werte 2018 bis 2025 unverändert, für 2026 Online-Rezeptbestellung 53,0 Prozent (weniger als 2025) und Terminerinnerung 22,3 Prozent. Die Online-Terminbuchung führt sie 2026 nicht mehr auf, auch nicht rückwirkend; die Grafik endet deshalb mit 2025, statt eine Reihe ohne Wert für 2026 zu zeigen.',
       'Zweitquelle aus Sicht der Patienten: Laut Bitkom hatten 2019 26 Prozent und 2023 36 Prozent der Menschen ab 16 Jahren schon einmal online einen Arzttermin vereinbart – dieselbe Richtung.',
     ],
     headers: DIGITALE_ANGEBOTE.headers,

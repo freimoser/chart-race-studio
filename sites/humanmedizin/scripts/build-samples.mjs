@@ -437,6 +437,7 @@ for (const r of MEDIZINSTUDIUM.rows) if (r.slice(1).some((v) => v == null)) thro
 
 // ---------- Digitale Angebote hausärztlicher Praxen, 2018–2025 (PraxisBarometer über KBV-Gesundheitsdaten) ----------
 // Nur Angebote, die in allen acht Jahren abgefragt wurden (Videosprechstunde erst ab 2020, DiGA ab 2022 – nicht im Bild).
+// Welle 2026 steht in der Rohdatei, aber ohne Online-Terminbuchung (von der KBV nicht mehr ausgewiesen): Grafik bis 2025.
 const DA = csv('praxis-digitale-angebote.csv')
 const da = (j, n) => { const x = DA.find((z) => z.stichtag === `${j}-12-31` && z.reihe === `pb_angebot_${n}_hausaerztlich`); return x ? Number(x.wert) : null }
 const DIGITALE_ANGEBOTE = {
