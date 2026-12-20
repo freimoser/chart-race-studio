@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Datenherkunft: Quellen und Methode aller Datensätze</title>
-    <meta name="dcterms.modified" content="2026-11-26" />
+    <meta name="dcterms.modified" content="2026-12-20" />
     <meta name="description" content="Für jeden Beispiel-Datensatz: Quelle, Zeitraum, Annahmen, was für die Grafik aufbereitet wurde und wann zuletzt geprüft." />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="../favicon-96.png" sizes="96x96" type="image/png" />
@@ -453,6 +453,73 @@
           verwendet ist Destatis. Beschäftigte 2013 bis 2025 aus den Heften „Beschäftigte nach Berufen“ (Tabellen SVB I und II); 2020 nur automatisch ausgelesen und nicht selbst geprüft, 2023 fehlt, weil die Seite der Bundesagentur den Abruf sperrte (HTTP 429).
         </p>
         <p class="meta">Recherchiert 26.11.2026 · zuletzt geprüft 26.11.2026</p>
+
+        <h2 id="heimtierhandel">Illegaler Heimtierhandel (Datensatz heimtierhandel)</h2>
+        <p>
+          <strong>Quelle:</strong> Deutscher Tierschutzbund, Auswertung Illegaler Heimtierhandel 2025, Tabelle 1 (Tiere nach
+          Tierart) und Tabelle 2 (Fälle). Alles in <code>data/raw/ds38-heimtierhandel.json</code>. <strong>Zeitraum:</strong> 2014 bis 2025.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> Nichts. Nur bekannt gewordene Fälle (Hellfeld), eine Quelle; eine amtliche Reihe der
+          Hundeeinfuhren (TRACES) ist nicht veröffentlicht. Andere Tierarten wegen Großfunden (2017, 2025) nicht in der Grafik.
+          Die englische Zusammenfassung nennt 2025 250 statt 257 Fälle.
+        </p>
+        <p class="meta">Recherchiert 18.12.2026 · zuletzt geprüft 20.12.2026</p>
+
+        <h2 id="tierkliniken">Tierkliniken (Datensatz tierkliniken)</h2>
+        <p>
+          <strong>Quelle:</strong> Bundestierärztekammer, Statistik (Deutsches Tierärzteblatt), Tabelle „Zahl der tierärztlichen
+          Praxen und Kliniken“, Jahrgänge 2009 bis 2025, Stand je 31.12. PDFs in <code>data/raw/quellen-feiertage/</code>, Werte in
+          <code>data/raw/ds39-tierkliniken.json</code>. <strong>Zeitraum:</strong> Grafik 2012 bis 2025, gesamt ab 2009.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> Ab 2012 alle Bundeswerte als Summe der 17 Kammern (die BTK nennt keine Summe); Kleintier und
+          Pferd 2012 bis 2017 von Hand ausgelesen. Kontrolle: 2018 (216/123/63) und 2025 (129/56/59) treffen BTK- und Pressezahlen.
+          Brüche: Bayern teils geschätzt, Baden-Württemberg seit 2019 ohne Kettenstandorte, Westfalen-Lippe 2013 einmalig 41
+          (davon 20 Nutztierkliniken). Notdienstgebühr: GOT 2022, § 4.
+        </p>
+        <p class="meta">Recherchiert 18.12.2026 · zuletzt geprüft 20.12.2026</p>
+
+        <h2 id="gaensefleisch">Gänsefleisch (Datensätze gaensefleisch, gaensefleisch-erzeugung)</h2>
+        <p>
+          <strong>Quelle:</strong> BLE, Versorgungsbilanz Fleisch, neue Methode 2010 bis 2025 (Tabelle 0200503, 2025 vorläufig)
+          und alte Methode 1991 bis 2022 (Tabelle 0203290); Statistisches Bundesamt, Schlachtungen 41322-0001 und Zahl der Woche
+          45/2024 (Herkunft der Einfuhr). Alles in <code>data/raw/ds40-gaensefleisch.json</code>.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> Kurze Reihe nichts. Lange Erzeugungsreihe: 1991 bis 2009 aus der alten Methode, über das
+          Überlappungsjahr 2010 verkettet (Faktor 0,965); in den anderen Überlappungsjahren schwankt das Verhältnis zwischen 0,92
+          und 0,97. Verbrauch und Einfuhr nicht verkettet, weil die neue Methode Ausfuhr und Verbrauch anders zählt.
+        </p>
+        <p class="meta">Recherchiert 18.12.2026 · zuletzt geprüft 20.12.2026</p>
+
+        <h2 id="silvester">Feuerwerk und Silvester (Datensätze feuerwerk-einfuhr, silvester-hunde)</h2>
+        <p>
+          <strong>Quelle:</strong> Einfuhr: Eurostat Comext DS-045409, Warennummer 3604 10, Monatswerte summiert; Gegenprobe
+          Statistisches Bundesamt (2018 rund 47.400 t, 2025 knapp 51.100 t). Vermisste Hunde: TASSO-Pressemitteilungen 2019, 2023,
+          2024, 2026; PETBOOK vom 05.01.2023 nach TASSO (2020/21, 2021/22); Saarländischer Rundfunk nach TASSO (2024/25).
+          Angst vor Feuerwerk: Riemer 2019 (PLoS One), Riemer 2020 (Journal of Veterinary Behavior), Salonen und andere 2020
+          (Scientific Reports). In <code>data/raw/ds41-feuerwerk-einfuhr.json</code> und <code>ds42-tasso-silvester.json</code>.
+          <strong>Zeitraum:</strong> Einfuhr 2000 bis 2025, Hunde Jahreswechsel 2018/19 bis 2025/26.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> Hunde zum Jahreswechsel 2019/20: TASSO nennt 712 Tiere und „mehr als 400“ Hunde; 712 × mittlerer
+          Hundeanteil der Nachbarjahre (65,4 und 61,3 Prozent) = 451. Verhältnis zu einem normalen Tag (2026: 72 Hunde je Tag)
+          berechnet. Nur bei TASSO registrierte Tiere.
+        </p>
+        <p class="meta">Recherchiert 18.12.2026 · zuletzt geprüft 20.12.2026</p>
+
+        <h2 id="staatspruefungen">Staatsprüfungen Tiermedizin (Datensatz staatspruefungen-tiermedizin)</h2>
+        <p>
+          <strong>Quelle:</strong> Bundestierärztekammer, Statistik 2025, Tabelle 9 „Staatsprüfungen“ (Angaben der fünf
+          veterinärmedizinischen Bildungsstätten); Gegenprobe Statistisches Bundesamt 21311-0003 (Studierende Tiermedizin).
+          In <code>data/raw/ds43-staatspruefungen-tiermedizin.json</code>. <strong>Zeitraum:</strong> 1990 bis 2025.
+        </p>
+        <p>
+          <strong>Gerechnet:</strong> Frauen = bestandene Prüfungen weiblich (Deutsche und ohne deutsche Staatsangehörigkeit),
+          Männer = gesamt minus weiblich, Anteile. Keine Approbationen: Die erteilen die Länder, eine Bundesstatistik fehlt.
+        </p>
+        <p class="meta">Recherchiert 18.12.2026 · zuletzt geprüft 20.12.2026</p>
 
         <h2 id="tierarzneimittel">Tierarzneimittel nach Tierart</h2>
         <p>

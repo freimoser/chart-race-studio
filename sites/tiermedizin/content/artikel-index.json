@@ -540,6 +540,17 @@
   },
   {
     "art": "auswertung",
+    "slug": "feuerwerk-silvester-tiere",
+    "titel": "Silvester-Feuerwerk: Einfuhr auf Rekord, Hunde in Panik",
+    "beschreibung": "51.075 Tonnen Feuerwerk führte Deutschland 2025 ein, so viel wie nie seit 2000. Zum Jahreswechsel entlaufen bis zu 667 Hunde in zwei Tagen. Die Zahlen.",
+    "frage": "Wie viele Hunde entlaufen an Silvester?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
     "slug": "gehalt-tierarzt",
     "titel": "Gehalt Tierarzt 2025: brutto und netto nach Berufsjahren",
     "beschreibung": "Angestellte Tierärzte verdienen zum Einstieg 3.701 Euro brutto im Monat, netto rund 2.440. Ärzte bekommen ein Drittel mehr, die Preise stiegen schneller.",
@@ -551,12 +562,56 @@
   },
   {
     "art": "auswertung",
+    "slug": "hund-angst-silvester",
+    "titel": "Hund hat Angst an Silvester: was laut Studien hilft",
+    "beschreibung": "52 Prozent der Hunde haben zumindest teilweise Angst vor Feuerwerk. Laut 1.225 Haltern helfen Medikament und Training, Pheromone kaum mehr als Placebo.",
+    "frage": "Was hilft Hunden gegen Angst an Silvester?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
+    "slug": "illegaler-welpenhandel",
+    "titel": "Illegaler Welpenhandel: Zahlen von 2014 bis 2025",
+    "beschreibung": "1.938 Hunde in aufgedeckten Fällen illegalen Handels 2021, fünfmal so viele wie 2019. 2025 waren es 598. Die Zahlen des Tierschutzbunds seit 2014.",
+    "frage": "Wie viele Welpen werden illegal gehandelt?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
+    "slug": "jahresrueckblick-tiermedizin-2026",
+    "titel": "Tiermedizin 2026: der Jahresrückblick in vier Grafiken",
+    "beschreibung": "Mehr angestellte Tierärzte als Inhaber, 15,7 Mio. Katzen, 577 Kettenstandorte, 67 Prozent weniger Antibiotika: Was sich in der Tiermedizin gedreht hat.",
+    "frage": "Wie hat sich die Tiermedizin in Deutschland verändert?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
     "slug": "nachfolge-tierarztpraxis",
     "titel": "Nachfolge in der Tierarztpraxis: wer übernimmt?",
     "beschreibung": "Jede fünfte Tierärztin oder jeder fünfte Tierarzt in der Praxis ist 60 oder älter. 3.000 bis 5.000 Praxen brauchen in zehn Jahren eine Nachfolge.",
     "frage": "Wer übernimmt die Tierarztpraxen in Deutschland?",
     "stand": "2026-10-13",
     "geaendert": "2026-10-13",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
+    "slug": "neue-tieraerzte-staatsexamen",
+    "titel": "Neue Tierärztinnen: 89 Prozent der Absolventen sind Frauen",
+    "beschreibung": "2025 bestanden 803 Frauen und 102 Männer das Staatsexamen in Tiermedizin. 1995 waren es noch 392 Männer. Die Reihe der Bundestierärztekammer seit 1990.",
+    "frage": "Wie viele Tierärzte machen jedes Jahr ihren Abschluss?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
     "bereit": true,
     "live": true
   },
@@ -606,6 +661,17 @@
   },
   {
     "art": "auswertung",
+    "slug": "tierkliniken-deutschland",
+    "titel": "Tierkliniken in Deutschland: 129 statt 294, minus 56 Prozent",
+    "beschreibung": "2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken blieben fast stabil. Dazu: was der Notdienst kostet.",
+    "frage": "Wie viele Tierkliniken gibt es in Deutschland?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
     "slug": "tiermedizinische-fachangestellte",
     "titel": "Tiermedizinische Fachangestellte: Zahl, Ausbildung, Gehalt",
     "beschreibung": "27.198 Tiermedizinische Fachangestellte arbeiten sozialversicherungspflichtig, fast doppelt so viele wie 2013. Neue Ausbildungsverträge sinken seit 2021.",
@@ -623,6 +689,17 @@
     "frage": "Wie viele Überstunden machen Tierärztinnen und Tierärzte?",
     "stand": "2026-10-09",
     "geaendert": "2026-10-09",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
+    "slug": "weihnachtsgans-herkunft",
+    "titel": "Weihnachtsgans: Nur jede fünfte kommt aus Deutschland",
+    "beschreibung": "2025 kamen 2,6 von 13,2 Tausend Tonnen Gänsefleisch aus Deutschland, der Rest meist aus Polen und Ungarn. Der Verbrauch hat sich seit 2010 fast halbiert.",
+    "frage": "Woher kommt die Weihnachtsgans?",
+    "stand": "2026-12-20",
+    "geaendert": "2026-12-20",
     "bereit": true,
     "live": true
   },

@@ -1,0 +1,71 @@
+{
+ "quelle": "TASSO e.V., Vermisstmeldungen registrierter Tiere am 31.12. und 1.1.; Jahr = Neujahr (2026 = Jahreswechsel 2025/26)",
+ "abgerufen": "2026-12-20",
+ "hinweis": "2020 (Jahreswechsel 2019/20) gerechnet: TASSO nennt 712 Tiere und „mehr als 400“ Hunde; Hundeanteil als Mittel der Nachbarjahre (2019: 65,4 %, 2021: 61,3 %) = 451. Normaler Tag laut TASSO: etwa 100 Hunde (2019), 88 (2023), 84 (2024), 72 (2026).",
+ "rows": [
+  {
+   "date": "2019",
+   "name": "Hunde",
+   "value": 416,
+   "gerechnet": false,
+   "beleg": "TASSO-Pressemitteilung 11.12.2019: mindestens 416 Hunde, mehr als 630 Tiere",
+   "tiere_gesamt": 636
+  },
+  {
+   "date": "2020",
+   "name": "Hunde",
+   "value": 451,
+   "gerechnet": true,
+   "beleg": "TASSO-Newsletter 2020: 712 Tiere, „mehr als 400“ Hunde",
+   "tiere_gesamt": 712
+  },
+  {
+   "date": "2021",
+   "name": "Hunde",
+   "value": 331,
+   "gerechnet": false,
+   "beleg": "PETBOOK 05.01.2023 nach TASSO: 331 Hunde",
+   "tiere_gesamt": 540
+  },
+  {
+   "date": "2022",
+   "name": "Hunde",
+   "value": 454,
+   "gerechnet": false,
+   "beleg": "PETBOOK 05.01.2023 nach TASSO: 454 Hunde",
+   "tiere_gesamt": 729
+  },
+  {
+   "date": "2023",
+   "name": "Hunde",
+   "value": 667,
+   "gerechnet": false,
+   "beleg": "TASSO-Pressemitteilung 2023 „Trauriger Rekord“: 667 Hunde, 500 Katzen",
+   "tiere_gesamt": 1167
+  },
+  {
+   "date": "2024",
+   "name": "Hunde",
+   "value": 457,
+   "gerechnet": false,
+   "beleg": "TASSO-Pressemitteilung 2024: 457 Hunde, 423 Katzen",
+   "tiere_gesamt": 880
+  },
+  {
+   "date": "2025",
+   "name": "Hunde",
+   "value": 428,
+   "gerechnet": false,
+   "beleg": "SR nach TASSO: 428 Hunde, 395 Katzen",
+   "tiere_gesamt": 823
+  },
+  {
+   "date": "2026",
+   "name": "Hunde",
+   "value": 376,
+   "gerechnet": false,
+   "beleg": "TASSO/dpa 2026: 376 Hunde, 507 Katzen",
+   "tiere_gesamt": 883
+  }
+ ]
+}

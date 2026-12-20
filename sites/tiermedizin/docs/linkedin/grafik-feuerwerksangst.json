@@ -1,0 +1,31 @@
+{
+  "_herkunft": "Riemer S. (2020): Effectiveness of treatments for firework fears in dogs. Journal of Veterinary Behavior; Preprint bioRxiv 10.1101/663294, Abstract. Online-Umfrage, 1.225 Halter; Anteil der Halter, die ein Mittel als wirksam einschätzen. Medikament N=202, Entspannungstraining N=433, Geräusch-CDs N=377, Druckweste N=300, alternative Mittel je Kategorie N=183–316 (Pheromone, Kräuter, Nahrungsergänzung, ätherische Öle, Homöopathie, Bachblüten: 27–35 %, Balken = Obergrenze). Gegenkonditionierung (N=694) „über 70 %“ – ohne genauen Wert, deshalb nur im Text.",
+  "titel": "Was Hunden gegen Angst vor Feuerwerk hilft",
+  "untertitel": "Anteil der Halter, die das Mittel bei ihrem Hund wirksam finden (Umfrage, 1.225 Halter)",
+  "jahr": "2020",
+  "einheit": " %",
+  "max": 100,
+  "quelle": "Quelle: Riemer, Journal of Veterinary Behavior 2020 (Online-Umfrage, Selbstauskunft der Halter)",
+  "balken": [
+    {
+      "name": "Medikament vom Tierarzt",
+      "wert": 70
+    },
+    {
+      "name": "Entspannungstraining",
+      "wert": 69
+    },
+    {
+      "name": "Geräusch-CDs (Gewöhnung)",
+      "wert": 55
+    },
+    {
+      "name": "Druckweste",
+      "wert": 44
+    },
+    {
+      "name": "Pheromone, Kräuter, Homöopathie u. a. (27–35 %)",
+      "wert": 35
+    }
+  ]
+}

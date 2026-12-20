@@ -1,0 +1,537 @@
+{
+ "quelle": "Bundestierärztekammer, Statistik 2025 (DTBl), Tab. 9 „Staatsprüfungen“: bestandene Staatsprüfungen Veterinärmedizin, Deutsche und ohne deutsche Staatsangehörigkeit, gesamt und weiblich, 1990–2025; Quelle der BTK: die veterinärmedizinischen Bildungsstätten",
+ "url": "https://www.bundestieraerztekammer.de/btk/statistik/downloads/2025_korr.pdf",
+ "gegenprobe": "Destatis 21311-0003, Studierende Tiermedizin/Veterinärmedizin (SF156), Wintersemester 1998/99–2025/26",
+ "abgerufen": "2026-12-20",
+ "hinweis": "Frauen und Männer = Deutsche plus ohne deutsche Staatsangehörigkeit, Männer als Differenz gesamt minus weiblich (gerechnet). Nicht bestandene Prüfungen nicht gezählt. 2018 und 2020–2025 fehlen bei den nicht bestandenen Prüfungen die Angaben aus Gießen; die bestandenen sind vollständig.",
+ "rows": [
+  {
+   "date": "1990",
+   "name": "Frauen",
+   "value": 450
+  },
+  {
+   "date": "1990",
+   "name": "Männer",
+   "value": 311
+  },
+  {
+   "date": "1991",
+   "name": "Frauen",
+   "value": 473
+  },
+  {
+   "date": "1991",
+   "name": "Männer",
+   "value": 323
+  },
+  {
+   "date": "1992",
+   "name": "Frauen",
+   "value": 583
+  },
+  {
+   "date": "1992",
+   "name": "Männer",
+   "value": 389
+  },
+  {
+   "date": "1993",
+   "name": "Frauen",
+   "value": 636
+  },
+  {
+   "date": "1993",
+   "name": "Männer",
+   "value": 371
+  },
+  {
+   "date": "1994",
+   "name": "Frauen",
+   "value": 566
+  },
+  {
+   "date": "1994",
+   "name": "Männer",
+   "value": 356
+  },
+  {
+   "date": "1995",
+   "name": "Frauen",
+   "value": 619
+  },
+  {
+   "date": "1995",
+   "name": "Männer",
+   "value": 392
+  },
+  {
+   "date": "1996",
+   "name": "Frauen",
+   "value": 689
+  },
+  {
+   "date": "1996",
+   "name": "Männer",
+   "value": 381
+  },
+  {
+   "date": "1997",
+   "name": "Frauen",
+   "value": 690
+  },
+  {
+   "date": "1997",
+   "name": "Männer",
+   "value": 278
+  },
+  {
+   "date": "1998",
+   "name": "Frauen",
+   "value": 680
+  },
+  {
+   "date": "1998",
+   "name": "Männer",
+   "value": 174
+  },
+  {
+   "date": "1999",
+   "name": "Frauen",
+   "value": 793
+  },
+  {
+   "date": "1999",
+   "name": "Männer",
+   "value": 180
+  },
+  {
+   "date": "2000",
+   "name": "Frauen",
+   "value": 703
+  },
+  {
+   "date": "2000",
+   "name": "Männer",
+   "value": 178
+  },
+  {
+   "date": "2001",
+   "name": "Frauen",
+   "value": 741
+  },
+  {
+   "date": "2001",
+   "name": "Männer",
+   "value": 189
+  },
+  {
+   "date": "2002",
+   "name": "Frauen",
+   "value": 698
+  },
+  {
+   "date": "2002",
+   "name": "Männer",
+   "value": 199
+  },
+  {
+   "date": "2003",
+   "name": "Frauen",
+   "value": 674
+  },
+  {
+   "date": "2003",
+   "name": "Männer",
+   "value": 146
+  },
+  {
+   "date": "2004",
+   "name": "Frauen",
+   "value": 714
+  },
+  {
+   "date": "2004",
+   "name": "Männer",
+   "value": 170
+  },
+  {
+   "date": "2005",
+   "name": "Frauen",
+   "value": 738
+  },
+  {
+   "date": "2005",
+   "name": "Männer",
+   "value": 124
+  },
+  {
+   "date": "2006",
+   "name": "Frauen",
+   "value": 764
+  },
+  {
+   "date": "2006",
+   "name": "Männer",
+   "value": 124
+  },
+  {
+   "date": "2007",
+   "name": "Frauen",
+   "value": 765
+  },
+  {
+   "date": "2007",
+   "name": "Männer",
+   "value": 132
+  },
+  {
+   "date": "2008",
+   "name": "Frauen",
+   "value": 747
+  },
+  {
+   "date": "2008",
+   "name": "Männer",
+   "value": 116
+  },
+  {
+   "date": "2009",
+   "name": "Frauen",
+   "value": 818
+  },
+  {
+   "date": "2009",
+   "name": "Männer",
+   "value": 136
+  },
+  {
+   "date": "2010",
+   "name": "Frauen",
+   "value": 825
+  },
+  {
+   "date": "2010",
+   "name": "Männer",
+   "value": 119
+  },
+  {
+   "date": "2011",
+   "name": "Frauen",
+   "value": 873
+  },
+  {
+   "date": "2011",
+   "name": "Männer",
+   "value": 111
+  },
+  {
+   "date": "2012",
+   "name": "Frauen",
+   "value": 867
+  },
+  {
+   "date": "2012",
+   "name": "Männer",
+   "value": 112
+  },
+  {
+   "date": "2013",
+   "name": "Frauen",
+   "value": 838
+  },
+  {
+   "date": "2013",
+   "name": "Männer",
+   "value": 143
+  },
+  {
+   "date": "2014",
+   "name": "Frauen",
+   "value": 832
+  },
+  {
+   "date": "2014",
+   "name": "Männer",
+   "value": 161
+  },
+  {
+   "date": "2015",
+   "name": "Frauen",
+   "value": 838
+  },
+  {
+   "date": "2015",
+   "name": "Männer",
+   "value": 139
+  },
+  {
+   "date": "2016",
+   "name": "Frauen",
+   "value": 809
+  },
+  {
+   "date": "2016",
+   "name": "Männer",
+   "value": 128
+  },
+  {
+   "date": "2017",
+   "name": "Frauen",
+   "value": 823
+  },
+  {
+   "date": "2017",
+   "name": "Männer",
+   "value": 144
+  },
+  {
+   "date": "2018",
+   "name": "Frauen",
+   "value": 795
+  },
+  {
+   "date": "2018",
+   "name": "Männer",
+   "value": 121
+  },
+  {
+   "date": "2019",
+   "name": "Frauen",
+   "value": 785
+  },
+  {
+   "date": "2019",
+   "name": "Männer",
+   "value": 143
+  },
+  {
+   "date": "2020",
+   "name": "Frauen",
+   "value": 798
+  },
+  {
+   "date": "2020",
+   "name": "Männer",
+   "value": 124
+  },
+  {
+   "date": "2021",
+   "name": "Frauen",
+   "value": 778
+  },
+  {
+   "date": "2021",
+   "name": "Männer",
+   "value": 130
+  },
+  {
+   "date": "2022",
+   "name": "Frauen",
+   "value": 774
+  },
+  {
+   "date": "2022",
+   "name": "Männer",
+   "value": 107
+  },
+  {
+   "date": "2023",
+   "name": "Frauen",
+   "value": 802
+  },
+  {
+   "date": "2023",
+   "name": "Männer",
+   "value": 131
+  },
+  {
+   "date": "2024",
+   "name": "Frauen",
+   "value": 775
+  },
+  {
+   "date": "2024",
+   "name": "Männer",
+   "value": 136
+  },
+  {
+   "date": "2025",
+   "name": "Frauen",
+   "value": 803
+  },
+  {
+   "date": "2025",
+   "name": "Männer",
+   "value": 102
+  },
+  {
+   "date": "1998",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 77.5,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "1999",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 79.3,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2000",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 80.4,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2001",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 81.5,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2002",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 81.9,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2003",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 82.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2004",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 83.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2005",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 83.8,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2006",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.4,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2007",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.5,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2008",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.8,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2009",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.6,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2010",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.5,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2011",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 83.9,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2012",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.3,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2013",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2014",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2015",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.3,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2016",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2017",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.2,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2018",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2019",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 84.3,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2020",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 85.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2021",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 85.3,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2022",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 85.7,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2023",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 86.1,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2024",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 86.9,
+   "metric": "Gegenprobe"
+  },
+  {
+   "date": "2025",
+   "name": "Frauenanteil Studierende (Destatis, WS)",
+   "value": 87.2,
+   "metric": "Gegenprobe"
+  }
+ ]
+}

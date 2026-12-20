@@ -1,0 +1,839 @@
+800 | Forum
+
+
+Statistik 2018: Tierärzteschaft in der Bundesrepublik Deutschland
+
+Tab. 1: Art der Berufsausübung
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+                                                                           Baden-
+ Kammerbereich                                          Summe                                   Bayern               Berlin            Brandenburg            Bremen              Hamburg              Hessen
+                                                                         Württemberg
+ Tierärztlich Tätige                                ges.        w        ges.       w        ges.        w        ges.        w        ges.       w        ges.        w        ges.       w        ges.        w
+ Niedergelassene Tierärzte ges.                     12010       6 228    1 288       695     2 267       1 139      374       229        545       267        49           24     178       122       976        609
+ – in Einzelpraxis                                   9 189      4 928      905       486     1 800        952       277       166        460       232        41           20     133          91     782        500
+ – in Gemeinschaftspraxis                            2 555      1 164      358       195       415        163        93           59      73          31          8         4      43          29     187        103
+ – in Gruppenpraxis                                    266       136        25          14      52           24          4         4      12           4          0         0          2        2          7         6
+ Nutztiere*                                            971       242        70          22     263           57          1         0      56          21          2         0          3        2      25           12
+ Kleintiere*                                         6 142      4 033      639       418     1 062        738       360       222        229       139        45           24     152       104       579        395
+ Nutztiere und Kleintiere*                           4 554      1 744      579       255       599        135        13            7     260       107            2         0      23          16     372        202
+ Praxisassistenten ges.                              8 852      7 320      860       704     1 665       1 371      241       198        319       272        35           30     100          84     600        526
+ Praxisvertreter ges.                                  355       231        26          19     108           75      26           16      10           9          2         1          5        5      33           23
+ Beamtete Tierärzte ges.                             1 533       813       181          96     409        215        58           25      14          11          5         2      14          10     163           96
+ in der Veterinärverwaltung                          1 101       612       138          77     287        144        19           11      14          11          4         2          9        8      91           59
+ – davon Bund                                           24          11          0        0          0         0          5         2          0        0          0         0          0        0          0         0
+ – davon Land                                          498       273       109          64     200           92          9         5          1        1          4         2          9        8      36           29
+ – davon Kreis/Gemeinde                                579       328        29          13      87           52          5         4      13          10          0         0          0        0      55           30
+ im Institut/Amt                                       190       103        35          16      53           34      17            9          0        0          0         0          2        1      18           11
+ – davon Bundesamt/-institut                            43          19          0        0          0         0      16            8          0        0          0         0          0        0      11            7
+ – davon Landesuntersuchungsamt                        114          74      25          14      45           31          1         1          0        0          0         0          1        1          4         2
+ – davon Tiergesundheitsdienst und
+   sonstige Einrichtungen                               33          10      10           2          8         3          0         0          0        0          0         0          1        0          3         2
+ an einer veterinärmedizinischen Bildungsstätte        186          73          0        0      61           30      21            5          0        0          0         0          0        0      44           19
+ an einer anderen Hochschule oder Universität           56          25          8        3          8         7          1         0          0        0          1         0          3        1      10            7
+ Angestellte Tierärzte – öffentlicher Dienst ges.    4 983      3 576      492       360       894        659       443       334        152       110        26           13      54          45     420        321
+ in der Veterinärverwaltung                          1 703      1 236      235       181       262        182        75           55     108          84          9         3      24          21      78           59
+ – davon Bund                                           20          13          1        1          2         1          9         6          0        0          0         0          1        0          0         0
+ – davon Land                                          506       379       174       134        47           36      40           30      22          12          9         3      19          17      29           24
+ – davon Kreis/Gemeinde                              1 177       844        60          46     213        145        26           19      86          72          0         0          4        4      49           35
+ im Institut/Amt                                     1 152       796       147       107       222        148       145       106         17           6          7         3      20          16      57           44
+ – davon Bundesamt/-institut                           258       179            0        0          4         2     107           81          0        0          0         0          3        2      19           14
+ – davon Landesuntersuchungsamt                        362       259        29          23      50           41      11            8      14           5          5         3          7        6      23           17
+ – davon Tiergesundheitsdienst und                     532       358       118          84     168        105        27           17          3        1          2         0      10           8      15           13
+   sonstige Einrichtung
+ an einer veterinärmedizinischen Bildungsstätte      1 234       940            0        0     301        239       179       138             2        2          0         0          0        0     213        164
+ an einer anderen Hochschule oder Universität          894       604       110          72     109           90      44           35      25          18      10            7      10           8      72           54
+ Tierärzte in Privatwirtschaft/Industrie ges.        1 589      1 011      138          87     306        213       122           71      30          18          4         3      20          10     152           96
+ in der pharmazeutischen Industrie                   1 437       906       138          87     278        197       119           69      30          18          3         2      19           9     142           90
+ in der Fleischwaren- und Lebensmittelindustrie         56          29          0        0      14            4          1         1          0        0          0         0          0        0          2         1
+ in der Futtermittelindustrie                           96          76          0        0      14           12          2         1          0        0          1         1          1        1          8         5
+ Tierärzte in der Bundeswehr ges.                       94          60          0        0      31           20          5         3          9        6          0         0          0        0          0         0
+ Angestellte in der Landwirtschaft ges.                196       135            0        0          1         1      13            9          2        0          1         1          8        7      29           20
+ Tierärzte mit anderer vet.-med. Tätigkeit ges.        909       662        71          53     237        181        79           58      71          51          2         2      10           7      79           63
+ Referendare ges.                                       82          72          0        0          0         0          0         0          0        0          0         0          0        0          0         0
+ Tierärzte im Ausland ges.                             443       323       102          80          1         1      75           54      15          11          3         2          9        8      43           27
+
+ Summe der tierärztlich Tätigen                     31 046     20 431    3 158      2 094    5 919       3 875    1 436       997      1 167       755       127           78     398       298     2 495       1 781
+
+ Nicht bzw. nicht mehr tierärztlich oder ohne Entgelt Tätige
+ berufsfremd tätige Tierärzte                        1 122       809        75          50     318        239        69           58      55          42          5         4      27          22      37           29
+ Tierärzte ohne Berufsausübung                       1 638      1 352      191       165       308        259       108           89      44          36      11            9      23          21     135        114
+ arbeitslose Tierärzte                                 737       604        81          67     132        113        82           69      28          21          6         3      18          16      26           25
+ Doktoranden/Hospitanten ohne Entgelt                  488       404        29          23      66           59      67           55          2        2          0         0          6        6      27           20
+ Tierärzte im Ruhestand                              6 210      1 382      574          95   1 079        226       307       121        515       138        31            8      65          25     354           95
+ Tierärzte in Elternzeit                               906       898       100          99     230        227        60           60      18          18          2         2          9        9     101        100
+ Summe                                              11101       5449     1 050       499      2133       1123       693       452        662       257        55           26     148          99     680        383
+
+ Tierärzte gesamt                                   42147      25 880     4208      2593      8052       4998      2129       1449     1 829      1 012      182       104        546       397     3 175       2 164
+
+
+ * zusätzliche Angaben, die sich nicht in der Gesamtzahl widerspiegeln
+ In allen Tabellen: ges. = gesamt, w = weiblich
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+                                                                                                                                                                                          Forum | 801
+
+
+Zusammenstellung der Daten aus der Zentralen Tierärztedatei (Stand 31.12.2018)
+Erstellt im Auftrag der Bundestierärztekammer e. V.
+
+
+
+ Mecklenburg-
+                     Niedersachsen         Nordrhein         Westfalen-Lippe     Rheinland-Pfalz       Saarland            Sachsen           Sachsen-Anhalt      Schleswig-Holstein           Thüringen
+ Vorpommern
+ ges.       w        ges.       w        ges.       w        ges.       w        ges.       w        ges.       w        ges.       w        ges.       w          ges.          w          ges.         w
+   260      108       1 618      807     1 106         611      961      484       535       294       118          67     523       214       325      129          592           305         295        124
+   220          92    1 145      642       846         488      709      371       411       227        94          52     418       166       287      110          410           229         251        104
+    32          13     425       138       241         113      230         98     116          65      22          13      69          33      35          17       169             71         39           19
+        8        3      48          27      19          10       22         15          8        2          2        2      36          15          3        2        13              5            5          1
+    38           9     205          38      68          21       99         18       12          4          0        0      34          15      31           8        43             11         21            4
+    68          46     704       509       764         473      508      335       281       191        72          45     186          99     129          64       252           169         112           62
+   154          53     709       260       274         117      354      131       242          99      46          22     303       100       165          57       297           125         162           58
+   147      118       1 337     1 068      968         799      911      757       373       321       112          94     327       271       181      148          514           431         162        128
+        1        0      58          30      27          17       34         19          4        1          1        1          5        4          1        1        13              9            1          1
+    34          15     246       128       120          74      133         71       33         18          6        3      41          15      17           6        51             27            8          1
+    17          12     186       108       108          67      118         60       23         13          5        2      19           8      16           6        42             23            5          1
+        0        0          3        3      16           6          0        0          0        0          0        0          0        0          0        0            0           0            0          0
+        7        4      57          31      12           8       17          9          6        4          5        2          7        3          7        2        11              8            1          1
+    10           8     126          74      80          53      101         51       17          9          0        0      12           5          9        4        31             15            4          0
+    15           3      13           5          5        4       11          9       10          5          1        1          1        1          1        0            5           4            3          0
+        9        2          1        0          1        1          1        1          0        0          0        0          0        0          0        0            1           0            3          0
+        5        1          6        5          3        2          9        7          9        5          1        1          1        1          1        0            3           3            0          0
+
+        1        0          6        0          1        1          1        1          1        0          0        0          0        0          0        0            1           1            0          0
+        0        0      39          13          0        0          0        0          0        0          0        0      21           6          0        0            0           0            0          0
+        2        0          8        2          7        3          4        2          0        0          0        0          0        0          0        0            4           0            0          0
+   191      127        811       575       236         188      287      171       118          79      25          16     399       295       156          96       110             75        169        112
+    72          54     194       140       107          90      119         83       62         41      13          10     118          81      91          61        50             36         86           55
+        0        0          1        1          6        4          0        0          0        0          0        0          0        0          0        0            0           0            0          0
+    17          15      64          52          2        2       15         13          8        3      13          10      12           7      15           8            6           4         14            9
+    55          39     129          87      99          84      104         70       54         38          0        0     106          74      76          53        44             32         72           46
+   107          67      98          69      46          35       51         36       27         17          6        3      66          48      41          26        24             15         71           50
+    74          42      13           9      16          13          0        0          0        0          0        0          0        0          5        5            4           3         13            8
+        9        5      20          13      17          15       37         27       20         13          3        2      46          33      28          17            9           6         34           25
+    24          20      65          47      13           7       14          9          7        4          3        1      20          15          8        4        11              6         24           17
+
+        0        0     335       243            0        0          0        0          1        1          0        0     198       151            0        0            5           2            0          0
+    12           6     184       123        83          63      117         52       28         20          6        3      17          15      24           9        31             22         12            7
+    25          14     204       130       188         129       56         41     159       101            5        4      48          23      78          42        38             26         16            3
+    24          13     161       103       171         114       32         22     150          95          4        3      43          19      74          39        34             23         15            3
+        0        0      16           8          5        3       12          9          1        1          0        0          0        0          2        1            2           1            1          0
+        1        1      27          19      12          12       12         10          8        5          1        1          5        4          2        2            2           2            0          0
+        1        0          2        2          1        0          0        0       22         14          0        0          0        0          0        0        23             15            0          0
+    10           7      12           6      28          22       23         19       20         15          0        0      10           5      12           5        26             18            1          0
+    20          16     116          73      84          63       51         38          5        3          5        4      38          26          3        2        30             17            8          5
+        1        1      27          22          8        7       39         35          3        3          0        0          0        0          0        0            4           4            0          0
+        3        2     101          70          3        2       11         10       18         11          4        3      15          13          3        2        31             23            6          4
+
+   693      408       4532      2911      2769      1912       2506     1645      1 290      860       276        192     1 406      866       766      431         1 432          950         666        378
+
+
+
+    31          16     147          94      78          53       91         71       35         24          3        0      51          34      21          10        68             54         11            9
+    46          30     394       322       164         126       81         72          8        8      17          13      26          24          3        1        75             62            4          1
+    20          13     109          92      98          72       42         34       12         11          9        6      30          26      18          13        17             15            9          8
+        6        6     235       192        10          10          3        1          2        2          1        1      10           6          3        3        10              8         11           10
+   447      106        670       127       309          55      358         59     124          18      22           5     426       109       330          65       317             85        282           45
+    27          26     112       112        77          77          0        0       28         28      18          18      51          51      15          15        37             36         21           20
+   577      197       1 667      939       736         393      575      237       209          91      70          43     594       250       390      107          524           260         338           93
+
+  1 270     605       6 199     3 850     3 505     2 305     3 081     1 882     1 499      951       346        235     2 000     1 116     1 166     538         1 956        1 210       1 004        471
+
+
+
+
+                                                                                                                                                                          (6) 67; 2019 | Deutsches Tierärzteblatt
+802 | Forum
+
+
+Tab. 2: Nebentätigkeiten
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                                     Summe                 Baden-W.-berg                   Bayern             Berlin             Brandenburg          Bremen         Hamburg                 Hessen
+ Tierärztlich Tätige mit Nebentätigkeit                         ges.     w                ges.    w                    ges.    w         ges.      w           ges.    w          ges.    w       ges.   w               ges.    w
+ Niedergelassene Tierärzte ges.                                 12 010           6 228     1 288        695            2 267    1 139     374     229           545       267           49   24     178        122        976    609
+ – mit Fleischuntersuchung*                                        995            257            0            0         k. A.    k. A.      0          0         50         6            0    0          1       0        115     42
+ – mit instrumenteller Besamung*                                   283             58            0            0         k. A.    k. A.      0          0         11         2            0    0          0       0         71     19
+ – mit Betreuung von Pferdesportveranstaltungen                    390            115            0            0         166        51       0          0          0         0            0    0          0       0         32        9
+ – mit Erlaubnis nach § 7 SchHaltHygV                              802            171            0            0         379        69       0          0          1         0            0    0          0       0         45     17
+ Beamtete Tierärzte                                              1 533            813       181           96            409      215       58      25            14        11            5    2      14         10        163     96
+ – mit Fleischuntersuchung*                                         18              8            0            0         k. A.    k. A.      0          0          0         0            0    0          0       0          0        0
+ – mit instrumenteller Besamung*                                     3              1            0            0         k. A.    k. A.      0          0          0         0            0    0          0       0          0        0
+ – mit Betreuung von Pferdesportveranstaltungen                      6              2            0            0            5        1       0          0          0         0            0    0          0       0          0        0
+ – mit Erlaubnis nach § 7 SchHaltHygV                               47             27            0            0           28       18       0          0          0         0            0    0          0       0          2        1
+ Angestellte Tierärzte im öffentlichen Dienst                    4 983           3 576      492         360             894      659      443     334           152       110           26   13      54         45        420    321
+ – mit Fleischuntersuchung*                                         72             43            0            0         k. A.    k. A.      0          0          2         1            2    2          1       1          7        4
+ – mit instrumenteller Besamung*                                     5              4            0            0         k. A.    k. A.      0          0          0         0            0    0          0       0          0        0
+ – mit Betreuung von Pferdesportveranstaltungen                     11              8            0            0            6        5       0          0          0         0            0    0          0       0          0        0
+ – mit Erlaubnis nach § 7 SchHaltHygV                              119             66            0            0           68       41       0          0          0         0            0    0          0       0          4        2
+ * zusätzliche Angaben, die sich nicht in der Gesamtzahl widerspiegeln
+ k. A. = keine Angabe
+
+
+Tab. 3: Kammermitglieder zum 31.12.2018
+                                                            Tierärzte                      davon Ausländer
+ Kammer
+                                                       gesamt         w                  gesamt        w
+ Landestierärztekammer Baden-Württemberg                4 208            2 593            182                 103
+ Bayerische Landestierärztekammer                       8 052            4 998            417                 242
+ Tierärztekammer Berlin                                 2 129            1 449            100                     62
+ Landestierärztekammer Brandenburg                      1 829            1 012             40                     23
+ Tierärztekammer Bremen                                   182             104                6                     4
+ Tierärztekammer Hamburg                                  546             397              25                     18
+ Landestierärztekammer Hessen                           3 175            2 164             98                     56
+ Landestierärztekammer Mecklenburg-Vorpommern           1 270              605             34                     20
+ Tierärztekammer Niedersachsen                          6 199            3 850            231                 120
+ Tierärztekammer Nordrhein                              3 505            2 305            249                 138
+ Tierärztekammer Westfalen-Lippe                        3 081            1 882             78                     38
+ Landestierärztekammer Rheinland-Pfalz                  1 499             951              82                     42
+ Tierärztekammer des Saarlandes                           346             235              30                     20
+ Sächsische Landestierärztekammer                       2 000            1 116             58                     31
+ Tierärztekammer Sachsen-Anhalt                         1 166             538              26                     13
+ Tierärztekammer Schleswig-Holstein                     1 956            1 210             62                     37
+ Landestierärztekammer Thüringen                        1 004         471                  17                     12
+ Gesamt                                                42 147        25 800               1 735               979
+
+
+Tab. 4: Entwicklung der Tierärztezahl (2017–2018)
+Mitgliederentwicklung in den Landes-/Tierärztekammern zum 31.12.2018
+                                                                                                                       2017                                        2018                                      Differenz
+ Kammer
+                                                                                                     gesamt                        w               gesamt                         w               gesamt                    w
+ Landestierärztekammer Baden-Württemberg                                                             4 079                      2 480                  4 208                    2 593              129                     113
+ Bayerische Landestierärztekammer                                                                    7 913                      4 850                  8 052                    4 998              139                     148
+ Tierärztekammer Berlin                                                                              2 077                      1 408                  2 129                    1 449               52                      41
+ Landestierärztekammer Brandenburg                                                                   1 812                        977                  1829                     1 012               17                      35
+ Tierärztekammer Bremen                                                                               187                         110                   182                      104               -5                      -6
+ Tierärztekammer Hamburg                                                                              543                         393                   546                      397                 3                       4
+ Landestierärztekammer Hessen                                                                        3 135                      2 123                  3 175                    2 164               40                      41
+ Landestierärztekammer Mecklenburg-Vorpommern                                                        1 265                        589                  1 270                     605                 5                      16
+ Tierärztekammer Niedersachsen                                                                       6 091                      3 728                  6 199                    3 850              108                     122
+ Tierärztekammer Nordrhein                                                                           3 404                      2 226                  3 505                    2 305              101                      79
+ Tierärztekammer Westfalen-Lippe                                                                     3 029                      1 826                  3 081                    1 882               52                      56
+ Landestierärztekammer Rheinland-Pfalz                                                               1 486                        928                  1 499                     951                13                      23
+ Tierärztekammer des Saarlandes                                                                       345                         234                   346                      235                 1                       1
+ Sächsische Landestierärztekammer                                                                    1 965                      1 069                  2 000                    1 116               35                      47
+ Tierärztekammer Sachsen-Anhalt                                                                      1 161                        521                  1 166                     538                 5                      17
+ Tierärztekammer Schleswig-Holstein                                                                  1 938                      1 186                  1 956                    1 210               18                      24
+ Landestierärztekammer Thüringen                                                                     1 001                       462                1 004                      471                   3                       9
+ Gesamt                                                                                              41 431                     25 110             42 147                    25 800                716                     770
+
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+                                                                                                                                                                                                                                     Forum | 803
+
+
+
+
+ M.-Vorpommern         Niedersachsen         Nordrhein               Westfalen-Lippe            Rheinland-Pfalz               Saarland                     Sachsen              Sachsen-Anhalt          Schleswig-Holstein              Thüringen
+  ges.     w           ges.      w         ges.      w                ges.      w                ges.      w                ges.      w                  ges.     w              ges.     w              ges.        w                ges.      w
+    260        108      1 618        807   1 106          611                       484            535           294          118            67           523         214          325         129          592              308        303            127
+     67         15           192     43        0            0            92           34            86            20            7                1        166              43       78             17        72              18             72         20
+     25           3          85      12        8            4            15            5            17             3            8                0          2               2        0              0        33                  7           8           1
+       0          0           3        0       4            2            96           26             3             3           35            15            31               3        0              0        12                  4           8           2
+       0          0           2        0       5            1           210           45            44             6           14                1          0               0       29             13        60              15             13           5
+     34         15           246     128     120           74           133           71            33            18            6                3         41              15       17              6        51              29             11           2
+       0          0           1        0       0            0             2            2            14             6            0                0          1               0        0              0           0                0           0           0
+       0          0           0        0       2            1             0            0             1             0            0                0          0               0        0              0           0                0           0           0
+       0          0           0        0       0            0             0            0             0             0            1                1          0               0        0              0           0                0           0           0
+       0          0           0        0       1            1            10            5             1             0            5                2          0               0        0              0           0                0           0           0
+    191        127           811     575     236          188           287         171            118            79           25            16           399         295          156             96       110              71         163            106
+       1          1           5        5       0            0             9            3            26            15            1                0          7               6        2              1           4                2           5           2
+       0          0           0        0       3            3             0            0             0             0            0                0          0               0        1              1           1                0           0           0
+       0          0           0        0       1            1             2            1             0             0            2                1          0               0        0              0           0                1           0           0
+       0          0           0        0       0            0            34           13             2             2            6                4          0               0        1              1           4                3           0           0
+
+
+
+
+Abb. 1: Altersstruktur der Tierärzteschaft
+Altersstruktur männlicher und weiblicher Tierärzte (Anzahl*, Stand 31.12.2018)
+
+
+
+
+* Daten exkl. Bayern
+
+
+
+Tab. 5: Altersstruktur nach Tätigkeit (Anzahl*, Stand 31.12.2018)
+                                                        bis 29                    bis 39                      bis 49                    bis 59                    bis 69                  bis 79                    bis 89                   über 89
+                                                   m             w            m            w          m                w        m                w          m              w        m              w        m                w          m          w
+Praktiker                                      198          1 105         738         3 416         1 040         3 215                     2 627         1 376       746          426             77        52               8         6          0
+Beamte                                              0             1        10          101               92        218         258           226           160             74       13              0         3               0         0          0
+Angestellte im öffentlichen Dienst                 94        428          207          991           243           774         367           563           251        173           21              6         1               0         1          0
+Privatwirtschaft/Industrie                          7            30        75          295           108           308         262           280           104             36        5              2         1               0         0          0
+sonstige Tätigkeit                                  9            91        46          324               87        429         195           377           130        115           57             18         4               0         1          0
+ohne Berufsausübung/Doktoranden                    64        307           56          925               35        564         138           527           804        624         1 767       540         1 323         246            221        23
+Referendare                                         2             5           5            46             3            16           0                5       0              0        0              0         0               0         0          0
+Gesamt                                         374          1 967        1 137        6 098         1 608         5 524       3 367         4 605         2 825       1 768       2 289       643         1 384         254            229        13
+
+* Daten exkl. Bayern; m = männlich, w = weiblich
+
+
+
+
+                                                                                                                                                                                                              (6) 67; 2019 | Deutsches Tierärzteblatt
+804 | Forum
+
+
+Tab. 6 a: Gebietsbezeichnungen gemäß Muster-Weiterbildungsordnung der BTK
+Anzahl der Fachtierärztinnen und Fachtierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                                    gesamt                Baden-Württemberg                    Bayern                         Berlin                      Brandenburg                      Bremen
+ Fachtierärztin/Fachtierarzt für … *                   ges. aktiv       w       WBE ges. aktiv        w       WBE ges. aktiv       w       WBE ges. aktiv         w       WBE ges. aktiv         w       WBE ges. aktiv          w       WBE
+ 01 Anästhesiologie, Intensivmedizin und
+                                                          27     25      15      11      1      1         1     0    14     12         7     5     1         1        1     0
+    Schmerztherapie
+ 02 Anatomie                                              67     37      33      11      2      2         1     0    13      6         7     3    14         0        8     0       2      1         1     0
+ 03 Bakteriologie und Mykologie                           31     25      16      11                                                                1         1        0     0
+ 04 Bildgebende Diagnostik                                53     45      26      17      5      4         2     1    12      7         4     3     2         1        0     1       2      2         2     0
+ 05 Biochemie                                              4       2        1     0
+ 06 Epidemiologie                                         81     46      17      22                                   6      4         1     0    10        10        2     2     18       3         3     1
+ 07 Fische                                                45     28      19      15      5      4         4     2    17     11         8     5     1         0        0     0       2      1         1     0
+ 08 Fleischhygiene                                      213      76      43      35     22      8         3     3    36     21     11       12     7         3        2     2     16       2         3     0
+ 09 Geflügel                                            265     163      88      53     20     11         5     3    33     23     14       10    17         9        9     0       4      4         4     1
+ 10 Heimtiere                                             11       9     10       2                                   2      2         2     0     1         1        1     1
+ 11 Immunologie                                           39     31      12      13      1      1         0     1    12     10         4     4     1         1        1     0
+ 12 Informationstechnologie                               35     26      10       5      2      2         1     1    12      9         3     2     2         2        1     0
+ 13 Kleine Wiederkäuer                                    93     47      16      11      5      5         2     1     9      6         5     5                                    18      11         4     0
+ 14 Kleintiere                                         1129     934     604     435   147     128     76       56   184    154    103       93    54        36       35     8     64      40      37      15       7       7         2     4
+ 15 Innere Medizin der Kleintiere                         54     50      35      28                                  16     15     13        5     3         3        3     3
+ 16 Kleintierchirurgie                                  102      99      34      62     12     12         4     1    17     16     10       10     7         5        2     2
+ 17 Klinische Laboratoriumsdiagnostik                     95     39      28      14      6      5         3     0    18      8         6     4    18         4        7     0       4      1         4     0       1       1         0     0
+ 18 Lebensmittel                                        516     251     182      91     24     16         8     4    69     31     22       19    60        30       28     7     56      11      27       3       1       1         0     0
+ 19 Mikrobiologie                                       453     266     161      97     46     25     16        6    96     56     44       30    29        17       11     5     20       5         6     1       3       0         0     0
+ 20 Milchhygiene                                          74     43      30      22      7      5         2     3    24     15     11        8                                      6      3         2     1       1       0         1     0
+ 21 Molekulargenetik und Gentechnologie                   31     27      14       8                                  21     19         7     6     1         1        0     0
+ 22 Öffentliches Veterinärwesen                        1744 1171        732      49   127      91     48        0   203    146     75        0    82        53       34     0    155      86      79       7       1       0         1     0
+ 23 Parasitologie                                       135      82      54      27     10      6         3     3    25     14         9     7    21        15       10     2       7      5         1     1       2       0         0     0
+ 24 Pathologie                                          305     203     138      80     32     20     14        9    57     40     31       19    23        18       11     7       7      4         2     3       2       0         0     0
+ 25 Pferde                                              675     600     265     246     71     63     25       23   145    132     57       67    14         9       12     2     29      25      11       7       1       1         1     0
+ 26 Pferdechirurgie                                       31     31      12      19      2      2         0     1    11     11         5     8     1         1        1     0
+ 27 Innere Medizin der Pferde                             13     12         9     5                                   6      6         4     3     3         3        3     1
+ 28 Pharmakologie und Toxikologie                       175     100      54      42     24     17         9     2    24     14         6    10    24        14        9     4       3      0         0     0
+ 29 Physiologie                                           57     40      17      16      5      3         1     0    16      9         2     5     4         2        0     1       1      1         0     1
+ 30 Reproduktionsmedizin                                281     167      77      70     20      8         3     1   109     64     27       32    10         7        3     1     15       9         5     3
+ 31 Reptilien                                             26     21      15       9                                  18     16     13        6     5         3        1     2       1      0         0     0
+ 32 Rinder                                              719     273      90      71     34     12         2     7    76     48     21       15    14         8        5     2    103      29      13       4       1       0         0     0
+ 33 Schweine                                            621     289     130     103     22      9         4     5    54     44     21       18    10         4        2     1     84      22      17       2
+ 34 Tierernährung und Diätetik                            74     46      39      18      4      1         0     0    18     11     11        5    10         8        7     4       1      0         0     0
+ 35 Tierschutz                                          154     111      68      43      3      2         1     0    52     42     26       13    15        11        7     3       3      1         1     0       2       1         1     0
+ 36 Tier- und Umwelthygiene                               56     29      14      10      5      2         0     1    10      6         5     1     7         4        3     0       6      0         1     0
+ 37 Tropenveterinärmedizin                                54     18         4     2      6      1         0     0    12      3         0     0     9         7        2     1                                      2       0         0     0
+ 38 Verhaltenskunde                                       32     24      23       9      4      3         2     0    16     11     11        5
+ 39 Versuchstierkunde                                   306     243     182      92     40     29     18       13    86     71     58       32    48        40       33     9       4      4         4     0
+ 40 Virologie                                           103      63      40      24      1      1         1     0     3      2         2     0     6         4        1     1     10       5         6     3
+ 41 Wildtiere                                             13       8        3     2                                                                                                 1      0         0     0
+ 42 Zoo- und Gehegetiere                                  69     51      27      22      8      6         2     1    11     10         8     7     9         8        1     3       2      0         0     0
+ 43 Zier-, Zoo-, Wildvögel                                38     17      17       8                                   3      3         1     2                                    28       7      12       2
+ Fachtierarztanerkennungen gesamt                      9 099 5 867 3 404 1 930        723     505    261      149 1566 1128       675      479   544    344      256       75    672     282    246       55      24     11          6     4
+
+
+
+Tab. 6 b: Gebietsbezeichnungen außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl der Fachtierärztinnen und Fachtierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                                    gesamt                Baden-Württemberg                   Bayern                          Berlin                      Brandenburg                      Bremen
+ Fachtierärztin/Fachtierarzt für … *                   ges. aktiv       w       WBE   ges. aktiv     w        WBE   ges. aktiv    w        WBE   ges. aktiv      w        WBE   ges. aktiv      w        WBE   ges. aktiv       w        WBE
+ 44 Allgemeinpraxis                                     45      16       4        6                                   6     5      1        5      1         0        0     0     11       3         0     0
+ 45 Bienen                                                9      7       1        3     3      2      0        0      1     1      1        1                                                                      1       1         0     0
+ 46 Chirurgie                                          184     145      61       62   15      13      4        2     65    50     29       34      5         2        2     0       5      4         2     3
+ 47 Innere Medizin                                      98      69      49       30     9      7      4        3     44    28     22       19      1         1        0     0       2      2         2     0       1       1         1     0
+ Fachtierarztanerkennungen gesamt                      336     237     115      101   27      22      8        5    116    84     53       59      7         3        2     0     18       9         4     3       2       2         1     0
+
+ges. = gesamt (inkl. Ruheständler), davon aktiv = aktiv tätig, w = weiblich,          therapie); Radiologie und andere bildgebende Verfahren; Radiologie,        12: inkl. (Tierärztliche) Informatik und Dokumentation; Dokumentation und
+und WBE = mit Weiterbildungsermächtigung                                              bildgebende Verfahren; Radiobiologie                                           Information; Informationstechnologie (in der Tiermedizin)
+*enthalten sind:                                                                  06: inkl. Epizootiologie                                                       13: inkl. Schafe; Schafkrankheiten; Schafe und Ziegen
+01: inkl. Anästhesiologie                                                                                                                                        14: inkl. Klein- und Heimtiere
+                                                                                  08: inkl. Fleischhygiene und Schlachthofwesen
+02: inkl. Anatomie und Embryologie                                                                                                                               15: inkl. Innere Medizin der Klein- und Heimtiere; Teilgebiet Innere Medizin;
+03: inkl. Teilgebiet Bakteriologie und Mykologie im Gebiet Mikrobiologie          09: inkl. Geflügelproduktion; Geflügel, Wild- Zier- und Zoovögel; Wirt-            Teilgebiet innere Medizin Kleintier
+04: inkl. Radiologie (Strahlenkunde); Diagnostische Strahlentherapie; Bild-           schafts-, Wild und Ziergeflügel                                            16: inkl. Teilgebiet Kleintierchirurgie
+    gebende Verfahren Kleintiere; Diagnostische Radiologie (und Strahlen-         11: inkl. Immunologie und Serologie                                            17: inkl. Laboratoriumsdiagnostik
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+                                                                                                                                                                                                                         Forum | 805
+
+
+
+
+         Hamburg                        Hessen                   M.-Vorpommern                  Niedersachsen                 Nordrhein              Westfalen-Lippe                   Rheinland-Pfalz                       Saarland
+ges. aktiv      w     WBE ges. aktiv         w     WBE ges. aktiv           w       WBE ges. aktiv        w       WBE ges. aktiv     w       WBE ges. aktiv        w       WBE ges aktiv           w        WBE ges. aktiv          w       WBE
+
+                                3      3       2      1                                        5      5       2     4                                                                                                   1       1       1      0
+
+                                7      5       4      2                                       15    11        6     3                                                                                                   1       0       0      0
+                                                              2         2       0       0      4      2       1     1     2      2       1     2     3       3         3      2       1       1        1         1
+                               15     14       7      4       1         1       1       1      2      2       1     1     2      1       0     1     2       2         2      2       2       2        2         0
+
+
+                                                              7         7       3       5      8      6       2     7                                4       4         3      1       2       1        1         1
+                                4      2       1      1       2         1       0       1      3      2       1     2                                2       2         0      0
+   3      2      0       0      2      2       0      1      16         2       0       1     29    13        7    12     7      0       0     0    16       8         3      2       1       0        0         0      1       0       0      0
+   1      1      0       1     20     15     11       1      18         7       3       1     53    42     17      20    10      7       5     2     9       6         3      2       5       3        1         2      1       1       1      0
+                                                                                               5      3       5     1     3      3       2     0
+                                5      5       3      1       2         2       0       2      1      1       1     0
+                                1      0       0      0                                        5      3       2     0     3      3       1     0     2       2         0      0
+                                2      1       0      1      25         5       2       0     12      8       2     3
+ 21      17      9       6     82     66     36     26       28     14          6       4     97    79     58      44   123   113     62      39    84      74       45      33      53      46     26         33       2       2       1      2
+                               22     19     11     10                                         3      3       2     3     5      5       2     4     3       3         3      1
+                               14     14       6      7       1         1       0       0     12    12        3    10    13    13        2    13     7       7         1      5       1       1        0         1
+                                5      2       1      1       8         1       1       1     15      9       3     8     2      2       0     0     2       1         2      0                                         1       0       0      0
+                               16     10       3      2      33     11          4       3     31    15     14       8    29    28        4     4    24      14         7      4      13       6        2         6      3       1       0      1
+                               47     27     10     10       17     11          4       4     74    47     25      29    19      8       5     1    12       7         8      1      16      13        5         3      6       4       1      0
+                                6      6       3      3       1         1       0       0      9      4       2     2     1      1       1     0     5       2         1      3       1       1        1         1
+                                1      1       1      0                                        7      5       5     2
+                               46     39     23       1     145     64      47          0   236    164    114       0   129   124     62       0   113      92       53       0      58      44     25           3     14     10        7      0
+   1      1      1       0     15      5       2      1       5         4       2       1     13      3       4     4    11      8       4     3     4       2         2      0       2       2        2         0
+   3      3      1       1     40     28     20       9       8         5       1       2     42    23     20      12    22    20     11       2    18      11         7      3      13      10        6         4
+   5      5      2       0     36     32     18     10       10         9       1       5   106     87     42      44    53    51     22      16    94      88       27      31      15      15        9         8      7       6       2      2
+                                1      1       0      0       1         1       0       0      4      4       2     2     2      2       1     2     4       4         1      3
+                                                                                               1      0       1     0                                3       3         1      1
+   1      0      0       0     26     16       6      6                                       20      9       4     6    16      7       6     3     2       0         0      0      17      13        6         8
+                                7      6       4      2       2         2       1       0      6      5       2     1     1      1       1     0     1       1         1      0       1       1        1         1
+                               30     21       9      5       3         2       1       1     58    30     21      23     2      2       0     1     5       4         3      1       4       4        1         1
+                                1      1       0      0                                        1      1       1     1
+                               13      8       4      2     106     15          2       0     39    24     11      11     9      7       2     1    13       5         3      1       5       3        2         4
+   1      0      1       0      8      2       1      1      66     18          5       4     96    68     27      41     9      3       0     2    39      33       12      16       3       0        0         1
+                                3      0       0      0       2         2       2       1     18    11     10       3     3      3       1     0     2       2         1      0       3       2        1         2
+   3      3      2       0     18     15       7      9                                       29    17     12      12    10      8       6     4     5       4         2      0       2       1        1         0      1       0       0      0
+                                3      3       2      1       1         0       0       0     13      8       3     6     1      1       0     0
+                                6      0       0      0                                        5      0       0     1     6      4       1     0     1       1         1      0       2       1        1         0
+   3      3      3       1      3      3       3      1                                        3      1       1     1     1      1       1     1
+   6      5      3       2     32     27     16       6                                       35    20     17      12    24    22     13       4     5       3         2      2       9       8        5         5
+                                                             38     17      10          4     13    11        5     2     3      3       2     1     3       2         2      1       2       2        2         1
+                                3      1       0      0                                        9      7       3     2
+   4      4      2       0      6      4       2      2       1         1       1       0      6      1       2     1     3      1       1     1     6       6         3      4
+                                2      2       1      1                                                                   4      4       3     3                                                                        1       1       0      0
+ 52      44     24     11     551     406    217    128     549    206      97         45 1143     766    461     345   528   458    222     110   493     396     202     119     231     180     100         86      40     27      14       5
+
+
+
+
+         Hamburg                       Hessen                    M.-Vorpommern                  Niedersachsen                 Nordrhein              Westfalen-Lippe                   Rheinland-Pfalz                       Saarland
+ges. aktiv      w     WBE ges. aktiv         w     WBE ges. aktiv           w       WBE ges. aktiv        w       WBE ges. aktiv     w       WBE ges. aktiv        w       WBE ges. aktiv          w        WBE ges. aktiv          w       WBE
+                                7      1       0      1                                        2      0       0     0     2      2       0     0                                      1       0        0         0
+
+
+   3      2      0       1     25     17       9      8      3      3       0          1       7      6       0     1    21    21        4     0    10       9         3      5       5       5        0         2      1       0       0      0
+   1      1      1       0     12      7       4      2      1      1       1          0       4      3       1     2     3      3       2     0     1       0         0      0       3       3        3         0      1       1       1      1
+   4      3      1       1     44     25     13     11       4      4       1          1      13      9       1     3    26    26        6     0    11       9         3      5       9       8        3         2      2       1       1      1
+
+18: inkl. Lebensmittelhygiene; Hygiene in der Nahrungsgüterwirtschaft               30: inkl. Zuchthygiene und Besamung; Zuchthygiene und Biotechnologie         41: inkl. Wildtiere/Wildbiologie; Wildtiere (Wildbiologie); Wildtierkunde; Teil-
+19: inkl. Mikrobiologie und Serologie                                                   der Fortpflanzung                                                            gebiet Einheimisches Wild im Gebiet Wildtiere; Wildtiere und Arten-
+20: inkl. Milchkunde                                                                33: inkl. Schweinekrankheiten; Schweineproduktion                                schutz
+21: inkl. Tierzucht und Biotechnologie; Teilgebiet Gentechnologie                   34: inkl. Tierernährung                                                      42: inkl. Zoo-, Gehege und Wildtiere; Teilgebiet Zootiere im Gebiet Wildtiere
+24: inkl. Teilgebiet Neuropathologie; Teilgebiet Toxopathologie                     35: inkl. Tierschutzkunde                                                    43: inkl. Teilgebiet Tauben und Ziervögel im Gebiet Geflügel, Wild-, Zier- und
+26: inkl. Teilgebiet Chirurgie (Pferd)                                              36: inkl. Tierhygiene und Tierhaltung; Tierhygiene                               Zoovögel
+27: inkl. Teilgebiet Innere Medizin (Pferd)                                         38: inkl. Tierverhalten                                                      44: inkl. Tierärztliche Allgemeinpraxis
+29: inkl. Physiologie und Physiologische Chemie                                     39: inkl. Versuchstiere                                                      46: inkl. Teilgebiet Orthopädische Chirurgie im Gebiet Pferde
+
+
+                                                                                                                                                                                                           (6) 67; 2019 | Deutsches Tierärzteblatt
+806 | Forum
+
+
+Tab. 6 a: Gebietsbezeichnungen gemäß Muster-Weiterbildungsordnung der BTK
+Anzahl der Fachtierärztinnen und Fachtierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                    Sachsen       Sachsen-Anhalt Schleswig-Holstein   Thüringen
+ Fachtierärztin/Fachtierarzt für … *       ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+ 01 Anästhesiologie, Intensivmedizin und
+   Schmerztherapie                           2     2     1     1
+ 02 Anatomie                                 8     7     5     3     3     3    0    0     1     1     1    0     1     1     0    0
+ 03 Bakteriologie und Mykologie             11     9     8     1     4     3    1    2                           17     7     4    2
+ 04 Bildgebende Diagnostik                   7     7     5     3                                                  1     1     0    0
+ 05 Biochemie                                3     2     1     0                                                  1     0     0    0
+ 06 Epidemiologie                            8     5     2     3     3     1    0    1                           15     5     0    1
+ 07 Fische                                   4     3     3     2     1     1    1    1                            4     1     0    0
+ 08 Fleischhygiene                          27     6     7     1    21     6    2    1     2     2     2    0     7     1     3    0
+ 09 Geflügel                                20     8     5     2    32    14    5    5     5     5     1    0    17     7     4    3
+ 10 Heimtiere
+ 11 Immunologie                              5     5     0     3     8     4    2    0                            4     2     1    2
+ 12 Informationstechnologie                  5     4     2     2                                                  3     1     0    0
+ 13 Kleine Wiederkäuer                       1     1     0     0    21    10    1    1
+ 14 Kleintiere                              53    46    35    22    35    30   21   11    66    53    35   25    29    29    17   14
+ 15 Innere Medizin der Kleintiere            2     2     1     2
+ 16 Kleintierchirurgie                       7     7     3     5     1     1    1    1     7     7     2    4     3     3     0    3
+ 17 Klinische Laboratoriumsdiagnostik        3     2     0     0     8     2    1    0     3     1     0    0     1     0     0    0
+ 18 Lebensmittel                            83    37    36    15    45    20   12    5    21    13     8    5     8     7     7    5
+ 19 Mikrobiologie                           30    15    12     4    14    11    5    0    16    12     4    2     8     8     5    1
+ 20 Milchhygiene                             8     2     5     1                           2     2     0    0     3     1     1    0
+ 21 Molekulargenetik und Gentechnologie                                                    1     1     1    0
+ 22 Öffentliches Veterinärwesen            153    82    60     0    83    45   22   16    78    58    42    5   121    73    40   17
+ 23 Parasitologie                            8     7     6     3     1     1    1    0     3     2     2    0     7     7     5    2
+ 24 Pathologie                              18     8     6     5    10     6    5    2     3     2     1    0     7     5     2    2
+ 25 Pferde                                  27    20     8    10    11     8    4    3    42    40    21   15     9     9     3    3
+ 26 Pferdechirurgie                          2     2     1     2                           2     2     1    0     1     1     0    1
+ 27 Innere Medizin der Pferde
+ 28 Pharmakologie und Toxikologie           11     7     6     3     1     1    0    0     4     2     2    0     2     0     0    0
+ 29 Physiologie                              7     5     3     4     1     1    0    0     4     2     0    0     1     1     1    1
+ 30 Reproduktionsmedizin                    17    12     3     0     5     1    1    0     1     1     0    0     2     2     0    1
+ 31 Reptilien
+ 32 Rinder                                 113    39     9     9    74    19    3    2    18    16     5    6   101    40     8    7
+ 33 Schweine                                86    34    26     6    64    18    4    2    13     7     3    2    66    27     7    2
+ 34 Tierernährung und Diätetik               6     4     4     2     1     1    1    1     3     1     1    0
+ 35 Tierschutz                               4     2     0     1                           7     4     2    1
+ 36 Tier- und Umwelthygiene                  6     4     0     1     2     1    0    0                            2     0     0    0
+ 37 Tropenveterinärmedizin                   2     1     0     0                           3     0     0    0
+ 38 Verhaltenskunde                                                                        2     1     1    0
+ 39 Versuchstierkunde                        8     6     8     2     2     2    1    2     5     4     2    1     2     2     2    2
+ 40 Virologie                               10     8     2     6     6     3    3    2     3     2     1    1     5     3     3    2
+ 41 Wildtiere
+ 42 Zoo- und Gehegetiere                     7     4     2     1     2     2    0    1     2     2     1    2     2     2     2    0
+ 43 Zier-, Zoo-, Wildvögel
+ Fachtierarztanerkennungen gesamt          772   415   275   125   459   215   97   59   317   243   139   68   436   241   112   71
+
+
+
+
+Tab. 6 b: Gebietsbezeichnungen außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl der Fachtierärztinnen und Fachtierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                    Sachsen       Sachsen-Anhalt   Schleswig-Holstein     Thüringen
+ Fachtierärztin/Fachtierarzt für … *       ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+ 44 Allgemeinpraxis                          12     5    3  0                                         3   0     0 0
+ 45 Bienen                                    3     2    0  2                     1    1     0      0
+ 46 Chirurgie                                11     9    6  5  2     1    1    0  4    1     1      0 2   2     0 0
+ 47 Innere Medizin                           13     9    6  3  1     1    1    0  1    1     0      0
+ Fachtierarztanerkennungen gesamt            39    25   15 10  3     2    2    0  6    3     1      0 5   2     0 0
+
+
+
+
+Tab. 6 c: Gebietsbezeichnungen in vereinzelten Landes-/Tierärztekammern außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl gesamt der Fachtierärztinnen und Fachtierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                    gesamt        Rheinland-Pfalz     Saarland        Sachsen        Sachsen-Anhalt
+ Fachtierärztin/Fachtierarzt für … *       ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+ 48 Chiropraktik                              1     0    1 0                                     1     0   1 0
+ 49 Dermatologie der Kleintiere               7     6    6 2   7     6     6    2
+ 50 Zahnheilkunde Kleintiere                15    13     7 7 10     10     5    4 1   1     1 1                   4     2    1    2
+ Fachtierarztanerkennungen gesamt           23    19   14  9 17     16    11    6 1   1     1 1  1     0   1 0    4     2    1    2
+
+
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+                                                                                                                                                                                                                Forum | 807
+
+
+Tab. 7 a: Zusatzbezeichnungen gemäß Muster-Weiterbildungsordnung der BTK
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                               gesamt               Baden-Württemberg                       Bayern                        Berlin                    Brandenburg                        Bremen
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv    w       WBE ges. aktiv       w       WBE ges. aktiv          w       WBE ges. aktiv       w       WBE ges. aktiv       w        WBE ges. aktiv           w       WBE
+ 01 Akupunktur                                       165   148    115       20      5      5        4     0      46      36      28       9      5      5        3     0      5      4        4        1      2       2         2     0
+ 02 Augenheilkunde beim Kleintier                     48     44     30      20      2      1        0     0       9        9        8     5      7      6        5     1
+ 03 Augenheilkunde beim Pferd                         17     16     10       4                                    8        7        5     2
+ 04 Tierärztliche Bestandsbetreuung und
+    Qualitätssicherung im Erzeugerbetrieb - Rind      56     50     13       1      5      5        2     0      14      13         2     1      1      1        1     0      2      1        0        0
+ 05 Tierärztliche Bestandsbetreuung und Qualitäts-
+    sicherung im Erzeugerbetrieb - Schwein            43     38     11       4      5      5        0     0      13      11         2     2                                   1      1        1        0
+ 06 Tierärztliche Betreuung von Pferdesport-         459   399    130       44    75      62     25       0     133     116      38      23      4      3        3     0     20     14        1        0
+    veranstaltungen
+ 07 Bienen                                             6      5        3     2                                    1        1        0     0
+ 08 Biologische Tiermedizin                           42     34     19       7      7      6        5     0      12      10         4     3      2      2        0     0      1      0        0        0
+ 09 Dermatologie beim Kleintier                       26     25     21      10      2      2        1     0       1        1        0     0      2      2        2     1
+ 10 Ernährungsberatung Kleintiere                     14     13     14       4                                   12      11      12       4      1      1        1     0      1      1        1        0
+ 11 Ernährungsberatung Pferd
+ 12 HNO Kleintier                                      5      5        1     3
+ 13 Homöopathie                                      213   160    122       23    15      15        9     0      80      61      50      14      4      3        2     0      2      2        2        0      1       1         1     0
+ 14 yg
+   Hygiene- und Qualitätsmanagement im
+   Lebensmittelbereich                               411   302    138       11    17      10        9     0     167     103      35       5    26      23     12       2     11      9        7        0      2       2         2     0
+ 15 Kardiologie beim Kleintier                        54     53     35      20      5      5        3     0      12      11         8     5      4      4        3     1
+ 16 Manuelle und physikalische Therapien              47     46     36      12      5      5        4     0      14      14      11       4      2      1        2     1      1      1        1        0
+ 17 Neurologie Kleintier
+ 18 Regenerative Medizin                               4      4        4     1
+ 19 Tiergesundheitsmanagement                         22     20        7     4
+ 20 Tierverhaltenstherapie Kleintier                   8      6        7     0
+ 21 Tierverhaltenstherapie Pferd
+ 22 Zahnheilkunde beim Kleintier                      22     22     12      11      1      1        1     0       2        2        1     1
+ 23 Zahnheilkunde beim Pferd                          35     32     15      10      1      1        0     0      10      10         7     3
+ 24 Zierfische                                         1      1        1     0                                    1        1        1     0
+ Summe                                               1698 1423    744      211   145    118      64       0     535     417    212       81    58      51     34       6     44     33     17          1      5       5         5     0
+
+
+
+Tab. 7 b: Zusatzbezeichnungen außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                               gesamt               Baden-Württemberg                       Bayern                        Berlin                    Brandenburg                        Bremen
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv    w       WBE ges. aktiv       w       WBE ges. aktiv          w       WBE ges. aktiv       w       WBE ges. aktiv       w        WBE ges. aktiv           w       WBE
+ 25 Augenheilkunde                                    99     85     56      50      9      7        5     0      30      22      15      17      7      6        5     1      4      4        3        1
+ 26 Tierärztliche Bestandsbetreuung und Quali-
+    tätssicherung im Erzeugerbetrieb - Geflügel        9      9        4     3      2      2        1     0       3        3        2     2
+ 27 Heimtiere                                         31     30     24       6      3      3        3     0      10      10         9     3      4      4        4     1
+ 28 Informatik und Dokumentation                       8      6        2     0                                    4        3        1     0      1      0        1     0      1      1        0        0
+ 29 Molekularbiologie                                 13     13        5     6                                                                   3      3        1     0
+ 30 Reptilien                                         52     49     34       4    11      11        8     0       2        1        1     0                                   1      1        1        0
+ 31 Tierschutz                                        23     20     10       1    12      11        5     0
+ 32 Tierverhaltenstherapie                            89     79     76      12      6      6        4     0      27      22      26       6      4      3        3     0      2      2        1        0      1       1         1     0
+ 33 Zahnheilkunde                                     93     79     38      22      1      1        0     0      42      36      20      14      1      1        0     0
+ 34 Zier-, Zoo- und Wildvögel                         49     45     33      10      2      2        2     0                                      3      2        3     0      2      2        2        0
+ Summe                                               466   415    282      114    46      43     28       0     118      97      74      42    23      19     17       2     10     10        7        1      1       1         1     0
+
+
+ges. = gesamt (inkl. Ruheständler), davon aktiv = aktiv tätig, w = weiblich und WBE = mit Weiterbildungs-             16: inkl. Physiotherapie, Physikalische Therapie; Physiotherapie und Osteopathie bei Pferden; Orthopädie Pfer-
+ermächtigung                                                                                                              de; Physiotherapie und Osteopathie bei Pferden; Physiotherapie und Rehabilitation bei Kleintieren; Teilge-
+                                                                                                                          biet Orthopädie im Gebiet Pferde; Teilgebiet Orthopädie Pferd
+*enthalten sind:                                                                                                      18: inkl. Regenerative Veterinärmedizin
+02: inkl. Teilgebiet Ophtalmologie Kleintier                                                                          19: inkl. Tiergesundheits- und Tierseuchenmanagement
+06: inkl. Turniertierarzt; Turnier- und Rennbahntierarzt                                                              20: inkl. Verhaltenstherapie; Verhaltenskunde und -therapie
+09: inkl. Dermatologie                                                                                                24: inkl. Teilgebiet Zierfische
+12: inkl. Hals-, Nasen- und Ohrenheilkunde bei Kleintieren                                                            25: inkl. Augenheilkunde bei Tieren
+14: inkl. Hygiene- und Qualitätsmanagement; (Tierärztliche) Hygieneberatung Lebensmittel(bereich); Qualitäts-         26: inkl. Wirtschaftsgeflügel
+    und Hygienemanagement; Qualitäts- und Lebensmittelmanagement im Umweltbereich; Qualitäts- und Um-                 27: inkl. Heimtiere/Kleinsäuger
+    weltmanagement im Lebensmittelbereich                                                                             28: inkl. Tierärztliche Informatik und Dokumentation
+15: inkl. Kardiologie; Teilgebiet Kardiologie beim Kleintier; Teilgebiet Kardiologie im Gebiet Kleintier              30: inkl. Reptilien/Amphibien; Amphibien und Reptilien
+                                                                                                                      32: inkl. Verhaltenstherapie
+                                                                                                                      33: inkl. Tierzahnheilkunde; Zahnheilkunde bei Tieren
+
+
+
+
+                                                                                                                                                                                                  (6) 67; 2019 | Deutsches Tierärzteblatt
+808 | Forum
+
+
+
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                             Hamburg           Hessen       M.-Vorpommern     Niedersachsen      Nordrhein     Westfalen-Lippe
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+ 01 Akupunktur                                          5     5   4 0  15    14     9 5   1     1   0   0 13    12   10   0 11  11     9 3 15    14    11    0
+ 02 Augenheilkunde beim Kleintier                       4     3   3 0                     2     2   1   0  4     3    2   3 11  11     7 6   5     5    2    3
+ 03 Augenheilkunde beim Pferd                                                                              4     4    3   2                  2     2    1    0
+ 04 Tierärztliche Bestandsbetreuung und
+    Qualitätssicherung im Erzeugerbetrieb - Rind                                                        8    7   0   0    23    20    7     0                           3     3    1    0
+ 05 Tierärztliche Bestandsbetreuung und Qualitäts-
+    sicherung im Erzeugerbetrieb - Schwein                                                              1    1   1   0    16    14    6     0                           7     6    1    2
+ 06 Tierärztliche Betreuung von Pferdesport-           3    3        3     0    12   12      5     0    3    2   0   0    27    25    8     5    31   28    8     4    19    18    5    4
+    veranstaltungen
+ 07 Bienen
+ 08 Biologische Tiermedizin                                                      4    3      1     2                                              2    2    2     0     1     1    0    0
+ 09 Dermatologie beim Kleintier                        2    1        1     1     5    5      4     1                       3     3    3     1     2    2    2     1     3     3    3    2
+ 10 Ernährungsberatung Kleintiere
+ 11 Ernährungsberatung Pferd
+ 12 HNO Kleintier
+ 13 Homöopathie                                        3    2        1     0    24   15      9     2    1    1   0   0    23    17   14     0    12   12    8     2    19    17    8    1
+ 14 yg
+   Hygiene- und Qualitätsmanagement im
+   Lebensmittelbereich                                 1    1        1     0    36   25   11       2    9    7   3   0    45    38   21     0    20   17    5     0    19    14    7    0
+ 15 Kardiologie beim Kleintier                         2    2        1     1     9    9      5     1                       4     4    2     2     5    5    4     3     5     5    3    2
+ 16 Manuelle und physikalische Therapien               1    1        1     0     3    3      2     1    1    1   1   0     3     3    1     1     3    3    3     2     7     7    5    2
+ 17 Neurologie Kleintier
+ 18 Regenerative Medizin
+ 19 Tiergesundheitsmanagement
+ 20 Tierverhaltenstherapie Kleintier                                                                                       8     6    7     0
+ 21 Tierverhaltenstherapie Pferd
+ 22 Zahnheilkunde beim Kleintier                                                 7    7      4     4                       1     1    1     0     5    5    2     3     5     5    2    3
+ 23 Zahnheilkunde beim Pferd                                                     4    4      2     2                       9     7    4     4     1    1    0     0     4     4    1    1
+ 24 Zierfische
+ Summe                                                21   18    15        2   119   97   52      20   26   22   6   0   183   157   89    18   103   97   50    24   114   104   50   20
+
+
+
+Tab. 7 b: Zusatzbezeichnungen außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                             Hamburg                  Hessen       M.-Vorpommern     Niedersachsen     Nordrhein                         Westfalen-Lippe
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv w        WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w                    WBE ges. aktiv w WBE
+ 25 Augenheilkunde                                                            16    14   12 8                     4     4    3   3                                     4     4    1    3
+ 26 Tierärztliche Bestandsbetreuung und Quali-
+    tätssicherung im Erzeugerbetrieb - Geflügel
+ 27 Heimtiere                                                                                                              3     3    3     0     4    4    3     1     3     3    0    0
+ 28 Informatik und Dokumentation                                                                        1    1   0   0     1     1    0     0
+ 29 Molekularbiologie                                                                                   3    3   3   2
+ 30 Reptilien                                          1    1        1     0     7    7      3     0    2    2   0   0     6     4    6     0     4    4    3     1     2     2    1    1
+ 31 Tierschutz                                                                                          1    1   1   0     3     2    1     0     1    1    0     0
+ 32 Tierverhaltenstherapie                             4    3        3     0     7    7    6       0                                              5    4    4     1     8     8    7    1
+ 33 Zahnheilkunde                                      4    2        2     0     3    3    2       1    2    2   1   0     3     2    1     0    12   10    3     0     4     4    1    1
+ 34 Zier-, Zoo- und Wildvögel                          1    1        1     0     1    1    0       0    1    1   0   0     3     3    3     0     6    6    4     1     2     2    0    1
+ Summe                                                10    7        7     0    34   32   23       9   10   10   5   2    23    19   17     3    32   29   17     4    23    23   10    7
+
+
+
+
+Tab. 7 c: Zusatzbezeichnungen in vereinzelten Landes-/Tierärztekammern außerhalb der Muster-Weiterbildungsordnung der BTK
+Anzahl (gesamt) der Tierärztinnen und Tierärzte in Deutschland zum 31.12.2018
+ Kammerbereich                                              gesamt                  Berlin               Brandenburg         Hessen              M.-Vorpommern     Niedersachsen
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv w        WBE ges. aktiv w        WBE ges. aktiv w WBE ges. aktiv w        WBE ges. aktiv w WBE ges. aktiv w WBE
+ 35 Tierärztliche Bestandsbetreuung und Qua-
+    litätssicherung im Erzeugerbetrieb                47   46        7     0                                                                      9    8    1     0
+ 36 Gentechnologie                                     5    4     1        0     2    2      1     0                       3     2    0     0
+ 37 Artenschutz                                        7    4     0        0     3    2      0     0    2    0   0   0     1     1    0     0
+ 38 Anästhesie Kleintier                               1    1     0        0     1    1      0     0
+ 39 Röntgenologie/Sonografie                          12   12     2        7
+ 40 Reproduktionsmedizin Pferd                         2    2     1        0                                                                                            1     1    0    0
+ 41 Reprdoduktionsmedizin Rind                         2    2     0        0
+ Summe                                                76   71    11        7     6    5      1     0    2    0   0   0     4     3    0     0     9    8    1     0     1     1    0    0
+
+              Kammerbereich                               Nordrhein             Westfalen-Lippe Schleswig-Holstein
+ Fachtierärztin/Fachtierarzt für … *                 ges. aktiv w        WBE ges. aktiv w WBE ges. aktiv w WBE
+ 35 Tierärztliche Bestandsbetreuung und Qua-
+    litätssicherung im Erzeugerbetrieb                                                                 38   38   6   0
+ 36 Gentechnologie
+ 37 Artenschutz                                                                                         1    1   0   0
+ 38 Anästhesie Kleintier
+ 39 Röntgenologie/Sonografie                           4    4        1     4     8    8      1     3
+ 40 Reproduktionsmedizin Pferd                                                                          1    1   1   0
+ 41 Reprdoduktionsmedizin Rind                                                                          2    2   0   0
+ Summe                                                 4    4        1     4     8    8      1     3   42   42   7   0
+
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+                                                                                                                                                                                      Forum | 809
+
+
+
+
+   Rheinland-Pfalz     Saarland         Sachsen       Sachsen-Anhalt   Schleswig-Holstein     Thüringen
+ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+   7    7     6    1 4   4     4 0   7    5    3 0    5    5    4    1 15    15   12      0 4   3     2 0
+                                                                        1     1    0      1 3   3     1 1
+                                                                        3     3    1      0
+
+
+
+
+ 19    19      8     3       1     1     0     0    37    32       5    3   50    41      13   2                                 25    23            8   0
+  1      1     1     0                               1      1      1    1    2     1       0   1                                  1         1        1   0
+  3      2     1     2       3     3     1     0     5      3      3    0    1     1       1   0                                  1         1        1   0
+  1      1     1     1                               3      3      2    1    2     2       2   1
+
+
+
+                                                     5      5      1    3
+  5      3     3     3       4     3     2     0     6      3      5    1    4     3       1   0        8     7       7     0     2         0        0   0
+
+ 11    11      4     1      12    11     4     0    12    11       7    1   13    11       4   0                                 10         9        6   0
+  1      1     1     0                               3      3      1    3    1     1       1   1        1     1       1     0     2         2        2   1
+  1      1     0     0       1     1     1     0     2      2      2    1                               1     1       1     0     2         2        1   0
+
+                                                     4     4       4    1
+                                                    15    13       5    3    4     4       1   1                                  3         3        1   0
+
+
+
+                                                                                                        1     1       1     0
+                                                                                                        6     5       1     0
+
+ 49    46    25     11      25    23    12     0   100    85      39   18   82    69      27   7      36     34     24      1    53    47           23   2
+
+
+
+
+   Rheinland-Pfalz     Saarland                        Sachsen       Sachsen-Anhalt   Schleswig-Holstein Thüringen
+ges. aktiv w WBE ges. aktiv w                WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE ges. aktiv w WBE
+ 12    11     5    10                             10    10    6 5    3    3    1    2
+
+                                                     2      2      0    1                                                         2         2        1   0
+  1      0     1     0       3     3     1     1
+
+                                                     3     3       0    3    2     2       0   1                                  2         2        1   0
+  2      2     2     0       1     1     0     0    11    11       7    2                              1      1       0     0     1         1        1   0
+                                                                                                       6      5       3     1
+ 17    15    16      2       4     4     3     2     1     1       0    0    1     1       1   0       2      2       1     0
+  6     5     2      2       2     1     1     0     2     2       1    1    3     3       2   1       4      3       1     0     4     4            1   2
+                             1     1     0     0    21    18      13    7    2     2       2   0       2      2       2     0     2     2            1   1
+ 38    33    26     14      11    10     5     3    50    47      27   19   11    11       6   4      15     13       7     1    11    11            5   3
+
+
+
+
+Tab. 8: Zahl der tierärztlichen Praxen und Kliniken in Deutschland (Stand 31.12.2018)
+                                                                                                                   Tierärztliche Kliniken
+                                                   Tierarztpraxen
+                                                                                 gesamt            davon Klinik für Kleintiere davon Klinik für Pferde davon Klinik für Nutztiere
+Landestierärztekammer Baden-Württemberg                  1 225                    221                         10                                5                  0
+Bayerische Landestierärztekammer*                        2 082*                   46*2                        23                            11                     1
+Tierärztekammer Berlin                                    352                      6                           3                                1                  2
+Landestierärztekammer Brandenburg                         536                      5                           2                                3                  0
+Tierärztekammer Bremen                                      51                     1                           1                                0                  0
+Tierärztekammer Hamburg                                   136                      5                           5                                0                  0
+Landestierärztekammer Hessen                              882                     15                          11                                3                  1
+Landestierärztekammer Mecklenburg-Vorpommern              258*                     6                           4                                2                  0
+                                                                                                                                                                                    * Angaben geschätzt
+Tierärztekammer Niedersachsen                            1 332*                   303                         14                            11                     0                1 davon 1 Klinik für
+                                                                                                                                                                                      Chirurgie, 6 Kliniken
+Tierärztekammer Nordrhein                                 948*                    224                         14                                6                  0                  ohne Fachtierarzt
+                                                                                                                                                                                    2 davon 2 Kliniken für
+Tierärztekammer Westfalen-Lippe                           814*                    14                           6                                8                  0                  Kleintiere und Pferde,
+                                                                                                                                                                                      1 Klinik für Kleintiere
+Landestierärztekammer Rheinland-Pfalz                     480                     14                          11                                3                  0                  und Rinder, 1 Klinik für
+                                                                                                                                                                                      Pferde, Rinde und
+Tierärztekammer des Saarlandes                            108                      3                           2                                1                  0                  Kleintiere und 7 Klini-
+                                                                                                                                                                                      ken ohne Angabe
+Sächsische Landestierärztekammer                          488                      6                           6                                0                  0                3 davon 1 Klinik für
+                                                                                                                                                                                      Kleintiere und Pferde,
+Tierärztekammer Sachsen-Anhalt                            313                      0                           0                                0                  0                  2 Kliniken für Pferde
+                                                                                                                                                                                      und Kleintiere
+Tierärztekammer Schleswig-Holstein                        464                     15                           7                                8                  0                4 davon 2 Kliniken für
+                                                                                                                                                                                      Tauben
+Landestierärztekammer Thüringen                           287                      6                           4                                1                   15              5 Klinik für Rinder
+810 | Forum
+
+
+Tab. 9: Studierende                                                                                                   Tab. 10: Staatsprüfungen
+Studierende der Fachrichtung Veterinärmedizin                                                                         Von Studierenden abgelegte Staatsprüfungen der Fachrichtung
+an den veterinärmedizinischen Bildungsstätten der                                                                     Veterinärmedizin an den veterinärmedizinischen Bildungsstätten der
+Bundesrepublik Deutschland                                                                                            Bundesrepublik Deutschland*
+                                                   Studierende                                                                                                    Abgelegte Staatsprüfungen
+                                                                                           Studienanfänger
+      Semester             insge-           Deutsche                 Ausländer                                                                 Deutsche                                          Ausländer
+                                                                                                                       Jahr
+                            samt          ges.         w          ges.          w          ges.           w                      bestanden            nicht bestanden              bestanden               nicht bestanden
+ SS 1998                      5 948        5 706       4 550         242            157            0              0            ges.        w          ges.             w        ges.           w           ges.           w
+ WS 1998/1999                 6 502        6 221       4 968         281            185      1 074            878     1990       730         439             0             0           31          11             0            0
+ SS 1999                      6 033        5 767       4 628         266            178            0              0   1991       769         454             0             0           27          19             0            0
+ WS 1999/2000                 6 539        6 264       5 073         275            188      1 052            923     1992       930         557             1             1           42          26             0            0
+ SS 2000                      5 943        5 675       4 628         268            185            0              0   1993       960         611             0             0           47          25             0            0
+ WS 2000/2001                 6 548        6 249       5 118         305            213      1 010            871     1994       881         548             0             0           41          18             1            0
+ SS 2001                      5 836        5 567       4 580         269            189            0              0   1995       971         594             1             0           40          25             0            0
+ WS 2001/2002                 6 393        6 096       5 072         297            215        999            878     1996      1 040        671             1             0           30          18             1            0
+ SS 2002                      5 794        5 518       4 598         276            201            0              0   1997       946         684             0             0           22           6             1            0
+ WS 2002/2003                 6 383        6 087       5 114         296            217      1 016            876     1998       840         672             0             0           14           8             0            0
+ SS 2003                      5 683        5 409       4 538         274            205            0              0   1999       944         773             2             2           29          20             1            0
+ WS 2003/2004                 6 270        5 961       5 033         309            237      1 049            913     2000       857         690             0             0           24          13             0            0
+ SS 2004                      5 661        5 378       4 559         283            200            0              0   2001       890         712             1             1           40          29             0            0
+ WS 2004/2005                 6 473        6 121       5 224         316            216      1 163            985     2002       873         687             2             1           24          11             0            0
+ SS 2005                      5 587        5 318       4 547         269            188            0              0   2003       805         660             0             0           15          14             0            0
+ WS 2005/2006                 6 401        6 108       5 260         293            219      1 086            957     2004       851         686             3             2           33          28             0            0
+ SS 2006                      5 719        5 423       4 670         296            216           10              9   2005       828         719             1             1           34          19             0            0
+ WS 2006/2007                 6 522        6 201       5 394         321            238      1 120            975     2006       857         743             0             0           31          21             0            0
+ SS 2007                      5 575        5 327       4 602         248            188           13              7   2007       876         754             0             0           21          11             0            0
+ WS 2007/2008                 6 170        5 909       5 101         261            205      1 027            878     2008       841         727             0             0           22          20             0            0
+ SS 2008                      5 457        5 233       4 530         224            178            2              2   2009       919         786             0             0           35          32             0            0
+ WS 2008/2009                 6 396        6 133       5 315         263            208      1 088            988     2010       915         805             0             0           29          20             0            0
+ SS 2009*                     5 608        5 363       4 645         245            188            5              4   2011       940         837             3             3           44          36             0            0
+ WS 2009/2010                 6 364        6 080       5 305         284            214      1 082            925     2012       943         838             2             1           36          29             0            0
+ SS 2010                      5 568        5 322       4 668         246            193         3**           3**     2013       953         814             5             5           28          24             2            2
+ WS 2010/2011                 6 417        6 136       5 243         281            219      1 083            932     2014       955         804             8             7           38          28             0            0
+ SS 2011                      5 574        5 330       4 581         243            330         8**           6**     2015       955         820             5             4           22          18             0            0
+ WS 2011/2012                 6 497        6 206       5 328         291            208      1 102            933     2016       902         779             5             3           35          30             1            0
+ SS 2012                      5 520        5 283       4 523         237            176         6**           3**     2017       934         798             4             3           33          25             0            0
+ WS 2012/2013                 6 238        5 947       4 222         291            220      1 084            963     2018       883         767             4*            3*          33          28             0*          0*
+ SS 2013                      5 506        5 263       4 508         242            184         5**           1**                 1992: Berlin (Freie Universität und Humboldt Universität), Gießen, Hannover, Leipzig, München
+
+ WS 2013/2014                 6 420        6 127       5 266         286            220      1 070            923                       ab 1993: Berlin (Freie Universität nach Fusion mit Fachbereich der Humboldt-Universität),
+                                                                                                                                                                                             Gießen, Hannover, Leipzig, München
+ SS 2014*                     5 528        5 145       4 555         265            209            0              0
+                                                                                                                                                                                                 * Gießen: Angabe nicht möglich
+ WS 2014/2015                 6 426        5 962       5 296         314            252      1 070            914
+                                                                                                                                                                                  Quelle: Veterinärmedizinische Bildungsstätten
+ SS 2015*                     5 441        5 167       4 485         294            230            0              0
+ WS 2015/2016                 6 348        5 996       5 216         352            278      1 069            921
+ SS 2016*                     5 437        5 129       4 405         298            235            0              0
+ WS 2016/2017                 6 351        5 984       5 147         367            292      1 078            938
+ SS 2017                      5 506        5 231       4 499         344            262            0              0
+ WS 2017/2018                 6 345        5 936       5 195         409            331      1 072            961
+ SS 2018                      5 538        5 162       4 456         376            304            3              2
+ WS 2018/2019                 6 367        5 901       5 063         466            377      1 108            945
+ * Im Sommersemester gab es einige Einschreibungen, bei denen es sich nicht um Studienanfänger im ersten Se-
+   mester, sondern um Einschreibungen für ein höheres Fachsemester handelt (aufgrund eines bereits an einem an-
+   deren Studienort begonnenen Tiermedizinstudiums).
+ ** Zulassung von Studienanfängern nur an der JLU Gießen
+ Quelle: Veterinärmedizinische Bildungsstätten
+
+
+
+
+Deutsches Tierärzteblatt | 2019; 67 (6)
+

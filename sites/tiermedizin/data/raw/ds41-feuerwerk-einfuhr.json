@@ -1,0 +1,295 @@
+{
+ "quelle": "Eurostat Comext DS-045409, Einfuhr Deutschlands, Warennummer 3604 10 (Feuerwerkskörper), Monatswerte zu Kalenderjahren summiert",
+ "url": "https://ec.europa.eu/eurostat/comext/newxtweb/",
+ "gegenprobe": "Destatis, Pressemitteilungen Zahl der Woche: 2018 rund 47.400 t (PD19_N018_p001), 2025 knapp 51.100 t, 98 Prozent aus China (PD26_48_p002)",
+ "abgerufen": "2026-12-18",
+ "hinweis": "Einfuhr in Tonnen, nichts gerechnet außer der Jahressumme. Verkaufsverbote zu Silvester 2020/21 und 2021/22 erklären den Einbruch 2021/22.",
+ "rows": [
+  {
+   "date": "2000",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 40482
+  },
+  {
+   "date": "2000",
+   "name": "Wert",
+   "value": 78.7,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2001",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 19466
+  },
+  {
+   "date": "2001",
+   "name": "Wert",
+   "value": 39.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2002",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 30114
+  },
+  {
+   "date": "2002",
+   "name": "Wert",
+   "value": 55.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2003",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 30004
+  },
+  {
+   "date": "2003",
+   "name": "Wert",
+   "value": 42.8,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2004",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 41322
+  },
+  {
+   "date": "2004",
+   "name": "Wert",
+   "value": 60.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2005",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 33443
+  },
+  {
+   "date": "2005",
+   "name": "Wert",
+   "value": 50.1,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2006",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 38780
+  },
+  {
+   "date": "2006",
+   "name": "Wert",
+   "value": 56.5,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2007",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 40134
+  },
+  {
+   "date": "2007",
+   "name": "Wert",
+   "value": 58.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2008",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 38514
+  },
+  {
+   "date": "2008",
+   "name": "Wert",
+   "value": 63.4,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2009",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 38258
+  },
+  {
+   "date": "2009",
+   "name": "Wert",
+   "value": 68.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2010",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 40378
+  },
+  {
+   "date": "2010",
+   "name": "Wert",
+   "value": 75.9,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2011",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 37870
+  },
+  {
+   "date": "2011",
+   "name": "Wert",
+   "value": 74.4,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2012",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 43181
+  },
+  {
+   "date": "2012",
+   "name": "Wert",
+   "value": 98.4,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2013",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 37813
+  },
+  {
+   "date": "2013",
+   "name": "Wert",
+   "value": 83.7,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2014",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 45647
+  },
+  {
+   "date": "2014",
+   "name": "Wert",
+   "value": 104.2,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2015",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 43765
+  },
+  {
+   "date": "2015",
+   "name": "Wert",
+   "value": 120.1,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2016",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 43788
+  },
+  {
+   "date": "2016",
+   "name": "Wert",
+   "value": 109.6,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2017",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 42850
+  },
+  {
+   "date": "2017",
+   "name": "Wert",
+   "value": 103.6,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2018",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 47378
+  },
+  {
+   "date": "2018",
+   "name": "Wert",
+   "value": 121.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2019",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 42182
+  },
+  {
+   "date": "2019",
+   "name": "Wert",
+   "value": 108.4,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2020",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 38291
+  },
+  {
+   "date": "2020",
+   "name": "Wert",
+   "value": 97.1,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2021",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 5430
+  },
+  {
+   "date": "2021",
+   "name": "Wert",
+   "value": 21.3,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2022",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 10367
+  },
+  {
+   "date": "2022",
+   "name": "Wert",
+   "value": 51.0,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2023",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 42466
+  },
+  {
+   "date": "2023",
+   "name": "Wert",
+   "value": 130.4,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2024",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 50861
+  },
+  {
+   "date": "2024",
+   "name": "Wert",
+   "value": 178.7,
+   "metric": "Mio. Euro"
+  },
+  {
+   "date": "2025",
+   "name": "Einfuhr von Feuerwerk",
+   "value": 51075
+  },
+  {
+   "date": "2025",
+   "name": "Wert",
+   "value": 169.7,
+   "metric": "Mio. Euro"
+  }
+ ]
+}

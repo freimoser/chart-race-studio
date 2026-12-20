@@ -1,0 +1,320 @@
+{
+ "quelle": "Bundestierärztekammer, Statistik (Deutsches Tierärzteblatt), Tabelle „Zahl der tierärztlichen Praxen und Kliniken in Deutschland“, Stand je 31.12., Jahrgänge 2009–2025",
+ "url": "https://www.bundestieraerztekammer.de/btk/statistik/",
+ "abgerufen": "2026-12-20",
+ "hinweis": "Ab 2012 nennt die BTK keine Bundessumme mehr; alle Summen 2012–2025 sind die Summe der 17 Kammern, selbst gebildet (2018: 216/123/63 und 2025: 129/56/59 treffen die Zahlen, die BTK und Presse nennen). Kleintier und Pferd erst ab 2012 nach Klinikart abgefragt. Kliniken für mehrere Tierarten oder ohne Angabe stecken nur in „gesamt“. Brüche: Bayern 2012–2014 und 2019–2024 geschätzt (Fußnote *), Baden-Württemberg ab 2019 ohne Kettenstandorte, Westfalen-Lippe 2013 = 41 (sonst um 20, davon 20 Nutztierkliniken), 2009–2011 einschließlich der Unikliniken. Kleintier/Pferd 2012–2017 am 20.12.2026 von Hand aus den PDFs ausgelesen (Dateien in quellen-feiertage/).",
+ "kammern_2012_gesamt_kleintier_pferd": {
+  "BW": [
+   50,
+   32,
+   10
+  ],
+  "BY": [
+   49,
+   34,
+   15
+  ],
+  "BE": [
+   6,
+   3,
+   1
+  ],
+  "BB": [
+   8,
+   4,
+   4
+  ],
+  "HB": [
+   1,
+   1,
+   0
+  ],
+  "HH": [
+   6,
+   6,
+   0
+  ],
+  "HE": [
+   23,
+   16,
+   5
+  ],
+  "MV": [
+   7,
+   4,
+   3
+  ],
+  "NI": [
+   44,
+   25,
+   10
+  ],
+  "NO": [
+   22,
+   15,
+   6
+  ],
+  "WL": [
+   19,
+   11,
+   8
+  ],
+  "RP": [
+   18,
+   13,
+   2
+  ],
+  "SL": [
+   5,
+   4,
+   1
+  ],
+  "SN": [
+   9,
+   8,
+   0
+  ],
+  "ST": [
+   2,
+   1,
+   0
+  ],
+  "SH": [
+   21,
+   12,
+   9
+  ],
+  "TH": [
+   4,
+   3,
+   1
+  ]
+ },
+ "rows": [
+  {
+   "date": "2009",
+   "name": "Tierkliniken gesamt",
+   "value": 297
+  },
+  {
+   "date": "2010",
+   "name": "Tierkliniken gesamt",
+   "value": 307
+  },
+  {
+   "date": "2011",
+   "name": "Tierkliniken gesamt",
+   "value": 287
+  },
+  {
+   "date": "2012",
+   "name": "Tierkliniken gesamt",
+   "value": 294
+  },
+  {
+   "date": "2013",
+   "name": "Tierkliniken gesamt",
+   "value": 312
+  },
+  {
+   "date": "2014",
+   "name": "Tierkliniken gesamt",
+   "value": 288
+  },
+  {
+   "date": "2015",
+   "name": "Tierkliniken gesamt",
+   "value": 283
+  },
+  {
+   "date": "2016",
+   "name": "Tierkliniken gesamt",
+   "value": 264
+  },
+  {
+   "date": "2017",
+   "name": "Tierkliniken gesamt",
+   "value": 251
+  },
+  {
+   "date": "2018",
+   "name": "Tierkliniken gesamt",
+   "value": 216
+  },
+  {
+   "date": "2019",
+   "name": "Tierkliniken gesamt",
+   "value": 189
+  },
+  {
+   "date": "2020",
+   "name": "Tierkliniken gesamt",
+   "value": 181
+  },
+  {
+   "date": "2021",
+   "name": "Tierkliniken gesamt",
+   "value": 157
+  },
+  {
+   "date": "2022",
+   "name": "Tierkliniken gesamt",
+   "value": 146
+  },
+  {
+   "date": "2023",
+   "name": "Tierkliniken gesamt",
+   "value": 138
+  },
+  {
+   "date": "2024",
+   "name": "Tierkliniken gesamt",
+   "value": 132
+  },
+  {
+   "date": "2025",
+   "name": "Tierkliniken gesamt",
+   "value": 129
+  },
+  {
+   "date": "2012",
+   "name": "Kliniken für Kleintiere",
+   "value": 192
+  },
+  {
+   "date": "2013",
+   "name": "Kliniken für Kleintiere",
+   "value": 172
+  },
+  {
+   "date": "2014",
+   "name": "Kliniken für Kleintiere",
+   "value": 152
+  },
+  {
+   "date": "2015",
+   "name": "Kliniken für Kleintiere",
+   "value": 158
+  },
+  {
+   "date": "2016",
+   "name": "Kliniken für Kleintiere",
+   "value": 146
+  },
+  {
+   "date": "2017",
+   "name": "Kliniken für Kleintiere",
+   "value": 149
+  },
+  {
+   "date": "2018",
+   "name": "Kliniken für Kleintiere",
+   "value": 123
+  },
+  {
+   "date": "2019",
+   "name": "Kliniken für Kleintiere",
+   "value": 104
+  },
+  {
+   "date": "2020",
+   "name": "Kliniken für Kleintiere",
+   "value": 104
+  },
+  {
+   "date": "2021",
+   "name": "Kliniken für Kleintiere",
+   "value": 80
+  },
+  {
+   "date": "2022",
+   "name": "Kliniken für Kleintiere",
+   "value": 69
+  },
+  {
+   "date": "2023",
+   "name": "Kliniken für Kleintiere",
+   "value": 61
+  },
+  {
+   "date": "2024",
+   "name": "Kliniken für Kleintiere",
+   "value": 60
+  },
+  {
+   "date": "2025",
+   "name": "Kliniken für Kleintiere",
+   "value": 56
+  },
+  {
+   "date": "2012",
+   "name": "Kliniken für Pferde",
+   "value": 75
+  },
+  {
+   "date": "2013",
+   "name": "Kliniken für Pferde",
+   "value": 81
+  },
+  {
+   "date": "2014",
+   "name": "Kliniken für Pferde",
+   "value": 74
+  },
+  {
+   "date": "2015",
+   "name": "Kliniken für Pferde",
+   "value": 71
+  },
+  {
+   "date": "2016",
+   "name": "Kliniken für Pferde",
+   "value": 71
+  },
+  {
+   "date": "2017",
+   "name": "Kliniken für Pferde",
+   "value": 68
+  },
+  {
+   "date": "2018",
+   "name": "Kliniken für Pferde",
+   "value": 63
+  },
+  {
+   "date": "2019",
+   "name": "Kliniken für Pferde",
+   "value": 63
+  },
+  {
+   "date": "2020",
+   "name": "Kliniken für Pferde",
+   "value": 61
+  },
+  {
+   "date": "2021",
+   "name": "Kliniken für Pferde",
+   "value": 58
+  },
+  {
+   "date": "2022",
+   "name": "Kliniken für Pferde",
+   "value": 58
+  },
+  {
+   "date": "2023",
+   "name": "Kliniken für Pferde",
+   "value": 59
+  },
+  {
+   "date": "2024",
+   "name": "Kliniken für Pferde",
+   "value": 55
+  },
+  {
+   "date": "2025",
+   "name": "Kliniken für Pferde",
+   "value": 59
+  }
+ ]
+}
