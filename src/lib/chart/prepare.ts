@@ -39,6 +39,7 @@ export function prepareChartInput(ds: Dataset, s: ChartSettings, chart: Rect, la
     theme: s.theme,
     numberFormat: { decimals: s.decimals, thousands: s.thousands, prefix: s.prefix, suffix: s.suffix, locale: 'de-DE', compact: s.compact },
     secondaryAxis: s.chartType === 'line' || s.chartType === 'combo' ? s.secondaryAxis.filter((n) => ds.names.includes(n)) : [],
+    gestrichelt: s.chartType === 'line' ? (s.gestrichelt ?? []).filter((n) => ds.names.includes(n)) : [],
     secondaryFormat: { decimals: s.secondaryDecimals, thousands: s.thousands, prefix: '', suffix: s.secondarySuffix, locale: 'de-DE', compact: false },
     primaryAxisLabel: s.primaryAxisLabel,
     divergingAt: s.divergingAt,

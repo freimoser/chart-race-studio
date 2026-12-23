@@ -44,6 +44,14 @@ Die Gesamtzahl reicht drei Jahre weiter zurück als die Aufteilung nach Klinikar
 
 ::grafik tierkliniken-gesamt line
 
+## Unabhängig oder in Kettenbesitz
+
+Wie viele Tierkliniken Ketten gehören, zählt keine Statistik. Nach unserer Recherche (Stand Dezember 2026) sind es rund **53**, davon 49 in der Zählweise der Kammern (ohne drei Häuser in Baden-Württemberg, wo die Kammer Kettenstandorte nicht als Klinik zählt, und ohne einen Kauf von 2026). 2015 gehörte noch keine davon einer Kette. Die **unabhängigen Tierkliniken** fielen damit von 297 (2009) auf rund **80** (berechnet: Gesamtzahl minus Kettenkliniken), ein Minus von rund 73 Prozent. 22 davon haben sich im Verbund Unabhängiger Kleintierkliniken (VUK) zusammengeschlossen.
+
+Die beiden gestrichelten Linien sind nach bestem Wissen geschätzt: Gezählt haben wir Einrichtungen von IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano, die sich Tierklinik nennen oder rund um die Uhr Notdienst anbieten. Wo Kammern ihre Kliniken veröffentlichen (Nordrhein, Westfalen-Lippe, Hamburg, Saarland), stehen alle darin; die übrigen Kammern haben wir angefragt und aktualisieren die Grafik mit ihren Antworten. Die Jahre vor 2026 sind aus den Kaufjahren zurückgerechnet, die für die Hälfte der Kliniken belegt sind. Nicht enthalten sind Kliniken, die nach dem Kauf ihren Klinikstatus abgegeben haben, mindestens neun, etwa die 2016 von AniCura gekauften Kliniken in Neu-Ulm, Heilbronn und Esslingen. Herleitung: [Datenherkunft](../artikel/datenherkunft.html#tierkliniken), Überblick über die Gruppen: [Wer betreibt die Tierarztpraxen in Deutschland?](../artikel/tierarztketten-deutschland.html)
+
+::grafik tierkliniken-eigentum line
+
 *Stand je 31.12. Summe der 17 Landestierärztekammern, selbst gebildet. Kliniken für mehrere Tierarten, Nutztierkliniken und Kliniken ohne Angabe stecken nur in „gesamt“.*
 
 ## Wo die Kliniken verschwunden sind

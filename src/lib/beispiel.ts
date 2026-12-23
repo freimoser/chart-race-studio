@@ -37,6 +37,7 @@ export function beispielLaden(sample: SampleDataset, basis: ChartSettings): { ta
       labelsPosition: sug.labelsPosition ?? basis.labelsPosition,
       showImages: false,
       secondaryAxis: sug.secondaryAxis ?? [],
+      gestrichelt: sug.gestrichelt ?? [],
       secondaryDecimals: sug.secondaryDecimals ?? 1,
       secondarySuffix: sug.secondarySuffix ?? '',
       primaryAxisLabel: sug.primaryAxisLabel ?? '',

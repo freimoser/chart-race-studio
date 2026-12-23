@@ -370,8 +370,9 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
     paths.enter().append('path').attr('fill', 'none').attr('stroke-width', Math.max(2, input.labelSize * 0.14)).attr('stroke-linejoin', 'round').attr('stroke-linecap', 'round')
       .merge(paths)
       .attr('stroke', (n) => input.colors[n])
-      // Gestrichelt nur, wo Linien beider Achsen nebeneinander stehen; bei Säulen + Linie ist die Linie die Linie.
-      .attr('stroke-dasharray', (n) => (onRight(n) && !saeulen ? `${input.labelSize * 0.5} ${input.labelSize * 0.3}` : null))
+      // Gestrichelt, wo Linien beider Achsen nebeneinander stehen (bei Säulen + Linie ist die Linie die Linie)
+      // und für Reihen, die der Datensatz als geschätzt markiert (suggested.gestrichelt).
+      .attr('stroke-dasharray', (n) => ((onRight(n) && !saeulen) || (input.gestrichelt ?? []).includes(n) ? `${input.labelSize * 0.5} ${input.labelSize * 0.3}` : null))
       // Reihen ohne aktuellen Wert (beendet) bleiben als Verlauf sichtbar, nur gedämpft
       .attr('opacity', (n) => {
         const h = headOf(n)

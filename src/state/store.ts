@@ -87,7 +87,7 @@ export const useApp = create<AppState>()(
           loadedSampleId: null,
           settings: opts?.keepSettings
             ? s.settings
-            : { ...s.settings, categories: {}, secondaryAxis: [], dateTemplate: defaultTemplateFor(kind), topN: Math.min(s.settings.topN, Math.max(3, dataset.names.length)), stepDuration: stepDurationForAnimation(DEFAULT_ANIMATION_SEC, effectivePeriodCount(dataset.periods, s.settings.gapFill)) },
+            : { ...s.settings, categories: {}, secondaryAxis: [], gestrichelt: [], dateTemplate: defaultTemplateFor(kind), topN: Math.min(s.settings.topN, Math.max(3, dataset.names.length)), stepDuration: stepDurationForAnimation(DEFAULT_ANIMATION_SEC, effectivePeriodCount(dataset.periods, s.settings.gapFill)) },
         }))
       },
       setMapping: (mapping) => {

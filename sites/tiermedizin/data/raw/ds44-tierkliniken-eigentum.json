@@ -1,0 +1,378 @@
+{
+ "quelle": "Eigene Recherche nach bestem Wissen: Standortlisten der Gruppen, Pressemitteilungen, Bundeskartellamt, Deal-Datenbanken, Handelsregister (North Data); Abgleich mit Kammerlisten Nordrhein, Westfalen-Lippe, Hamburg, Saarland. Details: recherche-ketten-kliniken-2026-12.md, recherche-klinikstatus-abgleich-2026-12.md",
+ "abgerufen": "2026-12-23",
+ "hinweis": "Keine amtliche Zählung. Tierkliniken in Kettenbesitz je 31.12., rekonstruiert aus dem Kaufjahr der heute zu Ketten gehörenden Kliniken (Kernliste 53, gezählt nach Name bzw. 24-h-Notdienst). Kaufjahr „spätestens“ = Registereintrag, als Kaufjahr gesetzt (eher zu spät). Für 26 Kliniken ohne Kaufjahr: auf die Jahre verteilt im Verhältnis des Standortwachstums der jeweiligen Gruppe (Datensatz ketten, ds12), d. h. Anteil = Standorte der Gruppe im Jahr ÷ Standorte 2025; Kalbach (vor 2022) höchstens bis 2021 verteilt. Baden-Württemberg-Kliniken (AniCura Stuttgart, Ludwigsburg, Ravensburg) nicht mitgezählt, weil die Kammer BW Kettenstandorte nicht als Klinik zählt und die Linie zur BTK-Gesamtzahl passen muss. Ismaning (Kauf 2026) nicht in 2025. Nicht enthalten: Kliniken, die nach dem Kauf den Klinikstatus abgegeben haben (mindestens 9, u. a. AniCura Neu-Ulm, Heilbronn, Esslingen, Evidensia Nürnberg Nordring) – die Linie unterschätzt die Vergangenheit. Unabhängige Tierkliniken = BTK gesamt − Kettenkliniken (berechnet).",
+ "kliniken": [
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Norderstedt",
+   "kammer": "SH",
+   "jahr": 2016,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Betzdorf",
+   "kammer": "RP",
+   "jahr": 2016,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Stommeln",
+   "kammer": "NR",
+   "jahr": 2017,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Kalbach",
+   "kammer": "HE",
+   "jahr": null,
+   "beleg": "vor 2022"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Hofheim",
+   "kammer": "HE",
+   "jahr": 2022,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierärztliche Klinik Erfurt-Ilversgehofen",
+   "kammer": "TH",
+   "jahr": 2022,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Neu-Anspach",
+   "kammer": "HE",
+   "jahr": 2024,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Lautertal",
+   "kammer": "BY",
+   "jahr": 2024,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Kleintierklinik Dr. Meisinger",
+   "kammer": "SN",
+   "jahr": 2024,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Lüneburg",
+   "kammer": "NI",
+   "jahr": 2025,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Tierklinik Ismaning",
+   "kammer": "BY",
+   "jahr": 2026,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "IVC Evidensia",
+   "klinik": "Müritz-Tierklinik",
+   "kammer": "MV",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierärztliche Klinik vom Bökelberg",
+   "kammer": "NR",
+   "jahr": 2016,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierklinik Haar",
+   "kammer": "BY",
+   "jahr": 2017,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierärztliche Klinik Aachen",
+   "kammer": "NR",
+   "jahr": 2018,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierklinik Trier",
+   "kammer": "RP",
+   "jahr": 2018,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierklinik Neandertal",
+   "kammer": "NR",
+   "jahr": 2018,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Recklinghausen Tierärztliche Klinik für Kleintiere",
+   "kammer": "WL",
+   "jahr": 2018,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierklinik Berlin-Biesdorf",
+   "kammer": "BE",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Tierklinik Düsseldorf",
+   "kammer": "NR",
+   "jahr": 2024,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Stuttgart",
+   "kammer": "BW",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Hannover",
+   "kammer": "NI",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Ludwigsburg-Oßweil",
+   "kammer": "BW",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Quickborn",
+   "kammer": "SH",
+   "jahr": 2019,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Kleintierspezialisten Augsburg",
+   "kammer": "BY",
+   "jahr": 2017,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "AniCura",
+   "klinik": "Kleintierspezialisten Ravensburg",
+   "kammer": "BW",
+   "jahr": 2018,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "Tierarzt Plus",
+   "klinik": "Tierklinik Weilheim",
+   "kammer": "BY",
+   "jahr": 2025,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "Tierarzt Plus",
+   "klinik": "Tierklinik Fuhlsbüttel",
+   "kammer": "HH",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Seeburg",
+   "kammer": "BB",
+   "jahr": 2020,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Mühlen",
+   "kammer": "NI",
+   "jahr": 2021,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Parsdorf",
+   "kammer": "BY",
+   "jahr": 2021,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Bockhorn",
+   "kammer": "SH",
+   "jahr": 2021,
+   "beleg": "spätestens"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Tierklinik Lüsche",
+   "kammer": "NI",
+   "jahr": 2023,
+   "beleg": "belegt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Tierklinik auf dem Lichtenberge",
+   "kammer": "NI",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Barkhof",
+   "kammer": "NI",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Röntorf",
+   "kammer": "WL",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Tierklinik Schierling",
+   "kammer": "BY",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Brockhagen",
+   "kammer": "WL",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Burg Müggenhausen",
+   "kammer": "NR",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "TeamVet",
+   "klinik": "Pferdeklinik Kronberg",
+   "kammer": "HE",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik am Kirchberg",
+   "kammer": "BY",
+   "jahr": 2018,
+   "beleg": "ungefähr"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Eutin-Fissau",
+   "kammer": "SH",
+   "jahr": null,
+   "beleg": "unbekannt (früh)"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik SaarLorLux",
+   "kammer": "SL",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Bieberstein",
+   "kammer": "BY",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Ankum",
+   "kammer": "NI",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Seester",
+   "kammer": "SH",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik am Kottenforst",
+   "kammer": "NR",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Tierklinik Starnberg",
+   "kammer": "BY",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Meerbusch",
+   "kammer": "NR",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Tierklinik Dr. Schneichel",
+   "kammer": "RP",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Dallgow",
+   "kammer": "BB",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Pferdeklinik Destedt",
+   "kammer": "NI",
+   "jahr": null,
+   "beleg": "unbekannt"
+  },
+  {
+   "kette": "Altano",
+   "klinik": "Tierärztliche Klinik Gessertshausen",
+   "kammer": "BY",
+   "jahr": null,
+   "beleg": "unbekannt"
+  }
+ ]
+}

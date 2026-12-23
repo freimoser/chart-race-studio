@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Line Race: gestrichelte Reihen (23.12.2026, Kern, betrifft beide Seiten)
+
+- Neues Feld `suggested.gestrichelt` (Liste von Reihennamen) und Einstellung `gestrichelt`: Diese Reihen zeichnet das
+  Line Race gestrichelt, wie bisher nur Reihen der rechten Achse. Gedacht für geschätzte bzw. nicht amtlich gezählte
+  Werte. Ohne Angabe ändert sich nichts. Erster Einsatz: Tiermedizin, Datensatz `tierkliniken-eigentum`.
+
 ### Balken: Schlussbild und Standbilder (15.12.2026, Kern, betrifft beide Seiten)
 
 - **Bar Race, Sprung ans Ende:** `goTo` springt bei mehr als einem Schritt erst auf das Datum davor. racing-bars

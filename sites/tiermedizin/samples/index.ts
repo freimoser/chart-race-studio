@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
+import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, TIERKLINIKEN_EIGENTUM, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
 
 /**
  * Mitgelieferte Beispiel-Datensätze (alle mit recherchierten, realen Zahlen).
@@ -842,6 +842,27 @@ export const SAMPLES: SampleDataset[] = [
     headers: TIERKLINIKEN_KETTEN.headers,
     rows: TIERKLINIKEN_KETTEN.rows,
     suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Standorte', colors: { 'Tierkliniken': '#0f4c5c', 'Standorte von Tierarztketten': '#e36414' } },
+  },
+  {
+    id: 'tierkliniken-eigentum',
+    erstellt: '2026-12-23', geprueft: '2026-12-23',
+    category: 'praxis',
+    title: 'Tierkliniken: unabhängig oder in Kettenbesitz',
+    subtitle: 'Tierkliniken je 31.12. (BTK); Aufteilung nach Eigentum geschätzt, gestrichelt',
+    source: 'Quelle: Bundestierärztekammer, Statistik 2009–2025; Kettenbesitz: eigene Recherche nach bestem Wissen (Stand 12/2026), keine amtliche Zählung',
+    sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/',
+    unit: 'Kliniken',
+    description: '2015 gehörte noch keine Tierklinik einer Kette, 2025 waren es nach unserer Recherche rund 49. Die unabhängigen Kliniken fielen von 297 (2009) auf rund 80.',
+    dataInfo: [
+      "Tierkliniken gesamt: Statistik der Bundestierärztekammer, Stand 31.12., ab 2012 Summe der 17 Kammern (Details im Datensatz tierkliniken-gesamt). Das ist die einzige amtliche Zahl in dieser Grafik.",
+      "Tierkliniken in Kettenbesitz (gestrichelt): eigene Recherche, Stand Dezember 2026. Gezählt sind 53 Einrichtungen von IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano, die sich Tierklinik nennen oder rund um die Uhr Notdienst anbieten. Wo die Kammern Listen veröffentlichen (Nordrhein, Westfalen-Lippe, Hamburg, Saarland), stehen alle darin; für die übrigen Kammern ist der Status bei den Kammern angefragt. Nicht mitgezählt: drei Kettenkliniken in Baden-Württemberg, weil die Kammer dort Kettenstandorte nicht als Klinik zählt, und Ismaning (Kauf 2026). So bleibt 2025 bei 49.",
+      "Die Jahre davor sind zurückgerechnet: Jede Klinik zählt ab ihrem Kaufjahr. Für 27 Kliniken ist das Kaufjahr belegt oder über das Handelsregister eingegrenzt (dann eher zu spät). Für 26 ist es unbekannt; sie sind im Verhältnis des Standortwachstums ihrer Gruppe auf die Jahre verteilt (Datensatz ketten). Vor 2016 gehörte keine der heutigen Kettenkliniken einer Kette.",
+      "Was die Linie nicht zeigt: Kliniken, die nach dem Kauf den Klinikstatus abgegeben haben (mindestens neun, darunter AniCura Neu-Ulm, Heilbronn und Esslingen sowie Evidensia Nürnberg Nordring). Sie fehlen in den Jahren, in denen sie noch Kliniken in Kettenbesitz waren; die Kettenlinie unterschätzt die Vergangenheit also eher.",
+      "Unabhängige Tierkliniken (gestrichelt) = Tierkliniken gesamt − Kettenkliniken, berechnet. Darunter sind 22 Kliniken des Verbunds Unabhängiger Kleintierkliniken (VUK), dazu Universitätskliniken und alle übrigen inhabergeführten Häuser. Rohdaten: data/raw/ds44-tierkliniken-eigentum.json.",
+    ],
+    headers: TIERKLINIKEN_EIGENTUM.headers,
+    rows: TIERKLINIKEN_EIGENTUM.rows,
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Kliniken', gestrichelt: ['Unabhängige Tierkliniken', 'Tierkliniken in Kettenbesitz'], colors: { 'Tierkliniken gesamt': '#8a949e', 'Unabhängige Tierkliniken': '#0f4c5c', 'Tierkliniken in Kettenbesitz': '#e36414' } },
   },
   {
     id: 'gaensefleisch',

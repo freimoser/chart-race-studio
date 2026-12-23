@@ -115,6 +115,8 @@ export interface SampleDataset {
     dateFormat?: string
     /** Line Race: Kategorien auf der rechten Achse */
     secondaryAxis?: string[]
+    /** Line Race: Reihen gestrichelt zeichnen (geschätzt bzw. ohne amtliche Zählung) */
+    gestrichelt?: string[]
     secondaryDecimals?: number
     secondarySuffix?: string
     primaryAxisLabel?: string

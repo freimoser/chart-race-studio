@@ -708,6 +708,29 @@ export const TIERKLINIKEN_KETTEN = {
   ],
 }
 
+export const TIERKLINIKEN_EIGENTUM = {
+  headers: ["Jahr","Tierkliniken gesamt","Unabhängige Tierkliniken","Tierkliniken in Kettenbesitz"],
+  rows: [
+    ["2009", 297, 297, 0],
+    ["2010", 307, 307, 0],
+    ["2011", 287, 287, 0],
+    ["2012", 294, 294, 0],
+    ["2013", 312, 312, 0],
+    ["2014", 288, 288, 0],
+    ["2015", 283, 283, 0],
+    ["2016", 264, 260, 4],
+    ["2017", 251, 243, 8],
+    ["2018", 216, 199, 17],
+    ["2019", 189, 168, 21],
+    ["2020", 181, 156, 25],
+    ["2021", 157, 125, 32],
+    ["2022", 146, 109, 37],
+    ["2023", 138, 97, 41],
+    ["2024", 132, 86, 46],
+    ["2025", 129, 80, 49],
+  ],
+}
+
 export const GAENSEFLEISCH = {
   headers: ["Jahr","Einfuhr","Verbrauch","Erzeugung in Deutschland"],
   rows: [

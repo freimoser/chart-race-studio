@@ -1,9 +1,10 @@
 # LinkedIn-Post Feiertage 2/7: Tierkliniken
 
 **Termin:** Mi 23.12.2026
-**Medium:** Video (Line Race `tierkliniken-gesamt`, 2009–2025, im Studio exportieren, 4:5; geändert 23.12.2026, vorher `tierkliniken` ab 2012). Vergleich mit Kettenstandorten (`tierkliniken-ketten`) verworfen: ohne Zahl der Kliniken in Kettenbesitz nicht aussagekräftig. Marke im Bild bzw. Wasserzeichen `tiermedizin-in-zahlen.org`.
+**Medium:** Video (Line Race `tierkliniken-eigentum`, 2009–2025, gestrichelt = geschätzt, im Studio exportieren, 4:5; geändert 23.12.2026). Alternative ohne Eigentum: `tierkliniken-gesamt`. Marke im Bild bzw. Wasserzeichen `tiermedizin-in-zahlen.org`.
 **Artikel:** `content/artikel/auswertung-tierkliniken.md` (live seit 20.12.2026). **Daten:** `data/raw/ds39-tierkliniken.json`.
 **Paket:** `paket-feiertage-2026.md`.
+
 
 
 
@@ -11,25 +12,24 @@
 
 297 Tierkliniken gab es 2009 in Deutschland. Ende 2025 waren es 129. Minus 57 Prozent. 🏥
 
-Wer an den Feiertagen mit seinem Tier in die Notaufnahme muss, merkt das: weite Wege, lange Wartezeiten.
+Und von den 129 gehören heute rund 50 einer Tierarztkette. 2015 war es noch keine einzige.
 
-Bis 2015 lag die Zahl stabil um 300. Seit 2016 fällt sie Jahr für Jahr.
+📉 Unabhängige Tierkliniken: 297 (2009) → rund 80
+📈 Tierkliniken in Kettenbesitz: 0 (2015) → rund 49
 
-Am stärksten trifft es Hunde und Katzen:
-🐱 Kliniken für Kleintiere: 192 (2012) → 56
-🐴 Kliniken für Pferde: 75 (2012) → 59
+Die Ketten heißen IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano. Bei den Pferden gehören TeamVet und Altano zusammen über 20 Kliniken.
 
-2025 gab es zum ersten Mal mehr Pferde- als Kleintierkliniken.
+Am stärksten trifft der Schwund Hunde und Katzen: Kliniken für Kleintiere 192 (2012) → 56.
 
-Eine Tierklinik muss rund um die Uhr Notdienst leisten. Mit zu wenig Personal geht das nicht. Viele Häuser geben deshalb den Klinikstatus ab und arbeiten als Praxis weiter.
+Eine Tierklinik muss rund um die Uhr Notdienst leisten. Mit zu wenig Personal geht das nicht. Selbst Ketten haben gekaufte Kliniken zur Praxis zurückgestuft.
 
-Für Halter heißt das: Im Notdienst gilt laut GOT der 2- bis 4-fache Satz, dazu eine Notdienstgebühr von 50 Euro.
+Für Halter an den Feiertagen heißt das: weitere Wege, längere Wartezeiten. Und im Notdienst gilt laut GOT der 2- bis 4-fache Satz plus 50 Euro Notdienstgebühr.
 
-Gerechnet / Quellen: 2009 ist die erste Klinikzählung der BTK, frühere Jahre gibt es nicht. 2009–2011 Bundessumme der BTK (mit Unikliniken), ab 2012 als Summe der 17 Kammern berechnet (die BTK nennt keine Bundessumme), Klinikart ab 2012 von Hand aus den Tabellen gelesen. Kontrolle 2018 und 2025 gegen BTK-Angaben. Brüche: Bayern teils geschätzt, Baden-Württemberg seit 2019 ohne Kettenstandorte. Minus 57 Prozent berechnet (297 → 129).
+Gerechnet / Quellen: Gesamtzahl amtlich (BTK, ab 2012 Summe der 17 Kammern berechnet, 2009 erste Zählung). Kettenbesitz ist keine amtliche Zahl, sondern unsere Recherche nach bestem Wissen (gestrichelt): 53 Einrichtungen, die sich Tierklinik nennen oder 24 h Notdienst anbieten, 49 davon in der Zählweise der Kammern (Baden-Württemberg zählt Kettenstandorte nicht als Klinik). Wo Kammern Listen veröffentlichen, stehen alle darin; die übrigen Kammern haben wir angefragt, Update im Frühsommer. Jahre vor 2026 aus Kaufjahren zurückgerechnet, die Hälfte davon geschätzt. Unabhängige = gesamt minus Ketten. Kliniken, die nach dem Kauf den Status abgaben, fehlen.
 
 Alle Zahlen und Quellen:
 https://tiermedizin-in-zahlen.org/beitrag/tierkliniken-deutschland
 
-Quellen: Bundestierärztekammer, Statistik 2009–2025 (Deutsches Tierärzteblatt); GOT 2022, § 4 (abgerufen 23.12.2026).
+Quellen: Bundestierärztekammer, Statistik 2009–2025 (Deutsches Tierärzteblatt); Standortlisten und Pressemitteilungen der Gruppen; Klinikverzeichnisse der Tierärztekammern Nordrhein, Westfalen-Lippe, Hamburg, Saarland; GOT 2022, § 4 (abgerufen 23.12.2026).
 
-#Tierklinik #Notdienst #Tiermedizin #Tierarzt #Statistik
+#Tierklinik #Tierarztketten #Notdienst #Tiermedizin #Statistik

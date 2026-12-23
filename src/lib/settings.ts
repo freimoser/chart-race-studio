@@ -57,6 +57,8 @@ export interface ChartSettings {
 
   // Line Race: Kategorien auf der rechten (zweiten) Y-Achse
   secondaryAxis: string[]
+  /** Line Race: gestrichelte Reihen, z. B. geschätzte oder recherchierte Werte ohne amtliche Zählung */
+  gestrichelt: string[]
   primaryAxisLabel: string
   secondaryAxisLabel: string
   secondaryDecimals: number
@@ -109,6 +111,7 @@ export const DEFAULT_SETTINGS: ChartSettings = {
   imageScale: 1,
   barRounding: 0.15,
   secondaryAxis: [],
+  gestrichelt: [],
   primaryAxisLabel: '',
   secondaryAxisLabel: '',
   secondaryDecimals: 1,

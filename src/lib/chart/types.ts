@@ -27,6 +27,8 @@ export interface ChartInput {
   numberFormat: NumberFormatSettings
   /** Nur Line: Kategorien auf der rechten Achse + deren Format und Achsentitel */
   secondaryAxis: string[]
+  /** Nur Line: gestrichelte Reihen (geschätzte Werte) */
+  gestrichelt?: string[]
   secondaryFormat: NumberFormatSettings
   primaryAxisLabel: string
   secondaryAxisLabel: string
