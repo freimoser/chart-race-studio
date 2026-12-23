@@ -2,14 +2,14 @@
 art: auswertung
 slug: hund-angst-silvester
 titel: Hund hat Angst an Silvester: was laut Studien hilft
-beschreibung: 52 Prozent der Hunde haben zumindest teilweise Angst vor Feuerwerk. Laut 1.225 Haltern helfen Medikament und Training, Pheromone kaum mehr als Placebo.
+beschreibung: 52 Prozent der Hunde haben zumindest teilweise Angst vor Feuerwerk. Halter nennen Medikament und Training wirksam, Pheromone kaum mehr als Placebo.
 frage: Was hilft Hunden gegen Angst an Silvester?
 suchbegriffe: hund angst silvester, hund angst feuerwerk, was hilft hund silvester, beruhigungsmittel hund silvester, hund silvester tipps, geräuschangst hund
 stand: 2026-12-20
 grafik: keine
 bereit: ja
 ---
-Gut **jeder zweite Hund** hat zumindest teilweise Angst vor Feuerwerk: In einer Umfrage unter 1.225 Haltern, die Stefanie Riemer 2019 veröffentlicht hat, waren es **52 Prozent**. Was dagegen hilft, hat dieselbe Forscherin die Halter ebenfalls gefragt. Ein **Medikament vom Tierarzt** nannten **70 Prozent** wirksam, Entspannungstraining 69 Prozent, Gegenkonditionierung über 70 Prozent. Pheromone, Kräuter, Homöopathie und Bachblüten kamen auf **27 bis 35 Prozent**. Das sei nicht mehr, als man von einem Placebo-Effekt erwarten würde, schreibt Riemer.
+Gut **jeder zweite Hund** hat zumindest teilweise Angst vor Feuerwerk: In einer Umfrage unter 1.225 Haltern, die Stefanie Riemer 2019 veröffentlicht hat, waren es **52 Prozent**. Was dagegen hilft, hat dieselbe Forscherin in einer zweiten Umfrage (2020) gefragt. Ein **Medikament vom Tierarzt** nannten **70 Prozent** wirksam, Entspannungstraining 69 Prozent, Gegenkonditionierung über 70 Prozent. Pheromone, Kräuter, Homöopathie und Bachblüten kamen auf **27 bis 35 Prozent**. Das sei nicht mehr, als man von einem Placebo-Effekt erwarten würde, schreibt Riemer.
 
 ![Was Hunden gegen Angst vor Feuerwerk hilft: Medikament vom Tierarzt 70 Prozent, Entspannungstraining 69, Geräusch-CDs 55, Druckweste 44, Pheromone, Kräuter, Homöopathie und Ähnliches 27 bis 35 Prozent (Online-Umfrage, Selbstauskunft der Halter)](hund-angst-silvester/1.webp)
 

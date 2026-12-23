@@ -125,7 +125,7 @@ Thomas Freimoser arbeitet seit über 15 Jahren in der Gesundheits-IT (Schnittste
     text: 'Zeitreihen seit 1991 – jede Zahl mit Jahr und Quelle.',
     farben: { grund: '#0f4c5c', akzent: '#e36414', hell: '#9adbcf', text: '#d7ebe8' },
   },
-  llmsVollSeiten: [],
+  llmsVollSeiten: ['artikel/tierarztketten-deutschland.html', 'artikel/datenherkunft.html', 'ueber-das-projekt.html'],
   // Die Tabellen dieser Seite (Zusammenstellung, Berechnungen) unter CC BY 4.0; die Rechte an den Ursprungsdaten bleiben
   // bei den Quellen. Erklärt in der Datenherkunft, Abschnitt „Nutzung der Daten“ (#nutzung). Festgelegt 09.11.2026.
   datenLizenz: 'https://creativecommons.org/licenses/by/4.0/',

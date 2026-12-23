@@ -2,7 +2,7 @@
 art: auswertung
 slug: tierkliniken-deutschland
 titel: Tierkliniken in Deutschland: 129 statt 294, minus 56 Prozent
-beschreibung: 2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken blieben fast stabil. Dazu: was der Notdienst kostet.
+beschreibung: 2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken von 75 auf 59. Rund 49 gehören Ketten (geschätzt).
 frage: Wie viele Tierkliniken gibt es in Deutschland?
 suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik weihnachten, kleintierklinik, tierärztlicher notdienst feiertage, notdienstgebühr tierarzt, tierkliniken rückgang
 stand: 2026-12-23
@@ -11,7 +11,7 @@ bereit: ja
 linkedin_datum: 2026-12-23
 linkedin: https://www.linkedin.com/posts/thomas-freimoser_tierklinik-tierarztketten-notdienst-ugcPost-7541427374639407104-9HgK/
 ---
-Ende 2025 gab es in Deutschland **129 Tierkliniken**, 2012 waren es noch **294**, ein Minus von **56 Prozent** (berechnet). Am stärksten traf es die Kleintiere: Die Zahl der **Kliniken für Hunde, Katzen und andere Kleintiere fiel von 192 auf 56**, ein Minus von 71 Prozent. Die Pferdekliniken blieben fast stabil, 75 zu 59. Das zeigt die Statistik der Bundestierärztekammer, aufsummiert über alle 17 Landestierärztekammern. Eine Tierklinik muss rund um die Uhr dienstbereit sein; an Weihnachten und Silvester ist sie für viele Halter die erste Adresse.
+Ende 2025 gab es in Deutschland laut Bundestierärztekammer **129 Tierkliniken**, 2012 waren es noch **294**, ein Minus von **56 Prozent** (berechnet). Am stärksten traf es die Kleintiere: Die Zahl der **Kliniken für Hunde, Katzen und andere Kleintiere fiel von 192 auf 56**, ein Minus von 71 Prozent. Die Pferdekliniken sanken um ein Fünftel, von 75 auf 59. Das zeigt die Statistik der Bundestierärztekammer, aufsummiert über alle 17 Landestierärztekammern. Eine Tierklinik muss rund um die Uhr dienstbereit sein; an Weihnachten und Silvester ist sie für viele Halter die erste Adresse.
 
 ## Das Wichtigste in Kürze
 
