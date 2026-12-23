@@ -731,6 +731,26 @@ export const TIERKLINIKEN_EIGENTUM = {
   ],
 }
 
+export const TIERKLINIKEN_ART_EIGENTUM = {
+  headers: ["Jahr","Tierkliniken gesamt","Kliniken für Kleintiere","Kliniken für Pferde","Unabhängige Tierkliniken","Tierkliniken in Kettenbesitz"],
+  rows: [
+    ["2012", 294, 192, 75, 294, 0],
+    ["2013", 312, 172, 81, 312, 0],
+    ["2014", 288, 152, 74, 288, 0],
+    ["2015", 283, 158, 71, 283, 0],
+    ["2016", 264, 146, 71, 260, 4],
+    ["2017", 251, 149, 68, 243, 8],
+    ["2018", 216, 123, 63, 199, 17],
+    ["2019", 189, 104, 63, 168, 21],
+    ["2020", 181, 104, 61, 156, 25],
+    ["2021", 157, 80, 58, 125, 32],
+    ["2022", 146, 69, 58, 109, 37],
+    ["2023", 138, 61, 59, 97, 41],
+    ["2024", 132, 60, 55, 86, 46],
+    ["2025", 129, 56, 59, 80, 49],
+  ],
+}
+
 export const GAENSEFLEISCH = {
   headers: ["Jahr","Einfuhr","Verbrauch","Erzeugung in Deutschland"],
   rows: [

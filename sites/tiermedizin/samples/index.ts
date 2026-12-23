@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, TIERKLINIKEN_EIGENTUM, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
+import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, TIERKLINIKEN_EIGENTUM, TIERKLINIKEN_ART_EIGENTUM, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
 
 /**
  * Mitgelieferte Beispiel-Datensätze (alle mit recherchierten, realen Zahlen).
@@ -863,6 +863,25 @@ export const SAMPLES: SampleDataset[] = [
     headers: TIERKLINIKEN_EIGENTUM.headers,
     rows: TIERKLINIKEN_EIGENTUM.rows,
     suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Kliniken', gestrichelt: ['Unabhängige Tierkliniken', 'Tierkliniken in Kettenbesitz'], colors: { 'Tierkliniken gesamt': '#8a949e', 'Unabhängige Tierkliniken': '#0f4c5c', 'Tierkliniken in Kettenbesitz': '#e36414' } },
+  },
+  {
+    id: 'tierkliniken-art-eigentum',
+    erstellt: '2026-12-23', geprueft: '2026-12-23',
+    category: 'praxis',
+    title: 'Tierkliniken in Deutschland',
+    subtitle: 'Kliniken je 31.12., nach Klinikart (BTK) und nach Eigentum (geschätzt, gestrichelt)',
+    source: 'Quelle: Bundestierärztekammer, Statistik 2012–2025, Summen selbst gebildet; Kettenbesitz: eigene Recherche nach bestem Wissen (Stand 12/2026), keine amtliche Zählung',
+    sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/',
+    unit: 'Kliniken',
+    description: '129 Tierkliniken gab es Ende 2025, 56 für Kleintiere und 59 für Pferde. Rund 49 gehören nach unserer Recherche Ketten, 2015 war es keine.',
+    dataInfo: [
+      "Durchgezogen: amtliche Zahlen der Bundestierärztekammer (gesamt, Kleintier, Pferd; Details im Datensatz tierkliniken). Gestrichelt: Aufteilung nach Eigentum, nach bestem Wissen geschätzt (Details und Rechenweg im Datensatz tierkliniken-eigentum).",
+      "Tierkliniken in Kettenbesitz: 53 Einrichtungen von IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano laut Standortlisten (Stand Dezember 2026), 49 davon in der Zählweise der Kammern; Jahre davor über das Kaufjahr zurückgerechnet, für 26 Kliniken anteilig geschätzt. Kliniken, die nach dem Kauf den Status abgaben, fehlen. Unabhängige Tierkliniken = gesamt minus Ketten, berechnet.",
+      "Kleintier- und Pferdekliniken ergeben zusammen nicht die Gesamtzahl (Kliniken für mehrere Tierarten, Nutztierkliniken, ohne Angabe). Die Eigentumslinien beziehen sich auf die Gesamtzahl, nicht auf eine Klinikart.",
+    ],
+    headers: TIERKLINIKEN_ART_EIGENTUM.headers,
+    rows: TIERKLINIKEN_ART_EIGENTUM.rows,
+    suggested: { chartType: 'line', topN: 5, decimals: 0, primaryAxisLabel: 'Kliniken', gestrichelt: ['Unabhängige Tierkliniken', 'Tierkliniken in Kettenbesitz'], colors: { 'Tierkliniken gesamt': '#8a949e', 'Kliniken für Kleintiere': '#e36414', 'Kliniken für Pferde': '#0f4c5c', 'Unabhängige Tierkliniken': '#4b5563', 'Tierkliniken in Kettenbesitz': '#7b5ea7' } },
   },
   {
     id: 'gaensefleisch',

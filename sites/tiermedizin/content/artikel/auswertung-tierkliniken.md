@@ -6,7 +6,7 @@ beschreibung: 2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fie
 frage: Wie viele Tierkliniken gibt es in Deutschland?
 suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik weihnachten, kleintierklinik, tierärztlicher notdienst feiertage, notdienstgebühr tierarzt, tierkliniken rückgang
 stand: 2026-12-23
-grafik: tierkliniken line
+grafik: tierkliniken-art-eigentum line
 bereit: ja
 ---
 Ende 2025 gab es in Deutschland **129 Tierkliniken**, 2012 waren es noch **294**, ein Minus von **56 Prozent** (berechnet). Am stärksten traf es die Kleintiere: Die Zahl der **Kliniken für Hunde, Katzen und andere Kleintiere fiel von 192 auf 56**, ein Minus von 71 Prozent. Die Pferdekliniken blieben fast stabil, 75 zu 59. Das zeigt die Statistik der Bundestierärztekammer, aufsummiert über alle 17 Landestierärztekammern. Eine Tierklinik muss rund um die Uhr dienstbereit sein; an Weihnachten und Silvester ist sie für viele Halter die erste Adresse.
@@ -21,7 +21,7 @@ Ende 2025 gab es in Deutschland **129 Tierkliniken**, 2012 waren es noch **294**
 
 ## Was die Grafik zeigt
 
-Die Grafik zeigt die Kliniken von 2012 bis 2025, gesamt und nach Klinikart. 2012 ist das erste Jahr, in dem die Kammern Kleintier- und Pferdekliniken getrennt melden. Die Gesamtzahl gibt es seit 2009, sie lag bis 2015 stabil um 300 (297 im Jahr 2009, 307 im Jahr 2010).
+Die Grafik zeigt die Kliniken von 2012 bis 2025, gesamt und nach Klinikart. Gestrichelt dazu: wie viele davon unabhängig sind und wie viele Ketten gehören, nach unserer Recherche geschätzt (Abschnitt „Unabhängig oder in Kettenbesitz“). 2012 ist das erste Jahr, in dem die Kammern Kleintier- und Pferdekliniken getrennt melden. Die Gesamtzahl gibt es seit 2009, sie lag bis 2015 stabil um 300 (297 im Jahr 2009, 307 im Jahr 2010).
 
 Danach geht es abwärts, ab 2018 in großen Schritten: 216 Kliniken (2018), 157 (2021), 129 (2025). Fast der ganze Rückgang entfällt auf die Kleintiere. Die Pferdekliniken pendeln seit 2018 zwischen 55 und 63. Wer an einem Feiertag mit einer Katze in eine Klinik muss, findet heute deutlich weniger Anlaufstellen als vor zehn Jahren.
 
