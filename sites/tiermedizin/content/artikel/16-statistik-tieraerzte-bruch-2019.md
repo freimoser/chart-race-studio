@@ -1,10 +1,10 @@
 ---
 post: 16
 slug: statistik-tieraerzte-bruch-2019
-titel: Statistik Tierärzte Deutschland: der Methodenbruch von 2019
+titel: Tierärzte-Statistik: der Methodenbruch von 2019 erklärt
 beschreibung: Seit 2019 fragt die Bundestierärztekammer Pferde getrennt ab. Die gemischten Praxen fallen dadurch von 4.554 auf 3.640, ohne dass Praxen verschwinden.
 frage: Warum lassen sich die Praxisschwerpunkte der Tierärzte vor und nach 2019 nicht vergleichen?
-suchbegriffe: statistik tierärzte deutschland, wie viele niedergelassene tierärzte gibt es in deutschland
+suchbegriffe: methodenbruch tierärztestatistik 2019, gemischtpraxen pferde statistik, btk statistik pferdepraxen
 stand: 2026-10-16
 bereit: ja
 ---

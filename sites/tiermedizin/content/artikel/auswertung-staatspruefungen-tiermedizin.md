@@ -1,7 +1,7 @@
 ---
 art: auswertung
 slug: neue-tieraerzte-staatsexamen
-titel: Neue Tierärztinnen: 89 Prozent der Absolventen sind Frauen
+titel: Staatsexamen Tiermedizin: 89 Prozent der Absolventen Frauen
 beschreibung: 2025 bestanden 803 Frauen und 102 Männer das Staatsexamen in Tiermedizin. 1995 waren es noch 392 Männer. Die Reihe der Bundestierärztekammer seit 1990.
 frage: Wie viele Tierärzte machen jedes Jahr ihren Abschluss?
 suchbegriffe: tiermedizin staatsexamen zahlen, tiermedizin absolventen, frauenanteil tiermedizin studium, tiermedizin studium männer, approbation tierarzt anzahl, tiermedizin studierende

@@ -68,7 +68,7 @@ Ein Hinweis auf die Arbeitsmodelle: In einer [Befragung des Bundes angestellter 
 - **Personen, keine Arbeitszeit.** Die Kammer zählt Köpfe zum 31. Dezember. Weil Frauen im Beruf deutlich häufiger in Teilzeit arbeiten, ist ihr Anteil an der geleisteten Arbeitszeit kleiner als 72 Prozent. Wie viel kleiner, ist nicht erhoben.
 - **Zwei Werte für 2025.** Die Pressemitteilung der Bundestierärztekammer nennt 71,7 und 66,8 Prozent. Tab. 1 der korrigierten Statistik ergibt 72,0 und 67,0 Prozent; die Meldung beruht vermutlich auf der ersten, inzwischen ersetzten Fassung. Dieser Artikel rechnet mit der Tabelle.
 - **2005 ist unsicher.** Die zentrale Tierärztedatei zog in diesem Jahr um, die Kammer selbst nennt die Daten unvollständig.
-- **Studierende sind noch keine Tierärztinnen.** 87 Prozent beschreiben das Studium, nicht die Approbationen eines Jahrgangs.
+- **Studierende sind noch keine Tierärztinnen.** 87 Prozent beschreiben das Studium, nicht die Approbationen eines Jahrgangs. Unter denen, die 2025 das Staatsexamen bestanden, waren 89 Prozent Frauen, siehe [Staatsexamen Tiermedizin](neue-tieraerzte-staatsexamen.html).
 
 ## Häufige Fragen
 

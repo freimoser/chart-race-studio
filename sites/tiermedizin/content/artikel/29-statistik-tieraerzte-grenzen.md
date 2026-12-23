@@ -1,10 +1,10 @@
 ---
 post: 29
 slug: statistik-tieraerzte-grenzen
-titel: Statistik Tierärzte Deutschland: Was die Zahlen nicht zeigen
+titel: Was die Tierärzte-Statistik nicht zeigt: Grenzen der Daten
 beschreibung: 30 Datensätze zu Tierärzten und Tieren: sieben amtlich, 13 aus der Kammerstatistik, drei modelliert. Was gezählt, geschätzt und gerechnet ist.
 frage: Wie verlässlich sind die Statistiken über Tierärzte und Haustiere in Deutschland?
-suchbegriffe: statistik tierärzte deutschland, anzahl tierarztpraxen deutschland, anzahl haustiere deutschland, tierärzte anzahl deutschland
+suchbegriffe: grenzen tierärztestatistik, amtliche statistik tiermedizin, datenqualität tiermedizin
 stand: 2026-10-22
 bereit: ja
 ---

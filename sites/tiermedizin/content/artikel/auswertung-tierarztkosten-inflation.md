@@ -127,7 +127,7 @@ Die aktuelle GOT gilt seit dem 22. November 2022. Seitdem gab es bis Oktober 202
 
 ### Was kostet eine Untersuchung beim Tierarzt?
 
-Die allgemeine Untersuchung mit Beratung kostet für Hund und Katze mindestens 23,62 Euro, für das Pferd 30,78 Euro, jeweils zuzüglich Umsatzsteuer. Bis zum Dreifachen ist erlaubt, im Notdienst mehr.
+Die allgemeine Untersuchung mit Beratung kostet für Hund und Katze mindestens 23,62 Euro, für das Pferd 30,78 Euro, jeweils zuzüglich Umsatzsteuer. Bis zum Dreifachen ist erlaubt, im Notdienst das Zwei- bis Vierfache plus 50 Euro, siehe [Notdienstgebühr beim Tierarzt](notdienstgebuehr-tierarzt.html).
 
 ### Was kostet eine Impfung beim Tierarzt?
 

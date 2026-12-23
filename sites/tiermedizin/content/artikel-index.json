@@ -38,8 +38,8 @@
     "titel": "Wie viele Tierärzte gibt es in Deutschland? Zahlen 2025",
     "beschreibung": "Ende 2025 waren 34.476 Tierärzte in Deutschland tätig, 46.089 in einer Kammer. Erstmals arbeiten mehr Angestellte als Inhaber in den Praxen.",
     "frage": "Wie viele Tierärzte gibt es in Deutschland?",
-    "stand": "2026-10-09",
-    "geaendert": "2026-10-09",
+    "stand": "2026-10-14",
+    "geaendert": "2026-10-14",
     "bereit": true,
     "live": true
   },
@@ -167,7 +167,7 @@
   {
     "post": 16,
     "slug": "statistik-tieraerzte-bruch-2019",
-    "titel": "Statistik Tierärzte Deutschland: der Methodenbruch von 2019",
+    "titel": "Tierärzte-Statistik: der Methodenbruch von 2019 erklärt",
     "beschreibung": "Seit 2019 fragt die Bundestierärztekammer Pferde getrennt ab. Die gemischten Praxen fallen dadurch von 4.554 auf 3.640, ohne dass Praxen verschwinden.",
     "frage": "Warum lassen sich die Praxisschwerpunkte der Tierärzte vor und nach 2019 nicht vergleichen?",
     "stand": "2026-10-16",
@@ -310,7 +310,7 @@
   {
     "post": 29,
     "slug": "statistik-tieraerzte-grenzen",
-    "titel": "Statistik Tierärzte Deutschland: Was die Zahlen nicht zeigen",
+    "titel": "Was die Tierärzte-Statistik nicht zeigt: Grenzen der Daten",
     "beschreibung": "30 Datensätze zu Tierärzten und Tieren: sieben amtlich, 13 aus der Kammerstatistik, drei modelliert. Was gezählt, geschätzt und gerechnet ist.",
     "frage": "Wie verlässlich sind die Statistiken über Tierärzte und Haustiere in Deutschland?",
     "stand": "2026-10-22",
@@ -606,8 +606,19 @@
   },
   {
     "art": "auswertung",
+    "slug": "notdienstgebuehr-tierarzt",
+    "titel": "Notdienstgebühr beim Tierarzt: 50 Euro plus doppelter Satz",
+    "beschreibung": "Im Notdienst kostet jede Leistung laut GOT das Zwei- bis Vierfache, dazu 50 Euro Notdienstgebühr. Die Untersuchung des Hundes kostet nachts ab 115,72 Euro.",
+    "frage": "Was kostet der Notdienst beim Tierarzt?",
+    "stand": "2026-12-23",
+    "geaendert": "2026-12-23",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
     "slug": "neue-tieraerzte-staatsexamen",
-    "titel": "Neue Tierärztinnen: 89 Prozent der Absolventen sind Frauen",
+    "titel": "Staatsexamen Tiermedizin: 89 Prozent der Absolventen Frauen",
     "beschreibung": "2025 bestanden 803 Frauen und 102 Männer das Staatsexamen in Tiermedizin. 1995 waren es noch 392 Männer. Die Reihe der Bundestierärztekammer seit 1990.",
     "frage": "Wie viele Tierärzte machen jedes Jahr ihren Abschluss?",
     "stand": "2026-12-20",

@@ -4,7 +4,7 @@ slug: tierkliniken-deutschland
 titel: Tierkliniken in Deutschland: 129 statt 294, minus 56 Prozent
 beschreibung: 2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken von 75 auf 59. Rund 49 gehören Ketten (geschätzt).
 frage: Wie viele Tierkliniken gibt es in Deutschland?
-suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik weihnachten, kleintierklinik, tierärztlicher notdienst feiertage, notdienstgebühr tierarzt, tierkliniken rückgang
+suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik weihnachten, kleintierklinik, tierärztlicher notdienst feiertage, tierkliniken rückgang
 stand: 2026-12-23
 grafik: tierkliniken-art-eigentum line
 bereit: ja
@@ -50,7 +50,7 @@ Die Gesamtzahl reicht drei Jahre weiter zurück als die Aufteilung nach Klinikar
 
 Wie viele Tierkliniken Ketten gehören, zählt keine Statistik. Nach unserer Recherche (Stand Dezember 2026) sind es rund **53**, davon 49 in der Zählweise der Kammern (ohne drei Häuser in Baden-Württemberg, wo die Kammer Kettenstandorte nicht als Klinik zählt, und ohne einen Kauf von 2026). 2015 gehörte noch keine davon einer Kette. Die **unabhängigen Tierkliniken** fielen damit von 297 (2009) auf rund **80** (berechnet: Gesamtzahl minus Kettenkliniken), ein Minus von rund 73 Prozent. 22 davon haben sich im Verbund Unabhängiger Kleintierkliniken (VUK) zusammengeschlossen.
 
-Die beiden gestrichelten Linien sind nach bestem Wissen geschätzt: Gezählt haben wir Einrichtungen von IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano, die sich Tierklinik nennen oder rund um die Uhr Notdienst anbieten. Wo Kammern ihre Kliniken veröffentlichen (Nordrhein, Westfalen-Lippe, Hamburg, Saarland), stehen alle darin; die übrigen Kammern haben wir angefragt und aktualisieren die Grafik mit ihren Antworten. Die Jahre vor 2026 sind aus den Kaufjahren zurückgerechnet, die für die Hälfte der Kliniken belegt sind. Nicht enthalten sind Kliniken, die nach dem Kauf ihren Klinikstatus abgegeben haben, mindestens neun, etwa die 2016 von AniCura gekauften Kliniken in Neu-Ulm, Heilbronn und Esslingen. Herleitung: [Datenherkunft](../artikel/datenherkunft.html#tierkliniken), Überblick über die Gruppen: [Wer betreibt die Tierarztpraxen in Deutschland?](../artikel/tierarztketten-deutschland.html)
+Die beiden gestrichelten Linien sind nach bestem Wissen geschätzt: Gezählt haben wir Einrichtungen von IVC Evidensia, AniCura, Tierarzt Plus, TeamVet und Altano, die sich Tierklinik nennen oder rund um die Uhr Notdienst anbieten. Wo Kammern ihre Kliniken veröffentlichen (Nordrhein, Westfalen-Lippe, Hamburg, Saarland), stehen alle darin; die übrigen Kammern fragen wir an und aktualisieren die Grafik mit ihren Antworten. Die Jahre vor 2026 sind aus den Kaufjahren zurückgerechnet, die für die Hälfte der Kliniken belegt sind. Nicht enthalten sind Kliniken, die nach dem Kauf ihren Klinikstatus abgegeben haben, mindestens neun, etwa die 2016 von AniCura gekauften Kliniken in Neu-Ulm, Heilbronn und Esslingen. Herleitung: [Datenherkunft](../artikel/datenherkunft.html#tierkliniken), Überblick über die Gruppen: [Wer betreibt die Tierarztpraxen in Deutschland?](../artikel/tierarztketten-deutschland.html)
 
 ::grafik tierkliniken-eigentum line
 
@@ -64,7 +64,7 @@ Die Statistik nennt keine Gründe. Eine Klinik braucht genug Tierärztinnen, Tie
 
 ## Was der Notdienst an Feiertagen kostet
 
-Seit der Gebührenordnung für Tierärzte von 2022 gilt im Notdienst, also nachts, am Wochenende und an Feiertagen, mindestens der zweifache und höchstens der vierfache Gebührensatz. Dazu kommt eine **Notdienstgebühr von 50 Euro** (§ 4 GOT). Wer an Heiligabend mit dem Hund zur Klinik muss, zahlt also für dieselbe Untersuchung mindestens doppelt so viel wie an einem Werktag. Beispiele für Pferde: [Tierarztkosten Pferd](tierarztkosten-pferd.html). Wie viele Halter solche Kosten versichert haben: [Tierkrankenversicherung in Zahlen](tierkrankenversicherung-statistik.html).
+Seit der Gebührenordnung für Tierärzte von 2022 gilt im Notdienst, also nachts, am Wochenende und an Feiertagen, mindestens der zweifache und höchstens der vierfache Gebührensatz. Dazu kommt eine **Notdienstgebühr von 50 Euro** (§ 4 GOT). Was das in Euro heißt, rechnet der Artikel [Notdienstgebühr beim Tierarzt](notdienstgebuehr-tierarzt.html) durch. Wer an Heiligabend mit dem Hund zur Klinik muss, zahlt also für dieselbe Untersuchung mindestens doppelt so viel wie an einem Werktag. Beispiele für Pferde: [Tierarztkosten Pferd](tierarztkosten-pferd.html). Wie viele Halter solche Kosten versichert haben: [Tierkrankenversicherung in Zahlen](tierkrankenversicherung-statistik.html).
 
 ## Was die Zahl nicht sagt
 
