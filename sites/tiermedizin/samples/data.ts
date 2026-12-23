@@ -668,6 +668,46 @@ export const TIERKLINIKEN = {
   ],
 }
 
+export const TIERKLINIKEN_GESAMT = {
+  headers: ["Jahr","Tierkliniken gesamt"],
+  rows: [
+    ["2009", 297],
+    ["2010", 307],
+    ["2011", 287],
+    ["2012", 294],
+    ["2013", 312],
+    ["2014", 288],
+    ["2015", 283],
+    ["2016", 264],
+    ["2017", 251],
+    ["2018", 216],
+    ["2019", 189],
+    ["2020", 181],
+    ["2021", 157],
+    ["2022", 146],
+    ["2023", 138],
+    ["2024", 132],
+    ["2025", 129],
+  ],
+}
+
+export const TIERKLINIKEN_KETTEN = {
+  headers: ["Jahr","Tierkliniken","Standorte von Tierarztketten"],
+  rows: [
+    ["2015", 283, 35],
+    ["2016", 264, 58],
+    ["2017", 251, 72],
+    ["2018", 216, 95],
+    ["2019", 189, 130],
+    ["2020", 181, 175],
+    ["2021", 157, 238],
+    ["2022", 146, 305],
+    ["2023", 138, 380],
+    ["2024", 132, 450],
+    ["2025", 129, 514],
+  ],
+}
+
 export const GAENSEFLEISCH = {
   headers: ["Jahr","Einfuhr","Verbrauch","Erzeugung in Deutschland"],
   rows: [

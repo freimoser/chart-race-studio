@@ -5,7 +5,7 @@ titel: Tierkliniken in Deutschland: 129 statt 294, minus 56 Prozent
 beschreibung: 2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken blieben fast stabil. Dazu: was der Notdienst kostet.
 frage: Wie viele Tierkliniken gibt es in Deutschland?
 suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik weihnachten, kleintierklinik, tierärztlicher notdienst feiertage, notdienstgebühr tierarzt, tierkliniken rückgang
-stand: 2026-12-20
+stand: 2026-12-23
 grafik: tierkliniken line
 bereit: ja
 ---
@@ -38,13 +38,25 @@ Danach geht es abwärts, ab 2018 in großen Schritten: 216 Kliniken (2018), 157 
 | 2024 | 132 | 60 | 55 |
 | 2025 | 129 | 56 | 59 |
 
+## Die lange Reihe seit 2009
+
+Die Gesamtzahl reicht drei Jahre weiter zurück als die Aufteilung nach Klinikart. 2009 zählte die Bundestierärztekammer zum ersten Mal Kliniken: **297**. Bis 2025 sind es **129**, ein Minus von **57 Prozent** (berechnet). Bis 2015 lag die Zahl um 300, seit 2016 fällt sie Jahr für Jahr. Frühere Jahre gibt es nicht: Die Statistiken 2002 bis 2008 zählen Tierärzte und Praxisformen, aber keine Kliniken (geprüft am 23.12.2026). Die Spitze 2013 (312) geht auf eine einmalige Meldung aus Westfalen-Lippe zurück, 2009 bis 2011 sind die Unikliniken mitgezählt.
+
+::grafik tierkliniken-gesamt line
+
+## Weniger Kliniken, mehr Kettenstandorte
+
+Im selben Zeitraum sind die Tierarztketten gewachsen. 2015 gab es **283 Tierkliniken** und rund **35 Standorte** von Tierarztketten, 2025 waren es **129 Kliniken** und rund **514 Kettenstandorte**. 2021 lagen die Ketten zum ersten Mal vorn (157 Kliniken, 238 Kettenstandorte). Wie viele Kliniken die Ketten gekauft haben, zählt niemand: Die Gruppen melden nur ihre Standorte insgesamt, und die meisten davon sind Praxen. Die Grafik zeigt zwei Entwicklungen nebeneinander, keine Ursache. Die Kettenzahlen sind eine Modellreihe aus Betreiberangaben, verankert am Tierärzte Atlas 2024; Herleitung in der Auswertung [Wer betreibt die Tierarztpraxen in Deutschland?](../artikel/tierarztketten-deutschland.html).
+
+::grafik tierkliniken-ketten line
+
 *Stand je 31.12. Summe der 17 Landestierärztekammern, selbst gebildet. Kliniken für mehrere Tierarten, Nutztierkliniken und Kliniken ohne Angabe stecken nur in „gesamt“.*
 
 ## Wo die Kliniken verschwunden sind
 
 Je Kammer sieht man, wie groß die Verluste sind. Baden-Württemberg meldete 2012 noch 50 Kliniken, 2025 sind es 9. Bayern kam 2012 auf 49 Kliniken, 2014 sogar auf 61, 2025 auf 23. In Bremen gibt es keine Tierklinik mehr. Ein Teil dieser Rückgänge ist echt, ein Teil liegt an der Zählweise: Baden-Württemberg führt Standorte von Tierarztketten seit 2019 nicht mehr in der Klinikzahl und meldet seit 2023 zusätzlich 5 bis 7 „24 Stunden dienstbereite Betriebsstätten“, die nicht in der Summe stehen. Bayern hat in mehreren Jahren geschätzt.
 
-Die Statistik nennt keine Gründe. Eine Klinik braucht genug Tierärztinnen, Tierärzte und Tiermedizinische Fachangestellte für Nacht-, Wochenend- und Feiertagsdienste. Wie knapp das Personal ist, zeigen die Artikel zum [Tierarztmangel](tierarztmangel-deutschland.html) und zu den [Tiermedizinischen Fachangestellten](tiermedizinische-fachangestellte.html). Gibt eine Praxis den Klinikstatus auf, kann sie weiter Notdienste im Wechsel mit anderen Praxen übernehmen; diese Notdienstringe zählt keine Statistik.
+Die Statistik nennt keine Gründe. Eine Klinik braucht genug Tierärztinnen, Tierärzte und Tiermedizinische Fachangestellte für Nacht-, Wochenend- und Feiertagsdienste. Wie knapp das Personal ist, zeigen die Artikel zum [Tierarztmangel](tierarztmangel-deutschland.html) und zu den [Tiermedizinischen Fachangestellten](tiermedizinische-fachangestellte.html), wie viele junge Tierärztinnen nachkommen, der Artikel zum [Staatsexamen](neue-tieraerzte-staatsexamen.html). Gibt eine Praxis den Klinikstatus auf, kann sie weiter Notdienste im Wechsel mit anderen Praxen übernehmen; diese Notdienstringe zählt keine Statistik.
 
 ## Was der Notdienst an Feiertagen kostet
 

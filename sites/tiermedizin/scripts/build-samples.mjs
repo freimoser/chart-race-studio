@@ -303,6 +303,9 @@ const ohneMetric = (d) => d.rows.filter((r) => !r.metric)
 const w29 = wide(ohneMetric(d38), { names: ['Hunde', 'Katzen'] })
 // Tierkliniken: Kleintier/Pferd erst ab 2012 abgefragt, deshalb 2012–2025 (gesamt 2009–2011 nur im Text).
 const w30 = wide(d39.rows, { names: ['Tierkliniken gesamt', 'Kliniken für Kleintiere', 'Kliniken für Pferde'], from: '2012' })
+// Tierkliniken gesamt 2009–2025 (erstellt 23.12.2026): 2009 ist die erste Zählung der BTK, vor 2009 keine Klinikzahl
+// (Jahrgänge 2002–2008 am 23.12.2026 geprüft). 2009–2011 mit Unikliniken, 2013 Meldespitze Westfalen-Lippe.
+const w30b = wide(d39.rows, { names: ['Tierkliniken gesamt'] })
 // Gänsefleisch, BLE neue Methode 2010–2025; lange Erzeugungsreihe 1991–2025 (1991–2009 verkettet, Faktor in ds40).
 const w31 = wide(ohneMetric(d40), { names: ['Einfuhr', 'Verbrauch', 'Erzeugung in Deutschland'] })
 const w31b = wide(byMetric(d40, 'lang'), { names: ['Erzeugung in Deutschland'] })
@@ -373,6 +376,14 @@ for (let c = 1; c < w10.headers.length; c++) {
     if (zeile[c] === 0) zeile[c] = null
     else if (zeile[c] != null) break
   }
+}
+// Tierkliniken (BTK) gegen Kettenstandorte (Modellreihe ketten), 2015–2025 – beide Reihen lückenlos, nichts neu gerechnet
+// (erstellt 23.12.2026). Kettenstandorte = Praxen UND Kliniken; wie viele Kliniken Ketten gehören, erfasst niemand.
+const kSumme = w10.headers.indexOf('Summe: Alle Gruppen (Standorte)')
+const wKliniken = Object.fromEntries(w30b.rows.map((r) => [r[0], r[1]]))
+const w30c = {
+  headers: ['Jahr', 'Tierkliniken', 'Standorte von Tierarztketten'],
+  rows: w10.rows.filter((r) => r[0] >= '2015' && r[0] <= '2025').map((r) => [r[0], wKliniken[r[0]], r[kSumme]]),
 }
 
 // Sammelreihe „Ketten“ für den Schwerpunkte-Chart: dieselbe TOTAL-Reihe wie im Ketten-Datensatz und im
@@ -611,6 +622,6 @@ const w17b = wide([...d21.rows, ...d1.rows.filter((r) => r.name === NIEDER && r.
 
 const emit = (name, w) => `export const ${name} = {\n  headers: ${JSON.stringify(w.headers)},\n  rows: [\n${w.rows.map((r) => '    [' + r.map(lit).join(', ') + '],').join('\n')}\n  ],\n}\n`
 const out = `// Automatisch erzeugt von sites/tiermedizin/scripts/build-samples.mjs aus sites/tiermedizin/data/raw/*.json – nicht von Hand editieren.\n/* eslint-disable */\n` +
-  [emit('TIERAERZTE_BUNDESLAND', w1), emit('TIERAERZTESCHAFT_DEUTSCHLAND', w2), emit('INHABER_ANGESTELLTE', w2b), emit('TIERARZTMANGEL', w2c), emit('TIERARZTMANGEL_2000', w2d), emit('HEIMTIERE', w3), emit('HEIMTIERE_ALLE', w3b), emit('HEIMTIERE_DACH', w3c), emit('HUNDERASSEN', w4), emit('RINDER_BUNDESLAND', w5), emit('HEIMTIERMARKT', w6), emit('ONLINE_HANDEL', w21), emit('ONLINE_HANDEL_2005', w21b), emit('BLUTBANK_UK', w22), emit('TIERARZNEIMITTEL', w23), emit('HUNDESTEUER', w24), emit('HUNDESTEUER_RELATION', w24b), emit('PFERDESCHLACHTUNGEN', w25), emit('REITSPORT', w26), emit('TIERVERSICHERUNG', w27), emit('TFA_AUSBILDUNG', w28), emit('HEIMTIERHANDEL', w29), emit('TIERKLINIKEN', w30), emit('GAENSEFLEISCH', w31), emit('GAENSEFLEISCH_LANG', w31b), emit('FEUERWERK_EINFUHR', w32), emit('SILVESTER_HUNDE', w33), emit('STAATSPRUEFUNGEN', w34), emit('PRAXISSCHWERPUNKTE', w7), emit('FACHTIERAERZTE', w8), emit('KLEINTIERE_BUNDESLAND', w9), emit('KETTEN', w10), emit('KETTEN_EIGENTUEMER', w11), emit('GESCHLECHT_PRAXIS', w12), emit('OKTOBERFEST', w13), emit('OKTOBERFEST_PREIS', w13b), emit('TIERARZT_INFLATION', w14), emit('TIERARZT_ROUTINEJAHR', w14b), emit('PRAXIS_ALTER', w15), emit('PRAXIS_ALTER_WACHSTUM', w15b), emit('GEHALT_PREISE', w16), emit('PFERDE_NUTZTIERE', w17), emit('PRAXISARTEN_2010', w17b), emit('PFERDEZUCHT', w18), emit('ANTIBIOTIKA', w19), emit('ANTIBIOTIKA_GESAMT', w19b), emit('GOT_PFERD', w20), emit('HUND_KATZE_WELT', { headers: d13.headers ?? ['Jahr'], rows: d13.rows ?? [] })].join('\n')
+  [emit('TIERAERZTE_BUNDESLAND', w1), emit('TIERAERZTESCHAFT_DEUTSCHLAND', w2), emit('INHABER_ANGESTELLTE', w2b), emit('TIERARZTMANGEL', w2c), emit('TIERARZTMANGEL_2000', w2d), emit('HEIMTIERE', w3), emit('HEIMTIERE_ALLE', w3b), emit('HEIMTIERE_DACH', w3c), emit('HUNDERASSEN', w4), emit('RINDER_BUNDESLAND', w5), emit('HEIMTIERMARKT', w6), emit('ONLINE_HANDEL', w21), emit('ONLINE_HANDEL_2005', w21b), emit('BLUTBANK_UK', w22), emit('TIERARZNEIMITTEL', w23), emit('HUNDESTEUER', w24), emit('HUNDESTEUER_RELATION', w24b), emit('PFERDESCHLACHTUNGEN', w25), emit('REITSPORT', w26), emit('TIERVERSICHERUNG', w27), emit('TFA_AUSBILDUNG', w28), emit('HEIMTIERHANDEL', w29), emit('TIERKLINIKEN', w30), emit('TIERKLINIKEN_GESAMT', w30b), emit('TIERKLINIKEN_KETTEN', w30c), emit('GAENSEFLEISCH', w31), emit('GAENSEFLEISCH_LANG', w31b), emit('FEUERWERK_EINFUHR', w32), emit('SILVESTER_HUNDE', w33), emit('STAATSPRUEFUNGEN', w34), emit('PRAXISSCHWERPUNKTE', w7), emit('FACHTIERAERZTE', w8), emit('KLEINTIERE_BUNDESLAND', w9), emit('KETTEN', w10), emit('KETTEN_EIGENTUEMER', w11), emit('GESCHLECHT_PRAXIS', w12), emit('OKTOBERFEST', w13), emit('OKTOBERFEST_PREIS', w13b), emit('TIERARZT_INFLATION', w14), emit('TIERARZT_ROUTINEJAHR', w14b), emit('PRAXIS_ALTER', w15), emit('PRAXIS_ALTER_WACHSTUM', w15b), emit('GEHALT_PREISE', w16), emit('PFERDE_NUTZTIERE', w17), emit('PRAXISARTEN_2010', w17b), emit('PFERDEZUCHT', w18), emit('ANTIBIOTIKA', w19), emit('ANTIBIOTIKA_GESAMT', w19b), emit('GOT_PFERD', w20), emit('HUND_KATZE_WELT', { headers: d13.headers ?? ['Jahr'], rows: d13.rows ?? [] })].join('\n')
 fs.writeFileSync('sites/tiermedizin/samples/data.ts', out)
-for (const [n, w] of Object.entries({ w1, w2, w2b, w2c, w2d, w3, w3b, w3c, w4, w5, w6, w7, w8, w9, w10, w11, w12, w13, w13b, w14, w14b, w15, w15b, w16, w17, w17b, w18, w19, w19b, w20, w21, w21b, w22, w23, w24, w25, w26, w27, w28, w29, w30, w31, w31b, w32, w33, w34 })) console.log(n, w.headers.length - 1, 'Kategorien,', w.rows.length, 'Perioden', w.rows[0]?.[0], '–', w.rows.at(-1)?.[0])
+for (const [n, w] of Object.entries({ w1, w2, w2b, w2c, w2d, w3, w3b, w3c, w4, w5, w6, w7, w8, w9, w10, w11, w12, w13, w13b, w14, w14b, w15, w15b, w16, w17, w17b, w18, w19, w19b, w20, w21, w21b, w22, w23, w24, w25, w26, w27, w28, w29, w30, w30b, w30c, w31, w31b, w32, w33, w34 })) console.log(n, w.headers.length - 1, 'Kategorien,', w.rows.length, 'Perioden', w.rows[0]?.[0], '–', w.rows.at(-1)?.[0])

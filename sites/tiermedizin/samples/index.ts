@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { HEIMTIERHANDEL, TIERKLINIKEN, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
+import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
 
 /**
  * Mitgelieferte Beispiel-Datensätze (alle mit recherchierten, realen Zahlen).
@@ -804,6 +804,44 @@ export const SAMPLES: SampleDataset[] = [
     headers: TIERKLINIKEN.headers,
     rows: TIERKLINIKEN.rows,
     suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Kliniken', colors: { 'Tierkliniken gesamt': '#8a949e', 'Kliniken für Kleintiere': '#e36414', 'Kliniken für Pferde': '#0f4c5c' } },
+  },
+  {
+    id: 'tierkliniken-gesamt',
+    erstellt: '2026-12-23', geprueft: '2026-12-23',
+    category: 'praxis',
+    title: 'Tierkliniken in Deutschland seit 2009',
+    subtitle: 'Tierärztliche Kliniken je 31.12., Summe der 17 Kammern',
+    source: 'Quelle: Bundestierärztekammer, Statistik 2009–2025 (Deutsches Tierärzteblatt); Summen ab 2012 selbst gebildet',
+    sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/',
+    unit: 'Kliniken',
+    description: 'Von 297 (2009) auf 129 (2025): Die Zahl der Tierkliniken in Deutschland ist um 57 Prozent gesunken, seit 2016 Jahr für Jahr.',
+    dataInfo: [
+      "Tierärztliche Kliniken laut Statistik der Bundestierärztekammer, Stand jeweils 31.12. Eine Tierklinik muss rund um die Uhr dienstbereit sein. 2009 ist die erste Zählung: Die Jahrgänge 2002 bis 2008 zählen Tierärzte und Praxisformen, aber keine Kliniken (am 23.12.2026 geprüft). Deshalb beginnt die Grafik 2009.",
+      "2009 bis 2011 nennt die BTK eine Bundessumme (297, 307, 287), einschließlich der Unikliniken; einzelne Kammern haben 2009 geschätzt (Hessen, Mecklenburg-Vorpommern). Ab 2012 gibt es keine Bundessumme mehr: Die Werte sind die Summe der 17 Landestierärztekammern, selbst gebildet. Sie treffen die Zahlen, die BTK und Presse für 2018 (216) und 2025 (129) nennen. Nichts interpoliert.",
+      "Brüche: Westfalen-Lippe meldet 2013 einmalig 41 statt rund 20 Kliniken (20 davon Nutztierkliniken), das erklärt die Spitze 2013 (312). Bayern hat 2012–2014 und 2019–2024 geschätzt, Baden-Württemberg zählt Kettenstandorte seit 2019 nicht mit. Die Fassung nach Klinikart (Kleintier, Pferd) steht im Datensatz tierkliniken ab 2012.",
+    ],
+    headers: TIERKLINIKEN_GESAMT.headers,
+    rows: TIERKLINIKEN_GESAMT.rows,
+    suggested: { chartType: 'line', topN: 1, decimals: 0, primaryAxisLabel: 'Kliniken', colors: { 'Tierkliniken gesamt': '#e36414' } },
+  },
+  {
+    id: 'tierkliniken-ketten',
+    erstellt: '2026-12-23', geprueft: '2026-12-23',
+    category: 'praxis',
+    title: 'Weniger Tierkliniken, mehr Kettenstandorte',
+    subtitle: 'Tierkliniken (BTK, 31.12.) und Standorte von Tierarztketten in Deutschland, 2015–2025',
+    source: 'Quelle: Bundestierärztekammer, Statistik 2015–2025; Kettenstandorte: Modellreihe aus Betreiberangaben, verankert am Tierärzte Atlas 2024',
+    sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/',
+    unit: 'Kliniken bzw. Standorte',
+    description: '2015 gab es 283 Tierkliniken und rund 35 Kettenstandorte. 2025 waren es 129 Kliniken und rund 514 Kettenstandorte. 2021 lagen die Ketten erstmals vorn.',
+    dataInfo: [
+      "Zwei Zählungen in einer Grafik, beide in Standorten: Tierkliniken laut Statistik der Bundestierärztekammer (Stand 31.12., ab 2012 Summe der 17 Kammern, selbst gebildet; Details im Datensatz tierkliniken-gesamt) und physische Standorte von Tierarztketten (Praxen, Kliniken und Tiergesundheitszentren unter gemeinsamer Betreiberstruktur; Details im Datensatz ketten).",
+      "Was die Grafik nicht zeigt: wie viele Kliniken Ketten gekauft haben. Die Ketten melden nur ihre Standorte insgesamt, eine Zählung der Kliniken in Kettenbesitz gibt es nicht. Ein Teil der Kettenstandorte sind Kliniken, die meisten sind Praxen. Die Linien zeigen zwei Entwicklungen im selben Zeitraum, keinen Kausalzusammenhang.",
+      "Kettenstandorte sind eine Modellreihe: einzelne Gruppenwerte teils geschätzt oder interpoliert (markiert in data/raw/ds12-ketten-modell.json), Gesamtmarkt verankert am Tierärzte Atlas 2024 (rund 450 Standorte im August 2024). Baden-Württemberg zählt Kettenstandorte seit 2019 nicht als Klinik, auch wenn sie rund um die Uhr dienstbereit sind; die Klinikzahl ist dort also eher zu niedrig. Kreuzungspunkt: 2020 181 Kliniken zu 175 Kettenstandorten, 2021 157 zu 238.",
+    ],
+    headers: TIERKLINIKEN_KETTEN.headers,
+    rows: TIERKLINIKEN_KETTEN.rows,
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Standorte', colors: { 'Tierkliniken': '#0f4c5c', 'Standorte von Tierarztketten': '#e36414' } },
   },
   {
     id: 'gaensefleisch',
