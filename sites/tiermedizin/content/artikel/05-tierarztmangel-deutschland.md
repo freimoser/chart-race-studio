@@ -5,7 +5,7 @@ titel: Tierarztmangel in Deutschland: was die Zahlen zeigen
 beschreibung: Je Tierarzt in der Praxis kamen 2025 1.101 Hunde und Katzen, 11 Prozent weniger als 2000. Knapp werden Inhaber, Arbeitszeit, Nutztiermedizin.
 frage: Gibt es in Deutschland einen Tierarztmangel?
 suchbegriffe: tierarztmangel deutschland, tierärztemangel, werden tierärzte in deutschland gesucht, tiere pro tierarzt
-stand: 2026-10-09
+stand: 2026-10-14
 kennzahl: beruf/4 | 1.101 | Hunde und Katzen je Tierärztin oder Tierarzt in der Praxis | 2025
 bereit: ja
 ---

@@ -5,7 +5,7 @@ titel: Deutscher Schäferhund: Welpenzahlen im VDH seit 1992
 beschreibung: 1992 trugen VDH-Vereine 28.000 Schäferhund-Welpen ein, 2025 noch 6.374. Trotzdem ist er bis heute die Nummer eins der VDH-Welpenstatistik.
 frage: Ist der Deutsche Schäferhund noch die beliebteste Hunderasse in Deutschland?
 suchbegriffe: deutscher schäferhund statistik, schäferhund welpen anzahl, teckel statistik
-stand: 2026-09-28
+stand: 2026-11-05
 bereit: ja
 ---
 Im Zuchtbuch ja: Der **Deutsche Schäferhund** ist in der Welpenstatistik des VDH in jedem Jahr von 1992 bis 2025 die Rasse mit den meisten eingetragenen Welpen. Die Zahl ist aber von **28.000 Welpen im Jahr 1992 auf 6.374 im Jahr 2025** gefallen, um 77,2 Prozent (berechnet).

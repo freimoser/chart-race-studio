@@ -5,7 +5,7 @@ titel: Tierärzte je Bundesland – Zahlen der Kammern 2002 bis 2025
 beschreibung: Bayern hat mit 8.938 die meisten Kammermitglieder, vor NRW mit 7.432. Alle 16 Bundesländer von 2002 bis 2025, mit Wachstum und Quelle.
 frage: Wie viele Tierärzte gibt es in den einzelnen Bundesländern?
 suchbegriffe: tierärzte bundesland, anzahl tierärzte bayern, tierärzte nrw anzahl, statistik tierärzte deutschland, tierärztekammer mitglieder
-stand: 2026-09-23
+stand: 2026-11-05
 bereit: ja
 ---
 Ende 2025 waren in Bayern **8.938 Tierärztinnen und Tierärzte** Mitglied der Landestierärztekammer, mehr als in jedem anderen Bundesland. Es folgen Nordrhein-Westfalen mit 7.432 und Niedersachsen mit 6.872. Die wenigsten zählt Bremen mit 191. Quelle ist die Statistik der Bundestierärztekammer zum 31. Dezember, gezählt werden Kammermitglieder einschließlich Ruhestand.

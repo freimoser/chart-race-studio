@@ -4,6 +4,14 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Inhaltsprüfung: Regeln aus dem SEO-Audit (23.12.2026, Kern, betrifft beide Seiten)
+
+- `npm run check:content` prüft jetzt veröffentlichte Artikel zusätzlich: Abrufdatum im Abschnitt „Quelle und Methode“,
+  Stand nicht vor dem letzten Abruf, kein doppelter Hauptsuchbegriff; Hinweis, wenn der erste Absatz keine Quelle
+  nennt oder nur ein Datenstand statt eines Abrufdatums dasteht. Bei handgeschriebenen Seiten: `dateModified` gleich
+  `dcterms.modified`, `sameAs` des Autors wie im Profil. Regeln in `scripts/lib/inhaltsregeln.mjs`, mit Tests.
+- **Für die Humanmedizin offen:** `seiten/artikel/datenherkunft.html` nennt im Schema 2026-10-29, im Kopf 2026-12-15.
+
 ### Line Race: gestrichelte Reihen (23.12.2026, Kern, betrifft beide Seiten)
 
 - Neues Feld `suggested.gestrichelt` (Liste von Reihennamen) und Einstellung `gestrichelt`: Diese Reihen zeichnet das

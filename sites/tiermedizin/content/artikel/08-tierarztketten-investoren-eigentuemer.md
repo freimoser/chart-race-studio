@@ -5,7 +5,7 @@ titel: Tierarztketten und Investoren: wem die Praxisgruppen gehören
 beschreibung: Rund 62 Prozent der Standorte von 13 erfassten Tierarztgruppen entfallen auf Gruppen mit Finanzinvestoren, 15 Prozent auf Mars. Und der Rest?
 frage: Gehören alle Tierarztketten in Deutschland Finanzinvestoren?
 suchbegriffe: wem gehören tierarztketten, wem gehören tierarztpraxen, tierarztpraxen investoren, private equity tierarzt, tierarztkette ohne investor
-stand: 2026-09-23
+stand: 2026-11-09
 kennzahl: markt/4 | 62 % | der erfassten Kettenstandorte gehören Gruppen mit Finanzinvestoren | 2026
 bereit: ja
 ---

@@ -20,7 +20,7 @@ Kliniken für Kleintiere: 192 → 56.
 
 Wer an den Feiertagen nachts mit seinem Tier Hilfe braucht, fährt weiter als früher.
 
-Gerechnet / Quellen: Klinikzahlen amtlich (Bundestierärztekammer, Summe der 17 Kammern berechnet). Kettenbesitz keine amtliche Zahl, sondern eigene Recherche nach bestem Wissen (gestrichelt): Standortlisten der Ketten, Jahre vor 2026 aus Kaufjahren zurückgerechnet, zum Teil geschätzt. Unabhängige = gesamt minus Ketten. Die Kammern fragen wir an, Update folgt.
+Gerechnet / Quellen: Klinikzahlen amtlich (Bundestierärztekammer, Summe der 17 Kammern berechnet). Kettenbesitz keine amtliche Zahl, sondern eigene Recherche nach bestem Wissen (gestrichelt): Standortlisten der Ketten, Jahre vor 2026 aus Kaufjahren zurückgerechnet, zum Teil geschätzt. Unabhängige = gesamt minus Ketten. Die Kammern sind angefragt, Update folgt.
 
 https://tiermedizin-in-zahlen.org/beitrag/tierkliniken-deutschland
 

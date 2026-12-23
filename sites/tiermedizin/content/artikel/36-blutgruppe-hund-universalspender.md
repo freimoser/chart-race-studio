@@ -5,7 +5,7 @@ titel: Blutgruppe beim Hund: Welche Rassen Universalspender sind
 beschreibung: Boxer und Schäferhund sind zu über 80 Prozent DEA 1 negativ und damit ideale Blutspender, Rottweiler nur zu 11 Prozent. Die Zahlen je Rasse.
 frage: Welche Hunde sind Universalspender?
 suchbegriffe: blutgruppe hund, universalspender hund, dea 1 negativ, blutspende hund rasse, blutgruppen hunde rassen
-stand: 2026-11-04
+stand: 2026-11-09
 grafik: keine
 bereit: ja
 ---

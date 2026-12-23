@@ -8,7 +8,8 @@
  * ungeprüfte Textbausteine (Platzhalter, Dubletten).
  */
 import fs from 'node:fs'
-import { sitePfad } from './lib/site.mjs'
+import { sitePfad, PROFIL } from './lib/site.mjs'
+import { abrufdaten, datumsAbweichung, doppelteBegriffe, hatDatenstand, nenntQuelle, quellenAbschnitt, sameAsAbweichung } from './lib/inhaltsregeln.mjs'
 
 const lies = (f) => fs.readFileSync(f, 'utf8')
 const befunde = []
@@ -141,6 +142,38 @@ for (const f of entwuerfe) {
 }
 for (const p of posts) {
   if (!mitArtikel.has(p.nr)) melde('hinweis', `Post ${p.nr}`, 'noch kein Artikelentwurf')
+}
+
+// ---------- Veröffentlichte Artikel: Belege, Daten, Suchbegriffe ----------
+// Regeln aus dem SEO-Audit vom 23.12.2026 (scripts/lib/inhaltsregeln.mjs). Nur was live ist, Entwürfe dürfen offen sein.
+const liveSlugs = new Set(fs.existsSync(INDEX_DATEI) ? JSON.parse(lies(INDEX_DATEI)).filter((x) => x.live).map((x) => x.slug) : [])
+const liveArtikel = []
+for (const f of fs.existsSync(AD) ? fs.readdirSync(AD).filter((x) => x.endsWith('.md') && x !== 'README.md') : []) {
+  const roh = lies(`${AD}/${f}`)
+  const kopf = Object.fromEntries([...(roh.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '').matchAll(/^(\w+):\s*(.*)$/gm)].map((m) => [m[1], m[2].trim()]))
+  if (!liveSlugs.has(kopf.slug)) continue
+  liveArtikel.push(kopf)
+  if (kopf.art === 'anleitung') continue // Anleitungen zitieren keine Quellen
+  const text = roh.replace(/^---[\s\S]*?\n---\n/, '')
+  const wo = `Artikel ${f}`
+  const quellen = quellenAbschnitt(text)
+  const abrufe = abrufdaten(quellen).sort()
+  if (!abrufe.length && hatDatenstand(quellen)) melde('hinweis', wo, 'Quellen mit Datenstand, aber ohne Abrufdatum – beim nächsten Abruf ergänzen')
+  else if (!abrufe.length) melde('mangel', wo, 'Abschnitt „Quelle und Methode“ ohne Abrufdatum („abgerufen am 14. September 2026“)')
+  else if (kopf.stand && kopf.stand < abrufe.at(-1)) melde('mangel', wo, `Stand ${kopf.stand} liegt vor dem letzten Abruf ${abrufe.at(-1)}`)
+  if (!nenntQuelle(text.trim().split(/\n{2,}/)[0] ?? '')) melde('hinweis', wo, 'erster Absatz nennt keine Quelle')
+}
+for (const d of doppelteBegriffe(liveArtikel)) melde('mangel', `Artikel ${d.slugs.join(' / ')}`, `gleicher Hauptsuchbegriff „${d.begriff}“ – die Seiten konkurrieren miteinander`)
+
+// ---------- Handgeschriebene Seiten: Daten und Autor im Schema ----------
+for (const ordner of ['seiten', 'seiten/artikel']) {
+  const pfad = sitePfad(ordner)
+  for (const f of fs.existsSync(pfad) ? fs.readdirSync(pfad).filter((x) => x.endsWith('.html')) : []) {
+    const h = lies(`${pfad}/${f}`)
+    const d = datumsAbweichung(h)
+    if (d) melde('mangel', `${ordner}/${f}`, `dateModified ${d.andere.join(', ')} im Schema, dcterms.modified ${d.meta} im Kopf`)
+    if (sameAsAbweichung(h, PROFIL.autor).length) melde('mangel', `${ordner}/${f}`, 'sameAs des Autors weicht vom Profil ab (profil.ts, autor.sameAs)')
+  }
 }
 
 // ---------- Platzhalter ----------

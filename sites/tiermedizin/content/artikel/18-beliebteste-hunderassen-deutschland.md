@@ -5,7 +5,7 @@ titel: Beliebteste Hunderassen in Deutschland: Aufsteiger seit 1992
 beschreibung: Labrador, Golden Retriever, Malinois: Der Labrador steigt von 685 VDH-Welpen (1992) auf 2.401 und steht 2025 erstmals auf Platz 3.
 frage: Welche Hunderassen sind in Deutschland am beliebtesten?
 suchbegriffe: beliebteste hunderassen deutschland, beliebteste hunderassen 2025, vdh welpenstatistik, labrador welpen anzahl
-stand: 2026-09-23
+stand: 2026-11-05
 bereit: ja
 ---
 Gemessen an den Welpen im Zuchtbuch des Verbands für das Deutsche Hundewesen (VDH) führt 2025 weiterhin der Deutsche Schäferhund mit 6.374 Welpen, vor dem Teckel mit 4.508 und dem **Labrador Retriever mit 2.401**. Für den Labrador ist Platz 3 neu: 1992 trug der VDH erst 685 Labrador-Welpen ein. Die Gewinner seit 1992 sind Retriever und Hütehunde, die Verlierer die klassischen Schutz- und Wachhunde.
