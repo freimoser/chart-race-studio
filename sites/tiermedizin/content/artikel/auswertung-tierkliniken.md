@@ -8,6 +8,8 @@ suchbegriffe: tierkliniken deutschland anzahl, tierklinik notdienst, tierklinik 
 stand: 2026-12-23
 grafik: tierkliniken-art-eigentum line
 bereit: ja
+linkedin_datum: 2026-12-23
+linkedin: https://www.linkedin.com/posts/thomas-freimoser_tierklinik-tierarztketten-notdienst-ugcPost-7541427374639407104-9HgK/
 ---
 Ende 2025 gab es in Deutschland **129 Tierkliniken**, 2012 waren es noch **294**, ein Minus von **56 Prozent** (berechnet). Am stärksten traf es die Kleintiere: Die Zahl der **Kliniken für Hunde, Katzen und andere Kleintiere fiel von 192 auf 56**, ein Minus von 71 Prozent. Die Pferdekliniken blieben fast stabil, 75 zu 59. Das zeigt die Statistik der Bundestierärztekammer, aufsummiert über alle 17 Landestierärztekammern. Eine Tierklinik muss rund um die Uhr dienstbereit sein; an Weihnachten und Silvester ist sie für viele Halter die erste Adresse.
 
