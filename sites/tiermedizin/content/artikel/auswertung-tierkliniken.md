@@ -44,12 +44,6 @@ Die Gesamtzahl reicht drei Jahre weiter zurück als die Aufteilung nach Klinikar
 
 ::grafik tierkliniken-gesamt line
 
-## Weniger Kliniken, mehr Kettenstandorte
-
-Im selben Zeitraum sind die Tierarztketten gewachsen. 2015 gab es **283 Tierkliniken** und rund **35 Standorte** von Tierarztketten, 2025 waren es **129 Kliniken** und rund **514 Kettenstandorte**. 2021 lagen die Ketten zum ersten Mal vorn (157 Kliniken, 238 Kettenstandorte). Wie viele Kliniken die Ketten gekauft haben, zählt niemand: Die Gruppen melden nur ihre Standorte insgesamt, und die meisten davon sind Praxen. Die Grafik zeigt zwei Entwicklungen nebeneinander, keine Ursache. Die Kettenzahlen sind eine Modellreihe aus Betreiberangaben, verankert am Tierärzte Atlas 2024; Herleitung in der Auswertung [Wer betreibt die Tierarztpraxen in Deutschland?](../artikel/tierarztketten-deutschland.html).
-
-::grafik tierkliniken-ketten line
-
 *Stand je 31.12. Summe der 17 Landestierärztekammern, selbst gebildet. Kliniken für mehrere Tierarten, Nutztierkliniken und Kliniken ohne Angabe stecken nur in „gesamt“.*
 
 ## Wo die Kliniken verschwunden sind
