@@ -21,7 +21,7 @@ bereit: ja
 
 ## Was die Grafik zeigt
 
-Die Grafik zeigt die bestandenen Staatsprüfungen von 1990 bis 2025, getrennt nach Frauen und Männern. Anfang der 1990er Jahre liegen beide Linien noch nah beieinander. Ab 1996 öffnet sich die Schere schnell: Innerhalb von vier Jahren halbiert sich die Zahl der Männer, von 381 (1996) auf 178 (2000). Danach sinkt sie langsamer weiter und pendelt seit 2005 zwischen 102 und 161. Die Zahl der Frauen steigt bis 2011 auf 873 und bleibt seitdem um 800.
+Die Grafik zeigt die bestandenen Staatsprüfungen von 1990 bis 2025, getrennt nach Frauen und Männern. In Klammern steht der gerundete Anteil am Jahrgang: Bei den Männern fällt er von 41 Prozent (1990) auf 11 Prozent (2025). Anfang der 1990er Jahre liegen beide Linien noch nah beieinander. Ab 1996 öffnet sich die Schere schnell: Innerhalb von vier Jahren halbiert sich die Zahl der Männer, von 381 (1996) auf 178 (2000). Danach sinkt sie langsamer weiter und pendelt seit 2005 zwischen 102 und 161. Die Zahl der Frauen steigt bis 2011 auf 873 und bleibt seitdem um 800.
 
 Die Gesamtzahl der Absolventen ist dagegen erstaunlich stabil, seit 2000 liegt sie zwischen 820 und 993. Es werden also nicht mehr neue Tierärzte, es werden andere: fast neun von zehn sind Frauen.
 

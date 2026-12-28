@@ -134,7 +134,8 @@ export function DesignPanel() {
             {settings.chartType === 'combo'
               ? <p className="text-xs text-ink-muted">Reihen der linken Achse werden <b>Säulen</b>, Reihen mit <b>Y2</b> (unter „Farben & Bilder“) werden <b>Linien</b> auf der rechten Achse. Gedacht für zwei Einheiten, etwa Menge und Preis.</p>
               : <p className="text-xs text-ink-muted">Zweite Y-Achse: Kategorien unter „Farben & Bilder“ mit <b>Y2</b> auf die rechte Achse legen (gestrichelt). Praktisch für Vergleiche mit anderer Einheit.</p>}
-            <Toggle label="Veränderung seit Beginn in % hinter dem Wert" checked={settings.showChange} onChange={(showChange) => update({ showChange })} />
+            <Toggle label="Veränderung seit Beginn in % hinter dem Wert" checked={settings.showChange} onChange={(showChange) => update({ showChange, ...(showChange && { showShare: false }) })} />
+            {settings.chartType === 'line' && <Toggle label="Anteil an der Summe in % hinter dem Wert" checked={settings.showShare} onChange={(showShare) => update({ showShare, ...(showShare && { showChange: false }) })} />}
             <div className="grid grid-cols-2 gap-2">
               <Field label="Titel linke Achse"><input className="input" value={settings.primaryAxisLabel} onChange={(e) => update({ primaryAxisLabel: e.target.value })} placeholder="z.B. Personen" /></Field>
               <Field label="Titel rechte Achse"><input className="input" value={settings.secondaryAxisLabel} onChange={(e) => update({ secondaryAxisLabel: e.target.value })} placeholder="z.B. Heimtiere in Mio." /></Field>

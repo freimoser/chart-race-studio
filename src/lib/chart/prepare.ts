@@ -46,6 +46,7 @@ export function prepareChartInput(ds: Dataset, s: ChartSettings, chart: Rect, la
     divergingLabels: s.divergingLabels,
     secondaryAxisLabel: s.secondaryAxisLabel,
     veraenderungZeigen: (s.chartType === 'line' || s.chartType === 'combo') && s.showChange,
+    anteilZeigen: s.chartType === 'line' && s.showShare,
     barRounding: s.barRounding,
     tickDuration: Math.max(1, Math.round(s.stepDuration / (s.chartType === 'bar' ? s.subSteps : 1))),
   }

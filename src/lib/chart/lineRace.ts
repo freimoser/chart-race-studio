@@ -52,8 +52,14 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
 
   // Optional hinter dem Wert die Veränderung seit dem ersten Wert der Reihe, etwa „15,33 € (+379 %)“.
   const ersterWert = new Map(input.names.map((n) => [n, series.get(n)!.find((v) => v !== null) ?? null]))
-  const wertText = (n: string, v: number) => {
+  // Oder den Anteil an der Summe aller Reihen derselben Achse zum selben Zeitpunkt, etwa „803 (89 %)“.
+  const anteilText = (n: string, v: number, wert: (name: string) => number | null) => {
+    const summe = input.names.reduce((s, m) => (onRight(m) === onRight(n) ? s + (wert(m) ?? 0) : s), 0)
+    return summe > 0 ? ` (${Math.round((v / summe) * 100).toLocaleString('de-DE')} %)` : ''
+  }
+  const wertText = (n: string, v: number, wert: (name: string) => number | null) => {
     const basis = formatValue(v, fmtFor(n))
+    if (input.anteilZeigen) return basis + anteilText(n, v, wert)
     const a = ersterWert.get(n)
     if (!input.veraenderungZeigen || a == null || a === 0) return basis
     const pct = Math.round((v / a - 1) * 100)
@@ -70,8 +76,7 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
   const imgSizeAll = input.labelSize * 1.3 * input.imageScale
   // Breitester Wert je Reihe: ihr größter Wert, mit Veränderung der größte Anstieg.
   const breitesterWert = (n: string) => {
-    const vals = series.get(n)!.filter((v): v is number => v !== null)
-    return vals.reduce((m, v) => Math.max(m, measure(wertText(n, v), valueFont)), 0)
+    return series.get(n)!.reduce<number>((m, v, i) => (v === null ? m : Math.max(m, measure(wertText(n, v, (k) => series.get(k)![i]), valueFont))), 0)
   }
   const labelWidth = (n: string) => measure(n, labelFont) + gapText + breitesterWert(n)
   const widestLabel = names.reduce((m, n) => Math.max(m, labelWidth(n)), 0)
@@ -466,13 +471,14 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
       .attr('r', imgSize / 2).attr('fill', (d) => `url(#${patternId(d.name)})`).attr('stroke', (d) => input.colors[d.name]).attr('stroke-width', 2)
     const textX = (d: typeof placed[number]) => x0 + (hasImg(d.name) ? imgSize + input.labelSize * 0.3 : 0)
     const baseline = (d: typeof placed[number]) => d.ty + input.labelSize * 0.35
+    const textJetzt = (d: typeof placed[number]) => wertText(d.name, d.v, (k) => valueAt(series.get(k)!, t))
     // Namen auf den verbleibenden Platz kürzen, damit nichts über die zweite Achse hinausläuft
     const shownName = (d: typeof placed[number]) => {
-      const budget = headSpace - (textX(d) - x0) - input.labelSize * 0.4 - gapText - measure(wertText(d.name, d.v), valueFont)
+      const budget = headSpace - (textX(d) - x0) - input.labelSize * 0.4 - gapText - measure(textJetzt(d), valueFont)
       return fitText(d.name, budget, labelFont)
     }
     merged.select<SVGTextElement>('text.name').attr('opacity', (d) => d.lop).attr('x', textX).attr('y', baseline).attr('fill', textColor).text(shownName)
-    merged.select<SVGTextElement>('text.value').attr('opacity', (d) => d.lop).attr('x', (d) => textX(d) + measure(shownName(d), labelFont) + gapText).attr('y', baseline).attr('fill', axisColor).text((d) => wertText(d.name, d.v))
+    merged.select<SVGTextElement>('text.value').attr('opacity', (d) => d.lop).attr('x', (d) => textX(d) + measure(shownName(d), labelFont) + gapText).attr('y', baseline).attr('fill', axisColor).text(textJetzt)
     heads$.exit().remove()
   }
 

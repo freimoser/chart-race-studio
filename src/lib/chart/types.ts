@@ -20,6 +20,8 @@ export interface ChartInput {
   saeulen?: boolean
   /** Hinter jedem Wert die Veränderung seit dem ersten Wert der Reihe in Prozent. */
   veraenderungZeigen?: boolean
+  /** Hinter jedem Wert der Anteil an der Summe aller Reihen in Prozent; geht vor `veraenderungZeigen`. */
+  anteilZeigen?: boolean
   /** Line Race: Mindestbreite der Zeichenfläche als Anteil, Voreinstellung 0,45. Kleiner heißt mehr Platz für lange Namen. */
   minPlotAnteil?: number
   fontFamily: string

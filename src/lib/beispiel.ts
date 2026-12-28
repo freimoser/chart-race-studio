@@ -33,6 +33,7 @@ export function beispielLaden(sample: SampleDataset, basis: ChartSettings): { ta
       compact: false,
       chartType: sug.chartType ?? basis.chartType,
       showChange: sug.showChange ?? false,
+      showShare: sug.showShare ?? false,
       gapFill: sug.gapFill ?? DEFAULT_SETTINGS.gapFill,
       labelsPosition: sug.labelsPosition ?? basis.labelsPosition,
       showImages: false,

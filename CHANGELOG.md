@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Line Race: Anteil hinter dem Wert (28.12.2026, Kern, betrifft beide Seiten)
+
+- Neues Feld `suggested.showShare` und Einstellung `showShare` („Anteil an der Summe in % hinter dem Wert“): Das Line
+  Race schreibt hinter jeden Wert den Anteil an der Summe aller Reihen, etwa „803 (89 %)“, und lässt ihn mitlaufen.
+  Nur verwenden, wenn die Reihen zusammen das Ganze ergeben. Voreinstellung aus, bestehende Grafiken bleiben gleich.
+  Erster Einsatz: Tiermedizin, Datensatz `staatspruefungen-tiermedizin`.
+
 ### Inhaltsprüfung: Regeln aus dem SEO-Audit (23.12.2026, Kern, betrifft beide Seiten)
 
 - `npm run check:content` prüft jetzt veröffentlichte Artikel zusätzlich: Abrufdatum im Abschnitt „Quelle und Methode“,

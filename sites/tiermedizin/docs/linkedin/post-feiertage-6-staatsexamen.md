@@ -9,17 +9,17 @@
 
 392 Männer haben 1995 das Staatsexamen in Tiermedizin bestanden. 2025 waren es noch 102.
 
-Minus 74 %. So wenige wie nie seit Beginn der Reihe 1990.
+Ihr Anteil am Jahrgang: 39 % damals, 11 % heute. So wenige Männer wie nie seit Beginn der Reihe 1990.
 
-Frauen im selben Jahr: 803.
+Frauen 2025: 803, also 89 %.
 
-Rechnerisch sind das rund 20 Männer je Hochschule. In ganz Deutschland, in einem ganzen Jahrgang.
+Rechnerisch sind das rund 20 Männer je Hochschule. Im ganzen Jahrgang.
 
-Der Beruf wird nicht größer. Seit 2000 bestehen jedes Jahr zwischen 820 und 993 das Examen. Es sind nur fast keine Männer mehr dabei.
+Die Zahl der Absolventen ist dabei stabil: Seit 2000 bestehen jedes Jahr zwischen 820 und 993 das Examen. Nur sind kaum noch Männer dabei.
 
 Woran liegt das? Die Statistik nennt keinen Grund. Was ist eure Erklärung?
 
-Gerechnet / Quellen: Bundestierärztekammer, Statistik 2025. Männer = alle bestandenen Prüfungen minus Frauen, Prozent und Schnitt je Hochschule (fünf Standorte) berechnet. Mehr im ersten Kommentar.
+Gerechnet / Quellen: Bundestierärztekammer, Statistik 2025. Männer = alle bestandenen Prüfungen minus Frauen, Anteile und Schnitt je Hochschule (fünf Standorte) berechnet. Mehr im ersten Kommentar.
 
 #Tiermedizin #Tierarzt #Staatsexamen #Studium
 

@@ -968,7 +968,7 @@ export const SAMPLES: SampleDataset[] = [
     erstellt: '2026-12-20', geprueft: '2026-12-20',
     category: 'praxis',
     title: 'Neue Tierärztinnen und Tierärzte',
-    subtitle: 'Bestandene Staatsprüfungen Tiermedizin in Deutschland, Frauen und Männer',
+    subtitle: 'Bestandene Staatsprüfungen in Deutschland, in Klammern der Anteil',
     source: 'Quelle: Bundestierärztekammer, Statistik 2025, Tab. 9 (Angaben der veterinärmedizinischen Bildungsstätten)',
     sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/downloads/2025_korr.pdf',
     unit: 'Prüfungen',
@@ -981,7 +981,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: STAATSPRUEFUNGEN.headers,
     rows: STAATSPRUEFUNGEN.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'bestandene Staatsprüfungen', colors: { Frauen: '#e36414', 'Männer': '#0f4c5c' } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'bestandene Staatsprüfungen', showShare: true, colors: { Frauen: '#e36414', 'Männer': '#0f4c5c' } },
   },
   {
     id: 'tierarzneimittel',

@@ -31,6 +31,8 @@ export interface ChartSettings {
   loopPreview: boolean
   /** Line Race, Säulen + Linie: hinter jedem Wert die Veränderung seit dem ersten Wert in Prozent */
   showChange: boolean
+  /** Line Race: hinter jedem Wert der Anteil an der Summe aller Reihen in Prozent */
+  showShare: boolean
 
   // Daten
   gapFill: GapFill
@@ -95,6 +97,7 @@ export const DEFAULT_SETTINGS: ChartSettings = {
   holdEnd: DEFAULT_HOLD_END,
   loopPreview: true,
   showChange: false,
+  showShare: false,
   gapFill: 'interpolate',
   topN: 10,
   fixedScale: false,
