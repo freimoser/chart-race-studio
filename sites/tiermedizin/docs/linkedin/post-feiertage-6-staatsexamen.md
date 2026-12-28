@@ -9,7 +9,7 @@
 
 Nur noch 11 % der neuen Tierärzte sind Männer.
 
-1995 waren es 39 %.
+1990 waren es noch 41 %.
 
 In Zahlen: 102 Männer haben 2025 das Staatsexamen bestanden, in ganz Deutschland. Und 803 Frauen.
 
