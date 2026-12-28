@@ -967,7 +967,7 @@ export const SAMPLES: SampleDataset[] = [
     id: 'staatspruefungen-tiermedizin',
     erstellt: '2026-12-20', geprueft: '2026-12-20',
     category: 'praxis',
-    title: 'Neue Tierärztinnen und Tierärzte',
+    title: 'Kaum noch Männer im Tiermedizin-Examen',
     subtitle: 'Bestandene Staatsprüfungen in Deutschland, in Klammern der Anteil',
     source: 'Quelle: Bundestierärztekammer, Statistik 2025, Tab. 9 (Angaben der veterinärmedizinischen Bildungsstätten)',
     sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/downloads/2025_korr.pdf',

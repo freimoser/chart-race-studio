@@ -1,4 +1,4 @@
-# LinkedIn-Post Feiertage 6/7: Neue Tierärztinnen
+# LinkedIn-Post Feiertage 6/7: Kaum noch Männer im Examen
 
 **Termin:** Mo 28.12.2026 (vorgezogen, statt Silvesterangst)
 **Medium:** Bild `grafik-staatsexamen.png` (1080 × 1350); optional Video (Line Race `staatspruefungen-tiermedizin`).
