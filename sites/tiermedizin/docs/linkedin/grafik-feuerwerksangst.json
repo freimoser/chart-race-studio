@@ -1,31 +1,44 @@
 {
-  "_herkunft": "Riemer S. (2020): Effectiveness of treatments for firework fears in dogs. Journal of Veterinary Behavior; Preprint bioRxiv 10.1101/663294, Abstract. Online-Umfrage, 1.225 Halter; Anteil der Halter, die ein Mittel als wirksam einschätzen. Medikament N=202, Entspannungstraining N=433, Geräusch-CDs N=377, Druckweste N=300, alternative Mittel je Kategorie N=183–316 (Pheromone, Kräuter, Nahrungsergänzung, ätherische Öle, Homöopathie, Bachblüten: 27–35 %, Balken = Obergrenze). Gegenkonditionierung (N=694) „über 70 %“ – ohne genauen Wert, deshalb nur im Text.",
+  "_herkunft": "Riemer S. (2020): Effectiveness of treatments for firework fears in dogs. Journal of Veterinary Behavior; Volltext der Vorabfassung bioRxiv 10.1101/663294v2, abgerufen 28.12.2026. Online-Umfrage, 1.225 Antworten (dieselbe Umfrage wie Riemer 2019, PLoS One). Anteil an den Haltern, die das Mittel genutzt haben: Gegenkonditionierung 70,8 % (N=694), Entspannungstraining 69,3 % (N=433), Medikament 68,9 % (N=202), Geräusch-CDs 54,4 % (N=377), Druckweste 44 % (N=300), Kräuter 35,1 % (N=282), Bachblüten 33,5 % (N=281), Homöopathie 31,2 % (N=250), ätherische Öle 31,1 % (N=183), Pheromone 28,8 % (N=316), Nahrungsergänzung 27,0 % (N=211). Korrigiert 28.12.2026: vorher Medikament 70 % (gerundete Angabe aus dem Fazit) und Alternativen als ein Balken mit der Obergrenze.",
   "titel": "Was Hunden gegen Angst vor Feuerwerk hilft",
-  "untertitel": "Anteil der Halter, die das Mittel bei ihrem Hund wirksam finden (Umfrage, 1.225 Halter)",
+  "untertitel": "Anteil der Halter, die das Mittel wirksam fanden, unter denen, die es genutzt haben",
   "jahr": "2020",
   "einheit": " %",
   "max": 100,
-  "quelle": "Quelle: Riemer, Journal of Veterinary Behavior 2020 (Online-Umfrage, Selbstauskunft der Halter)",
+  "quelle": "Quelle: Riemer, Journal of Veterinary Behavior 2020 (Online-Umfrage, Selbstauskunft). Bachblüten, Öle, Nahrungsergänzung: 27–34 %",
+  "kompakt": true,
   "balken": [
     {
-      "name": "Medikament vom Tierarzt",
-      "wert": 70
+      "name": "Leckerli oder Spiel nach dem Knall",
+      "wert": 71
     },
     {
       "name": "Entspannungstraining",
       "wert": 69
     },
     {
+      "name": "Medikament vom Tierarzt",
+      "wert": 69
+    },
+    {
       "name": "Geräusch-CDs (Gewöhnung)",
-      "wert": 55
+      "wert": 54
     },
     {
       "name": "Druckweste",
       "wert": 44
     },
     {
-      "name": "Pheromone, Kräuter, Homöopathie u. a. (27–35 %)",
+      "name": "Kräuter",
       "wert": 35
+    },
+    {
+      "name": "Homöopathie",
+      "wert": 31
+    },
+    {
+      "name": "Pheromone",
+      "wert": 29
     }
   ]
 }

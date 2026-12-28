@@ -5,28 +5,33 @@
 **Artikel:** `content/artikel/auswertung-hund-angst-silvester.md` (live seit 20.12.2026). **Daten:** `data/raw/(Studien, kein Datensatz)`.
 **Paket:** `paket-feiertage-2026.md`.
 
+
 ---
 
-52 Prozent der Hunde haben zumindest teilweise Angst vor Feuerwerk. In vier Tagen ist Silvester. Was hilft wirklich? 🎆🐕
+Jeder zweite Hund hat Angst vor Feuerwerk. In drei Tagen ist Silvester.
 
-Stefanie Riemer hat 1.225 Halter gefragt, was bei ihrem Hund gewirkt hat:
+Was hilft, laut Hundehaltern in einer Umfrage:
 
-✅ Gegenkonditionierung (Leckerli nach dem Knall): über 70 %
-✅ Medikament vom Tierarzt: 70 %
-✅ Entspannungstraining: 69 %
-➖ Geräusch-CDs: 55 %
-➖ Druckweste: 44 %
-❌ Pheromone, Kräuter, Homöopathie, Bachblüten: 27–35 %
+Leckerli oder Spiel direkt nach dem Knall: 71 %
+Entspannungstraining: 69 %
+Medikament vom Tierarzt: 69 %
 
-Die letzte Gruppe liegt auf Placebo-Niveau, schreibt die Autorin.
+Was kaum hilft:
 
-Mein Tipp aus den Zahlen: Wer ein Medikament will, sollte jetzt mit der Praxis sprechen, nicht am 31. Dezember.
+Pheromone, Kräuter, Homöopathie, Bachblüten: 29 bis 35 %
+Laut Studienautorin nicht mehr als ein Placebo-Effekt.
 
-Gerechnet / Quellen: Nichts gerechnet. Die Werte sind Selbstauskünfte von Haltern aus einer Online-Umfrage, keine kontrollierte Studie. Für die alternativen Mittel zeigt das Bild den höchsten Wert der Spanne (35 %). Gegenprobe zur Häufigkeit: In einer finnischen Studie mit 13.700 Hunden war Geräuschempfindlichkeit mit 32 % die häufigste Angst.
+Leckerli bereitlegen kann jeder. Wer ein Medikament braucht, sollte heute in der Praxis anrufen, nicht am 31. Dezember.
 
-Alle Zahlen und Quellen:
+Gerechnet / Quellen: Nichts gerechnet. Online-Umfrage mit 1.225 Antworten (Riemer 2019 und 2020), Selbstauskunft, keine kontrollierte Studie. „Jeder zweite“: 52 % zumindest teilweise betroffen. Eine finnische Studie kommt auf 32 % geräuschempfindliche Hunde. Quellen im ersten Kommentar.
+
+#Silvester #Hunde #Tiermedizin #Tierschutz
+
+---
+
+**Erster Kommentar:**
+
+Alle Zahlen, Quellen und was die Studien nicht sagen:
 https://tiermedizin-in-zahlen.org/beitrag/hund-angst-silvester
 
-Quellen: Riemer, PLoS One 2019; Riemer, Journal of Veterinary Behavior 2020; Salonen et al., Scientific Reports 2020 (abgerufen 20.12.2026).
-
-#Silvester #Hunde #Tiermedizin #Verhalten #Tierschutz
+Quellen: Riemer, PLoS One 2019; Riemer, Journal of Veterinary Behavior 2020; Salonen et al., Scientific Reports 2020 (abgerufen 20. und 28.12.2026).

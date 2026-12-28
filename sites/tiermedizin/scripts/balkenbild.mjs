@@ -15,6 +15,7 @@
  * `serie` (alle Arten): Kennzeile über dem Titel, z. B. „Europa im Vergleich · Teil 1 von 5“ (dunkles Schild); im Karussell daneben „Bild x von y“ (helles Schild).
  * Arten (`art`):
  *   balken     (Standard) titel, untertitel, jahr, quelle, einheit, max, balken [{ name, wert }]
+ *              kompakt: true macht Platz für bis zu 8 Balken (sonst höchstens 5)
  *   gestapelt  wie balken, dazu teile [Name je Abschnitt], balken [{ name, zusatz, werte [je Abschnitt] }]
  *   paare      zwei Balken je Zeile zum Vergleich: teile [Name je Balken], balken [{ name, werte [a, b] }]
  *   text       titel, absaetze [...], hinweis, quelle
@@ -85,6 +86,8 @@ h1 { font-size: 58px; line-height: 1.1; font-weight: 750; letter-spacing: -0.02e
 .zeile.eng { margin-top: 6px; }
 .zeile.eng .spur { height: 30px; }
 .zeile.eng .wert { font-size: 34px; }
+.balken.kompakt { gap: 14px; margin-top: 34px; }
+.kompakt .zeile .wert { line-height: 30px; }
 .balken.paare { gap: 22px; margin-top: 32px; }
 .wert { font-feature-settings: 'tnum' 1; width: 180px; text-align: right; font-size: 44px; font-weight: 750; white-space: nowrap; }
 .legende { margin-top: 40px; display: flex; flex-direction: column; gap: 14px; font-size: 28px; font-weight: 600; }
@@ -117,8 +120,8 @@ const ARTEN = {
   balken: (F) => {
     const max = F.max ?? Math.max(...F.balken.map((b) => b.wert))
     return `${kopf(F)}
-<div class="balken">
-${F.balken.map((b) => `  <div><div class="name">${esc(b.name)}</div><div class="zeile"><div class="spur"><div class="fuell" style="width:${(b.wert / max * 100).toFixed(2)}%"></div></div><div class="wert">${zahl(b.wert, F.dezimalen)}${esc(F.einheit ?? '')}</div></div></div>`).join('\n')}
+<div class="balken${F.kompakt ? ' kompakt' : ''}">
+${F.balken.map((b) => `  <div><div class="name">${esc(b.name)}</div><div class="zeile${F.kompakt ? ' eng' : ''}"><div class="spur"><div class="fuell" style="width:${(b.wert / max * 100).toFixed(2)}%"></div></div><div class="wert">${zahl(b.wert, F.dezimalen)}${esc(F.einheit ?? '')}</div></div></div>`).join('\n')}
 </div>`
   },
   gestapelt: (F) => {
