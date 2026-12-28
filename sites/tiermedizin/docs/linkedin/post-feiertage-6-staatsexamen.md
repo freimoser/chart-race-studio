@@ -7,7 +7,7 @@
 
 ---
 
-Nur noch 11 % der neuen Tierärzte sind Männer.
+Nur noch 11 % der Absolventen in der Tiermedizin sind Männer.
 
 1990 waren es noch 41 %.
 
