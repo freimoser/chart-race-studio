@@ -7,13 +7,13 @@
 
 ---
 
-102 Männer. Mehr haben 2025 in ganz Deutschland das Staatsexamen in Tiermedizin nicht bestanden.
+Nur noch 11 % der neuen Tierärzte sind Männer.
 
-1995 waren es noch 392.
+1995 waren es 39 %.
 
-Umgerechnet sind das ungefähr 20 pro Uni. Da kennt wahrscheinlich jeder jeden.
+In Zahlen: 102 Männer haben 2025 das Staatsexamen bestanden, in ganz Deutschland. Und 803 Frauen.
 
-Bei den Frauen waren es 803. Also fast 9 von 10.
+Umgerechnet sind das ungefähr 20 Männer pro Uni. Da kennt wahrscheinlich jeder jeden.
 
 Dass es viele Frauen sind, war mir klar. Dass es bei den Männern so steil runterging, nicht. Das meiste ist übrigens schon Ende der 90er passiert, innerhalb von zwei, drei Jahren.
 
