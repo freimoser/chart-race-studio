@@ -27,5 +27,13 @@ Warum, steht in keiner Statistik. Deshalb die Frage an alle, die damals studiert
 
 **Erster Kommentar:**
 
-Wer sich die einzelnen Jahre seit 1990 anschauen will, hier ist alles mit Quellen:
+Alle Jahre seit 1990 mit Quellen:
 https://tiermedizin-in-zahlen.org/beitrag/neue-tieraerzte-staatsexamen
+
+Passt auch dazu:
+
+Wie viele Frauen heute in den Praxen arbeiten:
+https://tiermedizin-in-zahlen.org/beitrag/frauenanteil-tiermedizin
+
+Und wer die Praxen mal übernehmen soll:
+https://tiermedizin-in-zahlen.org/beitrag/nachfolge-tierarztpraxis
