@@ -5,11 +5,11 @@ titel: Staatsexamen Tiermedizin: 89 Prozent der Absolventen Frauen
 beschreibung: 2025 bestanden 803 Frauen und 102 Männer das Staatsexamen in Tiermedizin. 1995 waren es noch 392 Männer. Die Reihe der Bundestierärztekammer seit 1990.
 frage: Wie viele Tierärzte machen jedes Jahr ihren Abschluss?
 suchbegriffe: tiermedizin staatsexamen zahlen, tiermedizin absolventen, frauenanteil tiermedizin studium, tiermedizin studium männer, approbation tierarzt anzahl, tiermedizin studierende
-stand: 2026-12-20
+stand: 2026-12-28
 grafik: staatspruefungen-tiermedizin line
 bereit: ja
 ---
-2025 haben in Deutschland **905 Studierende** das Staatsexamen in Tiermedizin bestanden, **803 Frauen und 102 Männer**. Der Frauenanteil liegt damit bei **88,7 Prozent** (berechnet). 1990 waren es 450 Frauen und 311 Männer, 1995 sogar 392 Männer. Seitdem hat sich die Zahl der Männer fast gedrittelt, während die Zahl der Frauen stieg. Das zeigt die Statistik der Bundestierärztekammer, die die Zahlen der fünf Hochschulen jedes Jahr veröffentlicht. Das Staatsexamen ist die Voraussetzung für die Approbation; die Zahl zeigt also, wie viele neue Tierärztinnen und Tierärzte jedes Jahr dazukommen.
+2025 haben in Deutschland **905 Studierende** das Staatsexamen in Tiermedizin bestanden, **803 Frauen und 102 Männer**. Der Frauenanteil liegt damit bei **88,7 Prozent** (berechnet). 1990 waren es 450 Frauen und 311 Männer, 1995 sogar 392 Männer. Seit 1995 ist die Zahl der Männer damit um 74 Prozent gefallen (berechnet), während die Zahl der Frauen stieg. Das zeigt die Statistik der Bundestierärztekammer, die die Zahlen der fünf Hochschulen jedes Jahr veröffentlicht. Das Staatsexamen ist die Voraussetzung für die Approbation; die Zahl zeigt also, wie viele neue Tierärztinnen und Tierärzte jedes Jahr dazukommen.
 
 ## Das Wichtigste in Kürze
 
@@ -44,7 +44,7 @@ In den Praxen kommt die Entwicklung mit Verzögerung an. Laut Bundestierärzteka
 
 Das hat Folgen für die Frage, wer Praxen übernimmt und wie viel gearbeitet wird. Angestellte Tierärztinnen arbeiten häufiger in Teilzeit, und viele Praxisinhaber finden keine Nachfolge; mehr dazu in [Nachfolge in der Tierarztpraxis](nachfolge-tierarztpraxis.html) und [Tierarztmangel in Deutschland](tierarztmangel-deutschland.html).
 
-**Mehr zum Jahresende:** [Woher die Weihnachtsgans kommt](weihnachtsgans-herkunft.html) · [Jahresrückblick 2026 in vier Grafiken](jahresrueckblick-tiermedizin-2026.html)
+**Mehr zum Jahresende:** [Illegaler Welpenhandel](illegaler-welpenhandel.html) · [Woher die Weihnachtsgans kommt](weihnachtsgans-herkunft.html) · [Jahresrückblick 2026 in vier Grafiken](jahresrueckblick-tiermedizin-2026.html)
 
 ## Was die Zahl nicht sagt
 
