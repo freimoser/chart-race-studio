@@ -70,7 +70,7 @@ export function Roadmap({ onOpenStudio }: { onOpenStudio: () => void }) {
         </div>
         <h1 className="text-2xl font-semibold tracking-tight text-ink lg:text-3xl">Visite {aktuelleVisite.nr}: {aktuelleVisite.titel}</h1>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          {aktuelleVisite.leitfrage} Jede Visite umfasst {POSTS_JE_VISITE} aufeinander aufbauende LinkedIn-Posts. Jeder Post nennt
+          {aktuelleVisite.leitfrage} Jede Visite umfasst {POSTS_JE_VISITE} aufeinander aufbauende LinkedIn-Posts. Jeder Post nennt{' '}
           {LIVE_ANSICHT
             ? 'seinen Datensatz und die Zahlen. Veröffentlichte Beiträge werden hier verlinkt, die nächsten stehen als Vorschau darunter.'
             : 'seinen Datensatz und die Zahlen, die im Text stehen sollen. Veröffentlichte Beiträge werden hier verlinkt.'}

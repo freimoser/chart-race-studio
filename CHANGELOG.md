@@ -11,6 +11,10 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
   richten sich danach. Die Reiter „Daten, Gestaltung, Export“ lagen vorher beim Scrollen unter der Kopfzeile.
 - **Artikel:** Zwischenüberschriften haben Anker, dazu ein Inhaltsverzeichnis (ab vier Abschnitten): Telefon
   zugeklappt über der Grafik, ab 75rem offen links neben dem Text. Brotkrumen auf dem Telefon in einer Zeile.
+- **Handgeschriebene Seiten und Datenformat** bekommen Anker und Inhaltsverzeichnis beim Bauen von selbst
+  (`src/content/inhalt.ts`, eingesetzt in `vite.config.ts`); in den HTML-Dateien ist nichts zu tun.
+- **Studio auf dem Telefon:** Eingabefelder mit 16 Pixeln Schrift, damit das iPhone beim Antippen nicht hineinzoomt,
+  größere Kästchen und Regler. `check:mobil` meldet zu kleine Eingabefelder als Fehler.
 - **Übersicht:** Sprungmarken zu den Themen. **Startseite:** „Artikel lesen“ ist ein Knopf.
 - **Tabellen:** Ein Schatten am Rand zeigt, dass man waagrecht scrollen kann. Knöpfe im Einwilligungsbanner wieder 44 Pixel.
 - `npm run check:mobil` misst jetzt sieben Breiten (320 bis 1440) parallel und meldet eine zu hohe klebende Kopfzeile.

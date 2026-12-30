@@ -6,6 +6,7 @@ import { resolve } from 'node:path'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 import { freigegebeneDatensaetze } from './src/content/freigabe-regel.ts'
+import { ergaenzeInhalt } from './src/content/inhalt.ts'
 import { kopfInhalt } from './src/content/kopf.ts'
 import type { SeitenProfil } from './src/content/profil.ts'
 import type { SampleDataset } from './src/lib/data/types.ts'
@@ -91,6 +92,8 @@ function integrationen(env: Record<string, string>) {
         const seitePfad = (ctx.path ?? '/').replace(/^\/+/, '').replace(/(^|\/)$/, '$1index.html')
         const hoch = seitePfad === '404.html' ? base : '../'.repeat(seitePfad.split('/').length - 1) || './'
         html = html.replace('<!--rahmen:kopf-->', rahmenKopf(hoch, seitePfad)).replace('<!--rahmen:fuss-->', rahmenFuss(hoch, Boolean(env.VITE_GA_ID)))
+        // Rechtstexte bleiben ohne Verzeichnis, sie sind kurz oder nummeriert.
+        if (!/^(impressum|datenschutz|404)\.html$/.test(seitePfad)) html = ergaenzeInhalt(html)
       }
       const tags: string[] = []
       // Hauptschrift vorladen: Sonst entdeckt der Browser sie erst nach dem Stylesheet, rendert so lange die

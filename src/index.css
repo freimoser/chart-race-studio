@@ -58,3 +58,12 @@ input[type='color'] { @apply h-8 w-8 cursor-pointer rounded border border-line b
 
 /* Racing-bars: keine Bedienelemente/Overlays */
 .controls, .overlay { display: none !important; }
+
+/* Telefon und Tablet: Unter 16 Pixeln Schrift zoomt Safari auf dem iPhone beim Antippen eines Feldes in die Seite und
+   bleibt dort. Dazu größere Kästchen und Regler für den Finger. */
+@media (max-width: 1023.98px) {
+  input:not([type='range'], [type='color'], [type='checkbox'], [type='file']), select, textarea { font-size: 16px; }
+  input[type='checkbox']:not(.sr-only) { width: 1.25rem; height: 1.25rem; flex: none; }
+  input[type='range'] { min-height: 2rem; }
+  input[type='color'] { width: 2.5rem; height: 2.5rem; }
+}

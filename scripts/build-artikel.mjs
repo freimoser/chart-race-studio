@@ -20,6 +20,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { PROFIL, sitePfad, ladeSeitenModul } from './lib/site.mjs'
+import { ankerAus, inhaltsverzeichnis } from '../src/content/inhalt.ts'
 
 const { ARCS, POSTS, visiteVon } = await ladeSeitenModul('content/roadmap.ts')
 const DATEN = await ladeSeitenModul('samples/data.ts')
@@ -107,11 +108,8 @@ function markdown(text) {
   const abschnitte = []
   const anker = (titel) => {
     const roh = titel.replace(/\*\*|\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    const basis = roh.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'abschnitt'
-    let id = basis
-    for (let n = 2; abschnitte.some((x) => x.id === id); n++) id = `${basis}-${n}`
-    abschnitte.push({ id, titel: roh })
+    const id = ankerAus(roh, abschnitte.map((x) => x.id))
+    abschnitte.push({ id, titel: esc(roh) })
     return id
   }
   for (let i = 0; i < bloecke.length; i++) {
@@ -171,16 +169,6 @@ function markdown(text) {
     }
   }
   return { html: html.join('\n\n'), faq, abschnitte }
-}
-
-// Inhaltsverzeichnis: auf dem Telefon eine zugeklappte Zeile über der Grafik, ab 75rem steht es offen links neben dem
-// Text (src/article.css, geöffnet von src/article.ts). Ohne JavaScript bleibt es zum Aufklappen.
-function inhaltsverzeichnis(abschnitte) {
-  if (abschnitte.length < 4) return ''
-  return `<details class="inhalt">
-          <summary>Inhalt</summary>
-          <ol>${abschnitte.map((x) => `<li><a href="#${x.id}">${esc(x.titel)}</a></li>`).join('')}</ol>
-        </details>`
 }
 
 // Rückt HTML für die Lesbarkeit des Quelltexts ein, aber nie innerhalb von <pre>: Dort wäre jede

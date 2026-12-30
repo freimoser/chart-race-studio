@@ -218,7 +218,7 @@ function MappingEditor({ headers, mapping, onChange }: { headers: string[]; mapp
           <Field label="Kategorien (Spalten)">
             <div className="flex flex-wrap gap-1 pt-1">
               {headers.map((h, i) => i !== mapping.timeColumn && (
-                <label key={i} className="inline-flex cursor-pointer items-center gap-1 rounded border border-line px-2 py-1 text-xs">
+                <label key={i} className="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded border border-line px-2 py-1 text-xs lg:min-h-0 lg:gap-1">
                   <input type="checkbox" checked={mapping.categoryColumns?.includes(i) ?? false} onChange={(e) => {
                     const set = new Set(mapping.categoryColumns ?? [])
                     if (e.target.checked) set.add(i)

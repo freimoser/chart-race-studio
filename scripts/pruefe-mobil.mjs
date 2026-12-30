@@ -64,7 +64,10 @@ const MESSUNG = `(() => {
     const r = e.getBoundingClientRect()
     if (r.height < 32 && r.width < 200) tippen.push(name(e) + ' „' + text(e) + '“ ' + Math.round(r.width) + '×' + Math.round(r.height))
   }
-  return { scrollt: document.documentElement.scrollWidth > vw + 1, breite: document.documentElement.scrollWidth, vw, ueberstand: ueberstand.slice(0, 8), klein: klein.slice(0, 6), tippen: tippen.slice(0, 6) }
+  // Safari auf dem iPhone zoomt beim Antippen in jedes Feld mit kleinerer Schrift als 16 Pixel.
+  const zoomt = [...document.querySelectorAll('input:not([type=range]):not([type=color]):not([type=checkbox]):not([type=file]), select, textarea')]
+    .filter((e) => sichtbar(e) && parseFloat(getComputedStyle(e).fontSize) < 16).map((e) => name(e) + ' „' + text(e) + '“ ' + getComputedStyle(e).fontSize)
+  return { zoomt: zoomt.slice(0, 6), scrollt: document.documentElement.scrollWidth > vw + 1, breite: document.documentElement.scrollWidth, vw, ueberstand: ueberstand.slice(0, 8), klein: klein.slice(0, 6), tippen: tippen.slice(0, 6) }
 })()`
 
 // Mehrere Breiten in einem Lauf: Die Seiten werden auf mehrere Chrome-Fenster verteilt, damit alle Geräte zusammen
@@ -97,12 +100,13 @@ async function fenster(nr) {
       const m = await b.js(MESSUNG)
       // Kopfzeile nach dem Scrollen: Was stehen bleibt, fehlt dem Inhalt (30.12.2026: 100 Pixel auf dem Telefon).
       const klebt = mobil ? await b.js(`(async () => { scrollTo(0, 600); await new Promise((r) => setTimeout(r, 120)); const h = document.querySelector('header.site'); const x = h && scrollY > 200 ? Math.round(h.getBoundingClientRect().bottom) : 0; scrollTo(0, 0); return x })()`) : 0
-      const kaputt = m.scrollt || m.ueberstand.length || klebt > 64
+      const kaputt = m.scrollt || m.ueberstand.length || klebt > 64 || (mobil && m.zoomt.length)
       if (kaputt) fehler++
       const zeilen = [`${kaputt ? '✗' : '✓'} ${name}${m.scrollt ? `  scrollt waagrecht (${m.breite} > ${m.vw}px)` : ''}`]
       for (const u of m.ueberstand) zeilen.push(`    ragt hinaus: ${u}`)
       if (klebt > 64) zeilen.push(`    Kopfzeile verdeckt beim Scrollen ${klebt}px (höchstens 64)`)
       if (mobil) {
+        for (const z of m.zoomt) zeilen.push(`    iPhone zoomt beim Antippen (Schrift < 16px): ${z}`)
         for (const k of m.klein) zeilen.push(`    Hinweis, Schrift < 11px: ${k}`)
         for (const t of m.tippen) zeilen.push(`    Hinweis, Tippziel < 32px: ${t}`)
       }
