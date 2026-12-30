@@ -101,7 +101,7 @@ export default function App() {
         </section>
 
         <aside className="flex flex-col border-t border-line bg-surface lg:min-h-0 lg:border-l lg:border-t-0">
-          <nav className="sticky top-0 z-10 grid grid-cols-3 border-b border-line bg-surface lg:static" aria-label="Bereiche">
+          <nav className="sticky top-[var(--kopf-klebt)] z-10 grid grid-cols-3 border-b border-line bg-surface lg:static" aria-label="Bereiche">
             {([
               ['data', 'Daten', Database],
               ['design', 'Gestaltung', Palette],

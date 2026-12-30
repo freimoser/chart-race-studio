@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Ansicht auf Telefon und Rechner (30.12.2026, Kern, betrifft beide Seiten)
+
+- **Kopfzeile:** Auf dem Telefon bleibt beim Scrollen nur die Navigation stehen (48 statt 100 Pixel), im Querformat
+  scrollt der Kopf ganz mit. Die Höhe steht in `--kopf-klebt` (`src/kopf.css`); Sprungziele und die Reiter im Studio
+  richten sich danach. Die Reiter „Daten, Gestaltung, Export“ lagen vorher beim Scrollen unter der Kopfzeile.
+- **Artikel:** Zwischenüberschriften haben Anker, dazu ein Inhaltsverzeichnis (ab vier Abschnitten): Telefon
+  zugeklappt über der Grafik, ab 75rem offen links neben dem Text. Brotkrumen auf dem Telefon in einer Zeile.
+- **Übersicht:** Sprungmarken zu den Themen. **Startseite:** „Artikel lesen“ ist ein Knopf.
+- **Tabellen:** Ein Schatten am Rand zeigt, dass man waagrecht scrollen kann. Knöpfe im Einwilligungsbanner wieder 44 Pixel.
+- `npm run check:mobil` misst jetzt sieben Breiten (320 bis 1440) parallel und meldet eine zu hohe klebende Kopfzeile.
+  Eine einzelne Breite weiter mit `--breite 360`.
+
 ### Line Race: Anteil hinter dem Wert (28.12.2026, Kern, betrifft beide Seiten)
 
 - Neues Feld `suggested.showShare` und Einstellung `showShare` („Anteil an der Summe in % hinter dem Wert“): Das Line

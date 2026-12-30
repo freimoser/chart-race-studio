@@ -103,6 +103,17 @@ function markdown(text) {
   const html = []
   const faq = []
   let inFaq = false
+  // Anker je Zwischenüberschrift: für das Inhaltsverzeichnis und für Links auf einen Abschnitt.
+  const abschnitte = []
+  const anker = (titel) => {
+    const roh = titel.replace(/\*\*|\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    const basis = roh.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'abschnitt'
+    let id = basis
+    for (let n = 2; abschnitte.some((x) => x.id === id); n++) id = `${basis}-${n}`
+    abschnitte.push({ id, titel: roh })
+    return id
+  }
   for (let i = 0; i < bloecke.length; i++) {
     const b = bloecke[i].trim()
     if (!b) continue
@@ -137,7 +148,7 @@ function markdown(text) {
     if (b.startsWith('## ')) {
       const t = b.slice(3).trim()
       inFaq = /^häufige fragen/i.test(t)
-      html.push(`<h2>${inline(t)}</h2>`)
+      html.push(`<h2 id="${anker(t)}">${inline(t)}</h2>`)
     } else if (b.startsWith('### ')) {
       const t = b.slice(4).trim()
       html.push(`<h3>${inline(t)}</h3>`)
@@ -159,7 +170,17 @@ function markdown(text) {
       html.push(`<p>${inline(zeilen.join(' '))}</p>`)
     }
   }
-  return { html: html.join('\n\n'), faq }
+  return { html: html.join('\n\n'), faq, abschnitte }
+}
+
+// Inhaltsverzeichnis: auf dem Telefon eine zugeklappte Zeile über der Grafik, ab 75rem steht es offen links neben dem
+// Text (src/article.css, geöffnet von src/article.ts). Ohne JavaScript bleibt es zum Aufklappen.
+function inhaltsverzeichnis(abschnitte) {
+  if (abschnitte.length < 4) return ''
+  return `<details class="inhalt">
+          <summary>Inhalt</summary>
+          <ol>${abschnitte.map((x) => `<li><a href="#${x.id}">${esc(x.titel)}</a></li>`).join('')}</ol>
+        </details>`
 }
 
 // Rückt HTML für die Lesbarkeit des Quelltexts ein, aber nie innerhalb von <pre>: Dort wäre jede
@@ -241,7 +262,7 @@ function seite(a, { entwurf, alle }) {
   const post = a.anleitung ? { nr: 0, title: a.titel, refs: [], publishedOn: a.linkedin_datum, linkedInUrl: a.linkedin } : POSTS.find((p) => p.nr === a.post)
   if (!post) throw new Error(`${a.datei}: Post ${a.post} steht nicht im Redaktionsplan`)
   const tiefe = entwurf ? '../../' : '../'
-  const { html, faq } = markdown(a.text)
+  const { html, faq, abschnitte } = markdown(a.text)
   // Der erste Absatz ist die Antwort. Er steht als Lead direkt unter der Überschrift –
   // Antwortmaschinen und Vorschauen zitieren am ehesten den ersten Absatz.
   const [ersterBlock, ...restBloecke] = html.split('\n\n')
@@ -377,6 +398,7 @@ ${entwurf ? `    <p class="entwurf">Entwurf · ${a.bereit ? 'bereit zur Freigabe
         <h1>${esc(a.titel)}</h1>
         ${lead}
         <p class="meta">Stand ${datumDe(a.stand)} · von <a href="${tiefe}ueber-das-projekt.html">${esc(L.operator)}</a>${post.publishedOn ? ` · auf LinkedIn seit ${datumDe(post.publishedOn)}` : ''}</p>
+        ${inhaltsverzeichnis(abschnitte)}
         ${bild}
 ${einruecken(rumpf)}
         <aside class="kasten">
@@ -479,7 +501,10 @@ function uebersicht(live) {
       <div class="meta kennzeile">Archiv</div>
       <h1>Alle Artikel nach Thema</h1>
       <p class="lead">${PROFIL.uebersicht.lead(live.length)}</p>
-${kennzahlBand(live, '')}${nachKapitel.map((k) => `      <h2 id="${k.arc.id ?? 'mehr'}">${esc(k.arc.label)}</h2>
+${kennzahlBand(live, '')}      <nav class="sprung" aria-label="Themen">
+        <ul>${nachKapitel.map((k) => `<li><a href="#${k.arc.id ?? 'mehr'}">${esc(k.arc.id ? k.arc.label : 'Auswertungen & mehr')} <span>${k.liste.length}</span></a></li>`).join('')}</ul>
+      </nav>
+${nachKapitel.map((k) => `      <h2 id="${k.arc.id ?? 'mehr'}">${esc(k.arc.label)}</h2>
       <p>${esc(k.arc.claim ?? PROFIL.uebersicht.sonstigesClaim)}</p>
       <ul class="liste">
 ${k.liste.map((a) => `        <li><a href="${a.slug}.html">${esc(a.titel)}</a><br />${esc(a.beschreibung)}</li>`).join('\n')}${PROFIL.uebersicht.kapitelExtra[k.arc.id] ?? ''}
@@ -562,7 +587,7 @@ ${kennzahlBand(live, 'beitrag/')}${neu ? `      <section class="neu" aria-labell
         <h2 id="neu-titel"><a href="beitrag/${neu.slug}.html">${esc(neu.titel)}</a></h2>
         <p>${esc(neu.beschreibung)}</p>
         ${grafikFigur(gNeu, { tiefe: '', csv: csvNeu })}
-        <p><a href="beitrag/${neu.slug}.html">Artikel lesen</a></p>
+        <p class="knoepfe"><a class="knopf" href="beitrag/${neu.slug}.html">Artikel lesen</a></p>
       </section>
 ` : ''}${artikel.length ? `      <h2>Zuletzt erschienen</h2>
       <ul class="liste kurz">

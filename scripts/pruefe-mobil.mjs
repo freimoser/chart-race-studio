@@ -1,10 +1,10 @@
 /*
- * Mobilprüfung: lädt jede Seite in einem schmalen Telefon-Viewport (360 × 780, Touch) und meldet,
+ * Mobilprüfung: lädt jede Seite in sieben Breiten vom kleinen Telefon bis zum Rechner und meldet,
  * was dort kaputtgeht – waagrechtes Scrollen der ganzen Seite, Elemente, die rechts aus dem Bild
  * ragen, zu kleine Schrift und zu kleine Tippziele. Optional ein Bildschirmfoto je Seite.
  *
  *   npm run dev                       (läuft auf :5173)
- *   node scripts/pruefe-mobil.mjs     [--fotos ordner] [--basis http://localhost:5173/]
+ *   node scripts/pruefe-mobil.mjs     [--fotos ordner] [--basis http://localhost:5173/] [--breite 360 | --breiten 320,768]
  *
  * Gemessen wird im Browser, nicht im Quelltext: Ob eine Tabelle überläuft, hängt an Schrift, Text
  * und Viewport zusammen. Exit 1, sobald eine Seite waagrecht scrollt oder etwas aus dem Bild ragt.
@@ -17,7 +17,8 @@ import { PROFIL, sitePfad } from './lib/site.mjs'
 const arg = (name, std) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : std }
 const BASIS = arg('--basis', 'http://localhost:5173/').replace(/\/?$/, '/')
 const FOTOS = arg('--fotos', '')
-const BREITE = Number(arg('--breite', 360))
+// Kleines iPhone SE, übliches Android, großes iPhone, Telefon quer, Tablet hoch, Tablet quer, Rechner.
+const BREITEN = String(arg('--breiten', arg('--breite', '320,360,430,740,768,1024,1440'))).split(',').map(Number)
 const MARKE = JSON.parse(fs.readFileSync(sitePfad('content/legal.json'), 'utf8')).siteName
 
 // Alle statischen Seiten aus den Indizes, dazu Studio und Plan in ihren Zuständen.
@@ -66,35 +67,66 @@ const MESSUNG = `(() => {
   return { scrollt: document.documentElement.scrollWidth > vw + 1, breite: document.documentElement.scrollWidth, vw, ueberstand: ueberstand.slice(0, 8), klein: klein.slice(0, 6), tippen: tippen.slice(0, 6) }
 })()`
 
-const b = await starteChrome({ breite: BREITE, hoehe: 780, skala: 2, mobil: true, port: 9344 })
+// Mehrere Breiten in einem Lauf: Die Seiten werden auf mehrere Chrome-Fenster verteilt, damit alle Geräte zusammen
+// kaum länger dauern als früher eines. Zu viele Fenster verfälschen die Messung (Seiten sind dann nicht fertig).
+const FENSTER = Math.max(1, Number(arg('--fenster', 5)))
+const aufgaben = BREITEN.flatMap((breite) => SEITEN.map(([name, pfad]) => ({ breite, name, pfad })))
+const ergebnis = new Map(BREITEN.map((x) => [x, []]))
+const hoeheVon = (breite) => (breite >= 1024 ? 900 : breite >= 640 && breite < 768 ? 360 : 780) // 640–767: Telefon im Querformat
 let fehler = 0
-try {
-  for (const [name, pfad] of SEITEN) {
-    await b.oeffne(BASIS + pfad, { warteMs: pfad.startsWith('studio') ? 2500 : 900 })
-    // Unter der Basisadresse kann ein ganz anderes Projekt laufen (etwa ein fremder Entwicklungsserver auf :5173).
-    // Dann misst die Prüfung fremde Seiten und meldet deren Fehler als unsere. Deshalb zuerst die Marke prüfen.
-    if (name === 'start' && !(await b.js(`document.body.innerText.includes(${JSON.stringify(MARKE)})`))) {
-      console.error(`Unter ${BASIS} läuft nicht „${MARKE}“. Passenden Server starten oder --basis setzen (etwa http://localhost:4174/).`)
-      process.exitCode = 2
-      break
+let jsFehler = 0
+let abbruch = false
+
+async function fenster(nr) {
+  const b = await starteChrome({ breite: BREITEN[0], hoehe: 780, skala: 2, mobil: true, port: 9344 + nr })
+  try {
+    while (!abbruch && aufgaben.length) {
+      const { breite, name, pfad } = aufgaben.shift()
+      const hoehe = hoeheVon(breite)
+      const mobil = breite < 1024
+      await b.cdp('Emulation.setDeviceMetricsOverride', { width: breite, height: hoehe, deviceScaleFactor: 2, mobile: mobil })
+      await b.oeffne(BASIS + pfad, { warteMs: pfad.startsWith('studio') ? 2500 : 500 })
+      // Unter der Basisadresse kann ein ganz anderes Projekt laufen (etwa ein fremder Entwicklungsserver auf :5173).
+      // Dann misst die Prüfung fremde Seiten und meldet deren Fehler als unsere. Deshalb zuerst die Marke prüfen.
+      if (name === 'start' && !(await b.js(`document.body.innerText.includes(${JSON.stringify(MARKE)})`))) {
+        console.error(`Unter ${BASIS} läuft nicht „${MARKE}“. Passenden Server starten oder --basis setzen (etwa http://localhost:4174/).`)
+        process.exitCode = 2
+        abbruch = true
+        break
+      }
+      const m = await b.js(MESSUNG)
+      // Kopfzeile nach dem Scrollen: Was stehen bleibt, fehlt dem Inhalt (30.12.2026: 100 Pixel auf dem Telefon).
+      const klebt = mobil ? await b.js(`(async () => { scrollTo(0, 600); await new Promise((r) => setTimeout(r, 120)); const h = document.querySelector('header.site'); const x = h && scrollY > 200 ? Math.round(h.getBoundingClientRect().bottom) : 0; scrollTo(0, 0); return x })()`) : 0
+      const kaputt = m.scrollt || m.ueberstand.length || klebt > 64
+      if (kaputt) fehler++
+      const zeilen = [`${kaputt ? '✗' : '✓'} ${name}${m.scrollt ? `  scrollt waagrecht (${m.breite} > ${m.vw}px)` : ''}`]
+      for (const u of m.ueberstand) zeilen.push(`    ragt hinaus: ${u}`)
+      if (klebt > 64) zeilen.push(`    Kopfzeile verdeckt beim Scrollen ${klebt}px (höchstens 64)`)
+      if (mobil) {
+        for (const k of m.klein) zeilen.push(`    Hinweis, Schrift < 11px: ${k}`)
+        for (const t of m.tippen) zeilen.push(`    Hinweis, Tippziel < 32px: ${t}`)
+      }
+      ergebnis.get(breite).push({ name, zeilen, auffaellig: zeilen.length > 1 || kaputt })
+      if (FOTOS) {
+        const ganz = await b.js('Math.min(document.documentElement.scrollHeight, 6000)')
+        await b.cdp('Emulation.setDeviceMetricsOverride', { width: breite, height: ganz, deviceScaleFactor: 1, mobile: mobil })
+        await b.warte(300)
+        await b.foto(path.join(FOTOS, BREITEN.length > 1 ? String(breite) : '', `${name}.png`))
+      }
     }
-    const m = await b.js(MESSUNG)
-    const kaputt = m.scrollt || m.ueberstand.length
-    if (kaputt) fehler++
-    console.log(`${kaputt ? '✗' : '✓'} ${name}${m.scrollt ? `  scrollt waagrecht (${m.breite} > ${m.vw}px)` : ''}`)
-    for (const u of m.ueberstand) console.log(`    ragt hinaus: ${u}`)
-    for (const k of m.klein) console.log(`    Hinweis, Schrift < 11px: ${k}`)
-    for (const t of m.tippen) console.log(`    Hinweis, Tippziel < 32px: ${t}`)
-    if (FOTOS) {
-      const hoehe = await b.js('Math.min(document.documentElement.scrollHeight, 6000)')
-      await b.cdp('Emulation.setDeviceMetricsOverride', { width: BREITE, height: hoehe, deviceScaleFactor: 1, mobile: true })
-      await b.warte(300)
-      await b.foto(path.join(FOTOS, `${name}.png`))
-      await b.cdp('Emulation.setDeviceMetricsOverride', { width: BREITE, height: 780, deviceScaleFactor: 2, mobile: true })
-    }
+    jsFehler += b.fehler().length
+  } finally { await b.ende() }
+}
+
+await Promise.all(Array.from({ length: Math.min(FENSTER, aufgaben.length) }, (_, i) => fenster(i)))
+const folge = new Map(SEITEN.map(([name], i) => [name, i]))
+if (!process.exitCode) {
+  for (const [breite, seiten] of ergebnis) {
+    seiten.sort((x, y) => folge.get(x.name) - folge.get(y.name))
+    console.log(`\n${breite}px: ${seiten.length} Seiten`)
+    for (const x of seiten) if (BREITEN.length === 1 || x.auffaellig) console.log(x.zeilen.join('\n'))
   }
-  const js = b.fehler()
-  if (js.length) console.log(`\nJavaScript-Fehler: ${js.length}`)
-} finally { await b.ende() }
-if (!process.exitCode) console.log(fehler ? `\n${fehler} Seiten mit Problemen auf ${BREITE}px.` : `\nAlle Seiten auf ${BREITE}px ohne Überlauf.`)
+  if (jsFehler) console.log(`\nJavaScript-Fehler: ${jsFehler}`)
+  console.log(fehler ? `\n${fehler} Messungen mit Problemen (${BREITEN.join(', ')}px).` : `\nAlle Seiten auf ${BREITEN.join(', ')}px ohne Überlauf.`)
+}
 process.exit(process.exitCode || (fehler ? 1 : 0))

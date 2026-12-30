@@ -6,10 +6,14 @@
    (Studio auf dem Desktop) um dessen Breite nach rechts. */
 html { scrollbar-gutter: stable; }
 
+/* Höhe des Teils der Kopfzeile, der beim Scrollen stehen bleibt. Danach richten sich Sprungziele (article.css) und
+   die mitlaufenden Reiter im Studio (App.tsx). */
+:root { --kopf-klebt: 3.25rem; }
+
 /* Kopfzeile bleibt beim Scrollen stehen. Nur Navigation – Impressum und Datenschutz stehen im Fuß.
    Etwas breiter als der Text, damit Zeichen, Navigation und Studio-Knopf in eine Zeile passen. */
 header.site { line-height: 1.4; font-family: var(--brand-font); position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--brand-line);
-  background: color-mix(in srgb, var(--brand-surface) 92%, transparent); backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px); }
+  background: color-mix(in srgb, var(--brand-surface) 97%, transparent); backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px); }
 header.site .wrap { max-width: 56rem; margin: 0 auto; padding: 0.6rem 1.25rem; display: flex; gap: 0.5rem 1.5rem; align-items: center; }
 header.site a { color: var(--brand-ink-muted); text-decoration: none; font-size: 0.875rem; white-space: nowrap; }
 header.site a:hover { color: var(--brand-ink); }
@@ -23,6 +27,10 @@ header.site .studio:hover { color: #fff; background: var(--brand-primary); borde
 /* Schmal: Zeichen oben, die Navigation darunter in einer Zeile. Der Redaktionsplan steht dort nicht
    (er ist im Fuß), damit die Zeile auf 360 Pixel passt. Tippziele mindestens 44 Pixel hoch (SEO-Audit 25.11.2026, vorher 36). */
 @media (max-width: 40rem) {
+  /* Beim Scrollen bleibt nur die Navigation stehen, die Zeile mit dem Zeichen rutscht hinaus: vorher belegte der Kopf
+     dauerhaft 100 Pixel. Deckend, damit kein Text durchscheint. */
+  :root { --kopf-klebt: 3rem; }
+  header.site { top: -3.2rem; background: var(--brand-surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
   header.site .wrap { flex-wrap: wrap; padding: 0.55rem 1rem 0; }
   header.site nav { order: 3; width: 100%; overflow-x: auto; gap: 1.1rem; padding: 0.1rem 0 0.15rem; scrollbar-width: none; }
   header.site nav::-webkit-scrollbar { display: none; }
@@ -32,4 +40,15 @@ header.site .studio:hover { color: #fff; background: var(--brand-primary); borde
   header.site nav .studio { border: 0; padding: 0.5rem 0; min-height: 44px; border-radius: 0; color: var(--brand-ink-muted); font-weight: 400; }
   header.site nav .studio:hover { background: none; color: var(--brand-ink); }
   header.site .marke { padding: 0.25rem 0; }
+}
+
+/* Telefon im Querformat und Tablets: dieselben Tippziele wie hochkant. */
+@media (min-width: 40.01rem) and (pointer: coarse) {
+  header.site .wrap { padding-top: 0.2rem; padding-bottom: 0.2rem; }
+  header.site .marke, header.site nav a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+/* Sehr niedrige Fenster (Telefon quer): Der Kopf scrollt mit, der Platz gehört dem Inhalt. */
+@media (max-height: 30rem) {
+  :root { --kopf-klebt: 0rem; }
+  header.site { position: static; }
 }

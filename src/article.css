@@ -20,9 +20,9 @@ body {
   font-feature-settings: 'tnum' 1;
 }
 .wrap { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
-@media (max-width: 40rem) { .brotkrumen a { display: inline-block; padding: 0.75rem 0; } .liste.themen li > a:first-child { display: inline-block; padding: 0.7rem 0; } }
+@media (max-width: 40rem) { .liste.themen li > a:first-child { display: inline-block; padding: 0.7rem 0; } }
 /* Sprungziele nicht unter der Kopfzeile verstecken */
-h2[id], h3[id], [id] { scroll-margin-top: 4.5rem; }
+[id] { scroll-margin-top: calc(var(--kopf-klebt) + 1rem); }
 
 footer.seite { border-top: 1px solid var(--brand-line); background: var(--brand-surface); }
 footer.seite .wrap { padding: 1.5rem 1.25rem 2rem; font-size: 0.8125rem; }
@@ -46,10 +46,46 @@ p { margin: 0.75rem 0; }
 .brotkrumen ol { list-style: none; margin: 0 0 0.25rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0 0.4rem; font-size: 0.8125rem; color: var(--brand-ink-muted); }
 .brotkrumen li + li::before { content: "›"; margin-right: 0.4rem; }
 .brotkrumen a { color: inherit; }
+/* Telefon: eine Zeile, das Ende wird gekürzt. Vorher brach die letzte Stufe mit großer Lücke um. */
+@media (max-width: 40rem) {
+  .brotkrumen ol { flex-wrap: nowrap; margin: -0.75rem 0 0; }
+  .brotkrumen li { flex: none; margin: 0; }
+  .brotkrumen li:last-child { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0.75rem 0; }
+  .brotkrumen a { display: inline-block; padding: 0.75rem 0; }
+  .brotkrumen li:last-child a { display: inline; padding: 0; }
+}
+
+/* Inhaltsverzeichnis im Artikel (scripts/build-artikel.mjs, inhaltsverzeichnis) */
+.inhalt { margin: 1.25rem 0; border: 1px solid var(--brand-line); border-radius: var(--brand-radius); background: var(--brand-surface); font-size: 0.9375rem; }
+.inhalt summary { padding: 0.65rem 1rem; min-height: 44px; font-weight: 600; color: var(--brand-ink); cursor: pointer; }
+.inhalt ol { list-style: none; margin: 0; padding: 0 1rem 0.5rem; }
+.inhalt li { margin: 0; border-top: 1px solid var(--brand-line); }
+.inhalt a { display: block; padding: 0.6rem 0; line-height: 1.4; color: var(--brand-ink-muted); text-decoration: none; }
+.inhalt a:hover { color: var(--brand-primary); }
+/* Breit: links neben der Textspalte und mitlaufend. Der negative Rand hebt die eigene Breite auf, der Text fließt nicht darum. */
+@media (min-width: 75rem) {
+  .inhalt { float: left; width: 14rem; margin: 0.35rem 0 0 -16.5rem; border: 0; background: none; position: sticky; top: calc(var(--kopf-klebt) + 1.5rem); max-height: calc(100vh - var(--kopf-klebt) - 3rem); overflow-y: auto; font-size: 0.8125rem; }
+  .inhalt summary { list-style: none; min-height: 0; padding: 0 0 0.5rem; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brand-ink-muted); }
+  .inhalt summary::-webkit-details-marker { display: none; }
+  .inhalt ol { padding: 0; }
+  .inhalt a { padding: 0.45rem 0; }
+}
+
+/* Themen-Sprungmarken auf der Artikelübersicht */
+.sprung ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; }
+.sprung li { margin: 0; }
+.sprung a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0.3rem 0.9rem; border: 1px solid var(--brand-line); border-radius: 999px; background: var(--brand-surface); color: var(--brand-ink); font-size: 0.875rem; font-weight: 500; text-decoration: none; }
+.sprung a:hover { border-color: var(--brand-primary); color: var(--brand-primary); }
+.sprung span { color: var(--brand-ink-muted); font-weight: 400; }
 a { color: var(--brand-primary); }
 strong { color: var(--brand-ink); }
 table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.9375rem; }
-.scroll { overflow-x: auto; }
+/* Breite Tabellen scrollen in ihrem Rahmen; ein Schatten am Rand zeigt, dass dort noch etwas kommt. */
+.scroll { overflow-x: auto; background:
+  linear-gradient(to right, var(--brand-bg) 30%, transparent) left / 2rem 100% no-repeat local,
+  linear-gradient(to left, var(--brand-bg) 30%, transparent) right / 2rem 100% no-repeat local,
+  linear-gradient(to right, rgba(15, 40, 45, 0.18), transparent) left / 0.7rem 100% no-repeat scroll,
+  linear-gradient(to left, rgba(15, 40, 45, 0.18), transparent) right / 0.7rem 100% no-repeat scroll; }
 th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--brand-line); }
 th { color: var(--brand-ink); font-weight: 600; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
@@ -134,7 +170,7 @@ pre code { background: none; padding: 0; font-size: inherit; white-space: pre; }
 .kz-wert { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--brand-ink); }
 .kz-text { font-size: 0.8125rem; color: var(--brand-ink-muted); }
 .kz:hover .kz-text { color: var(--brand-ink); }
-.kz-jahr { font-size: 0.75rem; color: var(--brand-ink-muted); }
+.kz-jahr { margin-top: auto; font-size: 0.75rem; color: var(--brand-ink-muted); }
 .kz-band { margin: 1.25rem -1.25rem 0; }
 .kz-band ul { display: flex; gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0.25rem 1.25rem 0.75rem; scrollbar-width: thin; }
 .kz-band li { flex: 0 0 11.5rem; scroll-snap-align: start; }
@@ -181,14 +217,6 @@ pre code { background: none; padding: 0; font-size: inherit; white-space: pre; }
 .einwilligung a { color: inherit; text-decoration: underline; }
 .einwilligung .wahl { display: flex; gap: 0.5rem; }
 .einwilligung .wahl .knopf { flex: 1; justify-content: center; cursor: pointer; font-family: inherit; border: 0; }
-/* Auf dem Handy kompakter: das Banner deckte bis zu 30 % des Bildschirms ab (SEO-Audit 25.11.2026). Text bleibt vollständig. */
-@media (max-width: 639px) {
-  .einwilligung { padding: 0.6rem 0; }
-  .einwilligung .wrap { gap: 0.5rem; }
-  .einwilligung p { font-size: 0.78rem; line-height: 1.4; margin: 0.1rem 0; }
-  .einwilligung p strong { font-size: 0.82rem; }
-  .einwilligung .wahl .knopf { min-height: 44px; padding-top: 0.45rem; padding-bottom: 0.45rem; }
-}
 @media (min-width: 640px) {
   .einwilligung .wrap { flex-direction: row; align-items: center; }
   .einwilligung .text { flex: 1; }
@@ -206,7 +234,7 @@ figure.video video { display: block; width: 100%; height: auto; border-radius: 1
   .einwilligung .wrap { gap: 0.5rem; }
   .einwilligung p { font-size: 0.75rem; line-height: 1.4; margin: 0.1rem 0; }
   .einwilligung p strong { font-size: 0.8125rem; }
-  .einwilligung .wahl .knopf { min-height: 2.25rem; padding: 0.35rem 0.8rem; }
+  .einwilligung .wahl .knopf { min-height: 44px; padding: 0.35rem 0.8rem; }
 }
 /* Zitiervorschlag im Kasten unter dem Artikel; die Adresse darf auf dem Handy umbrechen. */
 .zitieren { font-size: 0.8125rem; color: var(--brand-ink-muted); }
