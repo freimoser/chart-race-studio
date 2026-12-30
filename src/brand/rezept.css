@@ -1,0 +1,68 @@
+/*
+ * Farbrichtung „rezept“ (Humanmedizin in Zahlen): Gestaltung der Seiten über die Farben aus tokens.css hinaus.
+ * Idee: das Rezeptformular der Arztpraxis. Rosa Grund, Stempelblau, Felder mit feinen Linien, die Beschriftung klein
+ * über dem Wert. Alles hinter [data-brand='rezept'], die anderen Farbrichtungen bleiben unberührt.
+ * Regeln: sites/humanmedizin/docs/DESIGN.md. Der Kopf steht in src/kopf.css, weil ihn auch das Studio trägt.
+ */
+
+[data-brand='rezept'] :focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 2px; border-radius: 2px; }
+[data-brand='rezept'] ::selection { background: var(--rezept-rosa); }
+
+/* Schrift */
+[data-brand='rezept'] body { line-height: 1.6; }
+[data-brand='rezept'] h1 { font-size: clamp(1.8rem, 1.35rem + 1.9vw, 2.6rem); line-height: 1.12; letter-spacing: -0.025em; text-wrap: balance; color: var(--brand-primary-strong); }
+[data-brand='rezept'] h2 { font-size: 1.45rem; line-height: 1.25; letter-spacing: -0.012em; text-wrap: balance; }
+[data-brand='rezept'] h3 { font-size: 1.0625rem; line-height: 1.4; }
+[data-brand='rezept'] main a:not(.knopf, .kz) { text-decoration-color: var(--rezept-rosa-linie); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+[data-brand='rezept'] main a:not(.knopf, .kz):hover { text-decoration-color: currentColor; }
+
+/* Auftakt der Startseite: Rosa über die volle Breite, ohne eigenen Rahmen im Markup */
+[data-brand='rezept'] .auftakt { position: relative; margin-top: -1.5rem; padding: 2.5rem 0 2rem; background: var(--rezept-rosa); box-shadow: 0 0 0 100vmax var(--rezept-rosa); clip-path: inset(0 -100vmax); }
+[data-brand='rezept'] .auftakt h1 { margin-top: 0; }
+[data-brand='rezept'] .auftakt .lead { margin-bottom: 0; }
+
+/* Kennzahlen als Formularfelder: Beschriftung klein oben, darunter die Zahl, Felder teilen sich die Linie */
+[data-brand='rezept'] .kz { gap: 0.15rem; padding: 0.5rem 0.75rem 0.6rem; border-color: var(--rezept-rosa-linie); border-radius: 0; box-shadow: none; }
+[data-brand='rezept'] .kz-wert { font-size: 1.6rem; font-weight: 600; color: var(--brand-primary); }
+[data-brand='rezept'] .kz-text { line-height: 1.35; }
+[data-brand='rezept'] .kz-jahr { padding-top: 0.2rem; }
+[data-brand='rezept'] .kz:hover { background: var(--brand-surface-2); border-color: var(--rezept-rosa-linie); box-shadow: inset 0 -3px 0 var(--brand-primary); }
+[data-brand='rezept'] .leiste li + li { margin-top: -1px; }
+[data-brand='rezept'] .leiste-titel { letter-spacing: 0; text-transform: none; font-size: 0.8125rem; color: var(--brand-ink); }
+[data-brand='rezept'] .kz-band ul { gap: 0; scrollbar-color: var(--rezept-rosa-linie) transparent; }
+[data-brand='rezept'] .kz-band li + li { margin-left: -1px; }
+@media (min-width: 75rem) { [data-brand='rezept'] .leiste { position: relative; z-index: 1; } }
+@media (min-width: 75rem) and (min-height: 56rem) { [data-brand='rezept'] .leiste { position: sticky; } }
+
+/* Tabellen wie ein Vordruck: Kopfzeile in Rosa, feine Linien */
+[data-brand='rezept'] table { border-top: 2px solid var(--rezept-rosa-linie); }
+[data-brand='rezept'] thead th { background: var(--brand-surface-2); font-size: 0.875em; line-height: 1.35; vertical-align: bottom; }
+[data-brand='rezept'] tbody tr:hover td { background: color-mix(in srgb, var(--brand-surface-2) 60%, transparent); }
+[data-brand='rezept'] td.num { color: var(--brand-ink); }
+
+/* Der Auftakt trennt schon, eine Linie darunter wäre doppelt. */
+[data-brand='rezept'] .auftakt ~ .neu { border-top: 0; margin-top: 1rem; }
+
+/* Kästen */
+[data-brand='rezept'] :is(.note, .kasten, .selbst) { border: 1px solid var(--brand-line); }
+[data-brand='rezept'] .warnung { border: 1px solid #ecd28a; border-radius: var(--brand-radius); background: var(--rezept-gelb); }
+[data-brand='rezept'] .sprung a { border-radius: var(--brand-radius); }
+[data-brand='rezept'] .liste a { color: var(--brand-primary-strong); }
+[data-brand='rezept'] blockquote { font-style: normal; border-left-color: var(--rezept-rosa-linie); }
+
+/* Grafik: ein Feld auf der Seite, kein schwebendes Blatt */
+[data-brand='rezept'] .grafik-rahmen { box-shadow: 0 0 0 1px var(--rezept-rosa-linie); }
+[data-brand='rezept'] .knopf { border-radius: var(--brand-radius); }
+
+/* Fuß in Stempelblau */
+[data-brand='rezept'] footer.seite { margin-top: 2rem; border-top: 0; background: var(--brand-primary-strong); }
+[data-brand='rezept'] footer.seite :is(p, a, button[data-consent-reset]) { color: #dfe2f7; }
+[data-brand='rezept'] footer.seite :is(strong, a:hover) { color: #fff; }
+[data-brand='rezept'] footer.seite :focus-visible { outline-color: #fff; }
+
+@media (max-width: 40rem) {
+  [data-brand='rezept'] .auftakt { padding: 1.75rem 0 1.5rem; }
+  [data-brand='rezept'] h2 { font-size: 1.3rem; }
+  [data-brand='rezept'] .grafik-rahmen { box-shadow: 0 1px 0 var(--rezept-rosa-linie), 0 -1px 0 var(--rezept-rosa-linie); }
+}
+@media (prefers-reduced-motion: reduce) { [data-brand='rezept'] .kz { transition: none; } }

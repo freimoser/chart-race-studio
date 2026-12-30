@@ -52,3 +52,11 @@ header.site .studio:hover { color: #fff; background: var(--brand-primary); borde
   :root { --kopf-klebt: 0rem; }
   header.site { position: static; }
 }
+
+/* Farbrichtung „rezept“: Streifen in Rezeptrosa, derselbe wie über jeder Grafik (--stage-band) */
+[data-brand='rezept'] header.site { border-top: 6px solid var(--stage-band); background: var(--brand-surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+[data-brand='rezept'] header.site .marke { font-size: 1rem; }
+[data-brand='rezept'] header.site nav a { padding-block: 0.3rem; border-block: 2px solid transparent; }
+[data-brand='rezept'] header.site nav a:hover { border-bottom-color: var(--rezept-rosa-linie); }
+[data-brand='rezept'] header.site nav a[aria-current] { color: var(--brand-primary-strong); border-bottom-color: var(--brand-primary); }
+@media (max-width: 40rem) { [data-brand='rezept'] header.site { top: -3.55rem; } }

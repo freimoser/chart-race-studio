@@ -1,10 +1,12 @@
 /*
- * Branding-Tokens für Thomas Freimoser – drei Richtungen, umschaltbar über
+ * Branding-Tokens für Thomas Freimoser – vier Richtungen, umschaltbar über
  * data-brand am <html>. Alle Farben/Schriften nur hier ändern.
  *
  *  klar      – Inter, Petrol + warmes Orange, kühle Neutrals (Standard)
  *  editorial – IBM Plex Sans, Anthrazit + Bernstein, Papierton
  *  signal    – Manrope, Tiefblau + Smaragd, klare Technik-Anmutung
+ *  rezept    – IBM Plex Sans, Stempelblau auf Rezeptrosa, Formularlinien (Humanmedizin in Zahlen; Regeln in
+ *              sites/humanmedizin/docs/DESIGN.md, Gestaltung der Seiten in src/brand/rezept.css)
  */
 /*
  * Ersatzschrift mit den Maßen von Inter: Bis die Webfont geladen ist, steht der Text in Arial, gestreckt auf
@@ -98,4 +100,52 @@
   --stage-bg-dark: #0d1220;
   --stage-fg-dark: #eef2f9;
   --stage-muted-dark: #98a4bf;
+}
+/* Ersatzschrift mit den Maßen von IBM Plex Sans, wie oben: Breite im Browser gegen Arial gemessen (31.12.2026), Oberlänge
+   1025/1000, Unterlänge 275/1000 Einheiten, geteilt durch size-adjust. */
+@font-face {
+  font-family: 'Plex Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Roboto');
+  ascent-override: 100.9%;
+  descent-override: 27.1%;
+  line-gap-override: 0%;
+  size-adjust: 101.6%;
+}
+[data-brand='rezept'] {
+  --brand-font: 'IBM Plex Sans Variable', 'IBM Plex Sans', 'Plex Fallback', system-ui, sans-serif;
+  /* Stempelblau: alles, was handelt (Links, Knöpfe), und die Zahlen */
+  --brand-primary: #2c46c8;
+  --brand-primary-strong: #1d2b86;
+  /* Kräftiges Rosa: trägt weiße Schrift (5,9:1) */
+  --brand-accent: #b5305f;
+  --brand-accent-soft: #fde8ed;
+  --brand-ink: #1a1c3a;
+  --brand-ink-muted: #565a7a;
+  --brand-ink-faint: #6b6e8c;
+  /* Formularlinie */
+  --brand-line: #efcdd6;
+  --brand-surface: #ffffff;
+  --brand-surface-2: #fdf1f4;
+  --brand-bg: #ffffff;
+  --brand-radius: 4px;
+  /* Rezeptrosa: Auftakt der Startseite, Streifen über Seite und Grafik */
+  --rezept-rosa: #fad7df;
+  --rezept-rosa-linie: #eba9ba;
+  --rezept-gelb: #fdf3d6;
+  --zeichen-akzent: #f39ab5;
+  --stage-bg-light: #ffffff;
+  --stage-fg-light: #1a1c3a;
+  --stage-muted-light: #565a7a;
+  --stage-date-light: #2c46c8;
+  --stage-bg-dark: #14152b;
+  --stage-fg-dark: #f6f0f4;
+  --stage-muted-dark: #a9abc6;
+  --stage-date-dark: #f39ab5;
+  --stage-band: #f5b9c7;
+  --chart-achse-light: #6b6e8c;
+  --chart-gitter-light: #f1e3e8;
+  --chart-text-light: #1a1c3a;
+  --chart-achse-dark: #a9abc6;
+  --chart-gitter-dark: #34365a;
+  --chart-text-dark: #f6f0f4;
 }

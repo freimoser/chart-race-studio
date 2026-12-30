@@ -4,6 +4,7 @@ import type { ChartSettings } from '../settings'
 import { paletteColor } from '../palettes'
 import type { ChartInput } from './types'
 import type { Rect } from '../layout'
+import { diagrammToene } from '../stageColors'
 import { istSumme } from './summen'
 
 /**
@@ -37,6 +38,7 @@ export function prepareChartInput(ds: Dataset, s: ChartSettings, chart: Rect, la
     labelSize,
     fontFamily,
     theme: s.theme,
+    toene: diagrammToene(s.theme),
     numberFormat: { decimals: s.decimals, thousands: s.thousands, prefix: s.prefix, suffix: s.suffix, locale: 'de-DE', compact: s.compact },
     secondaryAxis: s.chartType === 'line' || s.chartType === 'combo' ? s.secondaryAxis.filter((n) => ds.names.includes(n)) : [],
     gestrichelt: s.chartType === 'line' ? (s.gestrichelt ?? []).filter((n) => ds.names.includes(n)) : [],

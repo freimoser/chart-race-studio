@@ -7,6 +7,7 @@
 @import '@fontsource/ibm-plex-sans/600.css';
 @import '@fontsource/ibm-plex-sans/700.css';
 @import '@fontsource-variable/manrope/index.css';
+@import '@fontsource-variable/ibm-plex-sans/index.css';
 
 @theme inline {
   --font-sans: var(--brand-font);
@@ -55,6 +56,10 @@ body {
 .seg > button[aria-pressed='true'] { @apply bg-primary text-white; }
 input[type='range'] { accent-color: var(--brand-primary); }
 input[type='color'] { @apply h-8 w-8 cursor-pointer rounded border border-line bg-transparent p-0; }
+
+/* Die eingebettete Grafik füllt ihren Rahmen genau: kein freigehaltener Platz für einen Scrollbalken (kopf.css), sonst
+   bleibt rechts ein leerer Streifen und die Bühne passt nicht auf das Standbild darunter. */
+html.eingebettet { scrollbar-gutter: auto; overflow: hidden; }
 
 /* Racing-bars: keine Bedienelemente/Overlays */
 .controls, .overlay { display: none !important; }

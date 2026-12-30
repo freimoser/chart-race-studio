@@ -15,7 +15,8 @@ import { PROFIL } from './lib/site.mjs'
 const URL = process.env.STUDIO_URL ?? 'http://localhost:5173/studio/'
 // Ohne Argument alle Datensätze aus dem Profil der Seite (SITE=…, Entwicklungsserver mit derselben Seite).
 const DATENSAETZE = process.argv.slice(2).length ? process.argv.slice(2) : PROFIL.glaetteDatensaetze
-const b = await starteChrome({ breite: 1440, hoehe: 1000, skala: 1 })
+// CHROME_PORT trennt mehrere Läufe, die sich die Datensätze teilen und gleichzeitig laufen.
+const b = await starteChrome({ breite: 1440, hoehe: 1000, skala: 1, port: Number(process.env.CHROME_PORT ?? 9333) })
 let fehler = 0
 try {
   for (const id of DATENSAETZE) {

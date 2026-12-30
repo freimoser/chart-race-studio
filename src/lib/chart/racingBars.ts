@@ -122,8 +122,8 @@ ${sel} svg text.valueLabel { font-weight: 500; }
 ${sel} svg rect.bar { rx: ${rx}px; ry: ${rx}px; }
 ${sel} svg circle { transform: scale(${iconScale}); transform-box: fill-box; transform-origin: center; }
 ${sel} svg .xAxis .domain { display: none; }
-${sel} svg .xAxis .tick line { stroke: ${input.theme === 'dark' ? '#3a3f45' : '#dfe3e8'}; }
-${sel} svg .xAxis .tick text { fill: ${input.theme === 'dark' ? '#9aa3ad' : '#7a828c'}; }
+${sel} svg .xAxis .tick line { stroke: ${input.toene.teilung}; }
+${sel} svg .xAxis .tick text { fill: ${input.toene.achse}; }
 ${sel} .controls, ${sel} .overlay { display: none !important; }
 `
 }

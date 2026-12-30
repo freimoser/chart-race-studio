@@ -1,6 +1,7 @@
 // Lädt das Stylesheet der Artikelseiten. Der Inhalt steht statisch im HTML,
 // damit er ohne JavaScript und für Crawler im Quelltext steht.
 import './article.css'
+import './brand/rezept.css'
 import { FEATURES } from '@/content/features'
 import { starteEinwilligung } from '@/lib/consent'
 import { grafikenBeobachten } from '@/lib/grafik-laden'

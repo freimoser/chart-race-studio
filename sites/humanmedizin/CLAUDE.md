@@ -37,7 +37,8 @@ bei Posts mit dem live geprüften Artikel-Link ohne `.html` (wie bei der Schwest
 - Datensätze: `sites/humanmedizin/samples/index.ts`, Rohdaten `sites/humanmedizin/data/raw/`, Generator
   `sites/humanmedizin/scripts/build-samples.mjs` (`npm run daten`)
 - Handgeschriebene Seiten (Praxisverwaltungssysteme, Datenherkunft, Über das Projekt): `sites/humanmedizin/seiten/`
-- Farbrichtung `signal` (Tiefblau `#14213d`, Smaragd `#2a9d8f`, Manrope). Wasserzeichen `humanmedizin-in-zahlen.org`.
+- Farbrichtung `rezept` (Stempelblau `#2c46c8`, Rezeptrosa `#fad7df`, IBM Plex Sans); Vorgaben für Seite und Diagramme:
+  `sites/humanmedizin/docs/DESIGN.md`. Serienfarben nur aus `sites/humanmedizin/farben.ts`. Wasserzeichen `humanmedizin-in-zahlen.org`.
 - Studio: Auf dieser Seite `noindex` (es ist auf der Tiermedizin indexiert), das Datenformat verlinkt auf die
   Schwesterseite. Kein doppelter Inhalt zwischen den Domains.
 

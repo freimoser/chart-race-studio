@@ -32,13 +32,15 @@ const L = JSON.parse(fs.readFileSync(sitePfad('content/legal.json'), 'utf8'))
 const INDEX = JSON.parse(fs.readFileSync(sitePfad('content/artikel-index.json'), 'utf8'))
 const F = PROFIL.og.farben
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-const FONT = pathToFileURL(path.resolve('node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2')).href
+// Schrift der Farbrichtung der Seite, wie in src/brand/tokens.css.
+const SCHRIFT = { klar: 'inter', signal: 'manrope', rezept: 'ibm-plex-sans' }[PROFIL.marke] ?? 'inter'
+const FONT = pathToFileURL(path.resolve(`node_modules/@fontsource-variable/${SCHRIFT}/files/${SCHRIFT}-latin-wght-normal.woff2`)).href
 
 function karte({ oben, titel, text }) {
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
-@font-face { font-family: Inter; src: url('${FONT}') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: Marke; src: url('${FONT}') format('woff2'); font-weight: 100 900; }
 * { margin: 0; box-sizing: border-box; }
-body { width: 1200px; height: 630px; font-family: Inter, sans-serif; background: ${F.grund}; color: #fff;
+body { width: 1200px; height: 630px; font-family: Marke, sans-serif; background: ${F.grund}; color: ${F.titel ?? '#fff'};
   padding: 72px 80px; display: flex; flex-direction: column; font-feature-settings: 'tnum' 1; }
 .oben { font-size: 26px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: ${F.hell}; }
 h1 { margin-top: 28px; font-size: ${titel.length > 55 ? 58 : 66}px; line-height: 1.08; font-weight: 750; letter-spacing: -0.02em; }

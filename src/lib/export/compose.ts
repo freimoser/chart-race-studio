@@ -1,7 +1,16 @@
 import type { StageLayout } from '../layout'
 import type { ChartSettings } from '../settings'
 
-export interface StageColors { bg: string; fg: string; muted: string; accent: string }
+export interface StageColors {
+  bg: string; fg: string; muted: string; accent: string
+  /** Farbe der Jahreszahl; leer = Textfarbe, leicht zurückgenommen. */
+  date?: string
+  /** Streifen am oberen Rand als Kennzeichen der Farbrichtung; leer = keiner. */
+  band?: string
+}
+
+/** Höhe des Streifens am oberen Rand: gleich in Vorschau und Export. */
+export const bandHoehe = (hoehe: number) => Math.round(hoehe * 0.014)
 
 /** Zeichnet Hintergrund, Texte und Wasserzeichen – exakt wie die DOM-Vorschau. */
 export function drawChrome(
@@ -17,6 +26,10 @@ export function drawChrome(
   ctx.save()
   ctx.fillStyle = colors.bg
   ctx.fillRect(0, 0, W, H)
+  if (colors.band) {
+    ctx.fillStyle = colors.band
+    ctx.fillRect(0, 0, W, bandHoehe(H))
+  }
   ctx.textBaseline = 'alphabetic'
 
   if (layout.title) {
@@ -50,8 +63,8 @@ export function drawChrome(
     ctx.textBaseline = 'alphabetic'
   }
   if (layout.date && s.showDate) {
-    ctx.fillStyle = colors.fg
-    ctx.globalAlpha = 0.85
+    ctx.fillStyle = colors.date || colors.fg
+    ctx.globalAlpha = colors.date ? 1 : 0.85
     ctx.font = `700 ${layout.date.size}px ${family}`
     ctx.textAlign = 'right'
     ctx.fillText(dateLabel, layout.date.x, layout.date.y)

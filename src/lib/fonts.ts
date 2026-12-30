@@ -1,5 +1,5 @@
 /**
- * Schriften der drei Branding-Richtungen. Die Dateien liegen im Bundle
+ * Schriften der vier Branding-Richtungen. Die Dateien liegen im Bundle
  * (fontsource, OFL-1.1) und werden für den Export als Data-URL in das
  * SVG eingebettet, sonst fehlen sie beim Rasterisieren.
  */
@@ -14,8 +14,10 @@ import plexExt600 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-ext-
 import plexExt700 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-ext-700-normal.woff2?url'
 import manropeUrl from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url'
 import manropeExtUrl from '@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2?url'
+import plexVarUrl from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2?url'
+import plexVarExtUrl from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-ext-wght-normal.woff2?url'
 
-export type BrandId = 'klar' | 'editorial' | 'signal'
+export type BrandId = 'klar' | 'editorial' | 'signal' | 'rezept'
 
 export interface FontFace { family: string; url: string; weight: string; unicodeRange?: string }
 
@@ -47,6 +49,14 @@ export const BRAND_FONTS: Record<BrandId, { family: string; css: string; faces: 
     faces: [
       { family: 'Manrope Variable', url: manropeUrl, weight: '200 800' },
       { family: 'Manrope Variable', url: manropeExtUrl, weight: '200 800', unicodeRange: 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF' },
+    ],
+  },
+  rezept: {
+    family: 'IBM Plex Sans Variable',
+    css: `'IBM Plex Sans Variable', 'IBM Plex Sans', system-ui, sans-serif`,
+    faces: [
+      { family: 'IBM Plex Sans Variable', url: plexVarUrl, weight: '100 700' },
+      { family: 'IBM Plex Sans Variable', url: plexVarExtUrl, weight: '100 700', unicodeRange: 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF' },
     ],
   },
 }

@@ -1,4 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
+import { BLAU, GELB, GRAU, GRUEN, HELLBLAU, HELLGRUEN, ROSA, VIOLETT } from '../farben.ts'
 import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS, MVZ_TYPEN, EINZELPRAXEN, FRAUENANTEIL, ANERKENNUNGEN, MEDIZINSTUDIUM, PRAXISNETZE, TSS, EARZTBRIEF_MONAT, EREZEPT_MONAT, EREZEPT_QUOTE, KIM_NUTZUNG, WEITERBILDUNG_AM, APOTHEKEN, PVS_1991, EAU_MONAT, AU_FAELLE, EPA_NUTZUNG, DIGITALE_ANGEBOTE, KOMMUNIKATION, LABORDATEN_PB, ARZTBRIEF_PB, PVS_ARZT, PVS_ARZT_2007, PVS_ALLGEMEIN, PVS_INTERNISTEN, PVS_FRAUEN, PVS_KINDER, PVS_ORTHO, PVS_AUGEN, PVS_HAUT, PVS_URO, PVS_NERVEN, PVS_AUFSTEIGER, PVS_HERSTELLER, PVS_KIS, PVS_PSYCHO, PVS_SALDO } from './data.ts'
 
 /**
@@ -8,19 +9,18 @@ import { AERZTE_PRAXISFORM, LABOR_AERZTE, LABOR_HONORAR, MVZ_ANZAHL, MVZ_STATUS,
  */
 
 // Farben nach Gruppe, eine klare Farbe je Gruppe statt Abstufungen (Wunsch Nutzer 21.10.2026, vorher kaum
-// unterscheidbare Blau- und Grüntöne): CompuGroup Medical blau, medatixx grün, die drei Aufsteiger orange, alle übrigen
+// unterscheidbare Blau- und Grüntöne): CompuGroup Medical blau, medatixx grün, die drei Aufsteiger rosa, alle übrigen
 // grau. Zuordnung nach Eigentümer 2025. Geprüft mit dem Palettenvalidator (Farbsehschwächen, Kontrast; das Grün braucht
 // sichtbare Beschriftung, die Balken tragen Name und Wert). Die Legende steht im Video unter dem Untertitel.
-const BLAU = '#2a78d6', GRUEN = '#1baf7a', ORANGE = '#eb6834', GRAU = '#a7adb8'
 const GRUPPE: Record<string, string> = {
   'CGM MEDISTAR': BLAU, 'CGM TURBOMED': BLAU, 'CGM ALBIS': BLAU, 'CGM M1 PRO': BLAU, 'CGM DATA VITAL': BLAU,
   'x.isynet': GRUEN, 'x.concept': GRUEN, 'x.comfort': GRUEN, medatixx: GRUEN, EL: GRUEN, easymed: GRUEN, 'PDE-TOP': GRUEN,
-  'Medical Office': ORANGE, tomedo: ORANGE, T2med: ORANGE,
+  'Medical Office': ROSA, tomedo: ROSA, T2med: ROSA,
 }
 const LEGENDE = [
   { label: 'CompuGroup Medical', color: BLAU },
   { label: 'medatixx', color: GRUEN },
-  { label: 'Medical Office, tomedo, T2med', color: ORANGE },
+  { label: 'Medical Office, tomedo, T2med', color: ROSA },
   { label: 'übrige', color: GRAU },
 ]
 const farbenFuer = (headers: string[]) => Object.fromEntries(headers.slice(1).map((n) => [n, GRUPPE[n] ?? GRAU]))
@@ -32,12 +32,12 @@ const farben = farbenFuer(PVS_ARZT.headers)
 const GRUPPE_1991: Record<string, string> = {
   MEDISTAR: BLAU, TURBOMED: BLAU, ALBIS: BLAU, 'CGM M1 PRO': BLAU, ARCOS: BLAU, DORSYMED: BLAU, 'SYSMED-KDV': BLAU, DAVID: BLAU,
   'DOCexpert / x.comfort': GRUEN, 'MCS-INA': GRUEN, 'x.isynet': GRUEN, 'x.concept': GRUEN, LEISYS: GRUEN, SISYMED: GRUEN, 'S + N': GRUEN, easymed: GRUEN, medatixx: GRUEN,
-  'Medical Office': ORANGE, tomedo: ORANGE, T2med: ORANGE,
+  'Medical Office': ROSA, tomedo: ROSA, T2med: ROSA,
 }
 const LEGENDE_1991 = [
   { label: 'heute CompuGroup Medical', color: BLAU },
   { label: 'heute medatixx', color: GRUEN },
-  { label: 'Medical Office, tomedo, T2med', color: ORANGE },
+  { label: 'Medical Office, tomedo, T2med', color: ROSA },
   { label: 'übrige', color: GRAU },
 ]
 
@@ -57,7 +57,7 @@ export const SAMPLES: SampleDataset[] = [
       'Nur Systeme für ärztliche Praxen. Psychotherapie-Systeme (Elefant, psyprax, PsychoDat, Epikur, SMARTY, RED Medical; jeweils 84 bis 98 Prozent ihrer Installationen in der Arztgruppe Psychotherapeuten) und Krankenhaussysteme (ORBIS, SAP, CGM MEDICO, iMedOne) sind herausgenommen, sonst führten sie die Liste. Aufgenommen ist jedes ärztliche System mit mindestens einmal 500 Installationen seit 2013. Auch bei den ärztlichen Systemen liegt ein kleiner Teil der Installationen in der Psychotherapie, bei tomedo 12 und bei medatixx 11 Prozent.',
       'Gerechnet: Für 2017 bis 2020 hat die KBV keine Installationszahlen veröffentlicht, nur Anteile mit einer Nachkommastelle (Q3/2017, Q3/2020). Installationen = Anteil × Gesamtzahl, die Gesamtzahl linear zwischen Ende 2016 und Ende 2021; die Jahresenden 2017 bis 2020 liegen linear zwischen diesen Stützpunkten. Systeme ohne veröffentlichten Anteil sind linear zwischen 2016 und 2021 gerechnet. Jeder gerechnete Wert steht mit Methode in data/raw/pvs-gerechnet.json, zusammen 113 Werte.',
       'Medical Office springt laut KBV-Anteil von 1.832 Installationen Ende 2016 auf rund 3.000 im Herbst 2017. Ob das echt ist, ist offen: Für 2021 hat die KBV Medical Office nachweislich doppelt gezählt und später korrigiert. 0 vor dem Markteintritt ist belegt (medatixx seit 2014, T2med seit 2015), easymed steht ab 2023 nicht mehr in der Liste.',
-      'Namen wie heute: CGM MEDISTAR hieß bis 2023 MEDISTAR, x.isynet früher MCS-ISYNET, ETERNO Cloud bis 2025 inSuite. Farben nach Hersteller (Eigentümer 2025): CompuGroup Medical blau, medatixx grün, die Aufsteiger Medical Office, tomedo und T2med orange, alle übrigen grau; die Legende steht unter dem Untertitel.',
+      'Namen wie heute: CGM MEDISTAR hieß bis 2023 MEDISTAR, x.isynet früher MCS-ISYNET, ETERNO Cloud bis 2025 inSuite. Farben nach Hersteller (Eigentümer 2025): CompuGroup Medical blau, medatixx grün, die Aufsteiger Medical Office, tomedo und T2med rosa, alle übrigen grau; die Legende steht unter dem Untertitel.',
     ],
     headers: PVS_ARZT.headers,
     rows: PVS_ARZT.rows,
@@ -124,8 +124,8 @@ export const SAMPLES: SampleDataset[] = [
     rows: PVS_PSYCHO.rows,
     suggested: {
       chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen',
-      // Validiert (alle Paare, hell): CGM blau wie in allen PVS-Grafiken, die drei Psychotherapie-Systeme pink, gelb, grün.
-      colors: { 'CGM MEDISTAR': BLAU, Elefant: '#e87ba4', psyprax: '#eda100', Epikur: '#008300' },
+      // Validiert (alle Paare, hell): CGM blau wie in allen PVS-Grafiken, die drei Psychotherapie-Systeme rosa, gelb, grün.
+      colors: { 'CGM MEDISTAR': BLAU, Elefant: ROSA, psyprax: GELB, Epikur: GRUEN },
     },
   },
   {
@@ -203,7 +203,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: DIGITALE_ANGEBOTE.headers,
     rows: DIGITALE_ANGEBOTE.rows,
-    suggested: { chartType: 'line', topN: 3, decimals: 1, primaryAxisLabel: 'Prozent der Hausarztpraxen', colors: { 'Online-Rezeptbestellung': GRUEN, 'Online-Terminbuchung': BLAU, Terminerinnerung: '#eda100' } },
+    suggested: { chartType: 'line', topN: 3, decimals: 1, primaryAxisLabel: 'Prozent der Hausarztpraxen', colors: { 'Online-Rezeptbestellung': GRUEN, 'Online-Terminbuchung': BLAU, Terminerinnerung: GELB } },
   },
   {
     id: 'kommunikation-digital',
@@ -223,7 +223,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: KOMMUNIKATION.headers,
     rows: KOMMUNIKATION.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 1, suffix: ' %', primaryAxisLabel: 'Prozent der Praxen', colors: { 'Mit anderen Praxen': GRUEN, 'Mit Krankenhäusern': ORANGE } },
+    suggested: { chartType: 'line', topN: 2, decimals: 1, suffix: ' %', primaryAxisLabel: 'Prozent der Praxen', colors: { 'Mit anderen Praxen': GRUEN, 'Mit Krankenhäusern': ROSA } },
   },
   {
     id: 'epa-nutzung',
@@ -242,7 +242,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: EPA_NUTZUNG.headers,
     rows: EPA_NUTZUNG.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 1, primaryAxisLabel: 'Prozent der Praxen', colors: { Arztpraxen: BLAU, 'Psychotherapeutische Praxen': '#e87ba4' } },
+    suggested: { chartType: 'line', topN: 2, decimals: 1, primaryAxisLabel: 'Prozent der Praxen', colors: { Arztpraxen: BLAU, 'Psychotherapeutische Praxen': ROSA } },
   },
   {
     id: 'au-faelle',
@@ -280,7 +280,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: KIM_NUTZUNG.headers,
     rows: KIM_NUTZUNG.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 1, primaryAxisLabel: 'Prozent der Praxen', colors: { Arztpraxen: BLAU, 'Psychotherapeutische Praxen': '#e87ba4' } },
+    suggested: { chartType: 'line', topN: 2, decimals: 1, primaryAxisLabel: 'Prozent der Praxen', colors: { Arztpraxen: BLAU, 'Psychotherapeutische Praxen': ROSA } },
   },
   {
     id: 'arztbrief-praxisbarometer',
@@ -300,7 +300,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: ARZTBRIEF_PB.headers,
     rows: ARZTBRIEF_PB.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Prozent der Arztpraxen', colors: { 'Arztbriefe digital empfangen': BLAU, 'Arztbriefe digital versendet': ORANGE } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Prozent der Arztpraxen', colors: { 'Arztbriefe digital empfangen': BLAU, 'Arztbriefe digital versendet': ROSA } },
   },
   {
     id: 'labordaten-praxisbarometer',
@@ -320,7 +320,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: LABORDATEN_PB.headers,
     rows: LABORDATEN_PB.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, suffix: ' %', primaryAxisLabel: 'Prozent der Arztpraxen', colors: { 'Digital empfangen': BLAU, 'Digital gesendet': ORANGE } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, suffix: ' %', primaryAxisLabel: 'Prozent der Arztpraxen', colors: { 'Digital empfangen': BLAU, 'Digital gesendet': ROSA } },
   },
   {
     id: 'pvs-aufsteiger',
@@ -340,7 +340,7 @@ export const SAMPLES: SampleDataset[] = [
     headers: PVS_AUFSTEIGER.headers,
     rows: PVS_AUFSTEIGER.rows,
     // Validiert (alle Paare, hell). Bewusst kein CGM-Blau und kein medatixx-Grün in derselben Bedeutung: eigene Farbe je System.
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'Medical Office': '#6250d6', tomedo: '#e87ba4', T2med: '#eda100', 'ETERNO Cloud': '#008300' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'Medical Office': VIOLETT, tomedo: ROSA, T2med: GELB, 'ETERNO Cloud': GRUEN } },
   },
   {
     id: 'pvs-kis',
@@ -359,7 +359,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_KIS.headers,
     rows: PVS_KIS.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDICO': BLAU, ORBIS: '#e87ba4', SAP: '#eda100', iMedOne: '#008300' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDICO': BLAU, ORBIS: ROSA, SAP: GELB, iMedOne: GRUEN } },
   },
   {
     id: 'pvs-allgemeinmediziner',
@@ -476,7 +476,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_AUGEN.headers,
     rows: PVS_AUGEN.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { FIDUS: '#8e44ad', 'CGM MEDISTAR': BLAU, 'IFA-AUGENARZT': '#eda100', DURIA: GRAU } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { FIDUS: ROSA, 'CGM MEDISTAR': BLAU, 'IFA-AUGENARZT': GELB, DURIA: GRAU } },
   },
   {
     id: 'pvs-hautaerzte',
@@ -495,7 +495,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_HAUT.headers,
     rows: PVS_HAUT.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#7fb0ea', tomedo: ORANGE, medatixx: GRUEN } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': HELLBLAU, tomedo: ROSA, medatixx: GRUEN } },
   },
   {
     id: 'pvs-urologen',
@@ -514,7 +514,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_URO.headers,
     rows: PVS_URO.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#7fb0ea', tomedo: ORANGE, medatixx: GRUEN } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': HELLBLAU, tomedo: ROSA, medatixx: GRUEN } },
   },
   {
     id: 'pvs-nervenaerzte',
@@ -533,7 +533,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_NERVEN.headers,
     rows: PVS_NERVEN.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM TURBOMED': '#7fb0ea', 'x.isynet': '#0e7c5a', 'CGM MEDISTAR': BLAU, medatixx: GRUEN } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Installationen', colors: { 'CGM TURBOMED': HELLBLAU, 'x.isynet': HELLGRUEN, 'CGM MEDISTAR': BLAU, medatixx: GRUEN } },
   },
   {
     id: 'pvs-saldo',
@@ -552,7 +552,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PVS_SALDO.headers,
     rows: PVS_SALDO.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Veränderung seit Ende 2021', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': '#e87ba4', medatixx: '#008300', tomedo: '#eda100' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Veränderung seit Ende 2021', colors: { 'CGM MEDISTAR': BLAU, 'CGM TURBOMED': HELLBLAU, medatixx: GRUEN, tomedo: ROSA } },
   },
   {
     id: 'aerzte-praxisform',
@@ -572,7 +572,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: AERZTE_PRAXISFORM.headers,
     rows: AERZTE_PRAXISFORM.rows,
-    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Ärztinnen und Ärzte', colors: { Einzelpraxis: BLAU, Gemeinschaftspraxis: GRUEN, 'MVZ und Einrichtungen': ORANGE } },
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Ärztinnen und Ärzte', colors: { Einzelpraxis: BLAU, Gemeinschaftspraxis: GRUEN, 'MVZ und Einrichtungen': ROSA } },
   },
   {
     id: 'mvz-anzahl',
@@ -591,7 +591,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: MVZ_ANZAHL.headers,
     rows: MVZ_ANZAHL.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'MVZ', colors: { 'MVZ gesamt': BLAU, 'davon Krankenhaus als Träger': ORANGE } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'MVZ', colors: { 'MVZ gesamt': BLAU, 'davon Krankenhaus als Träger': ROSA } },
   },
   {
     id: 'medizinstudierende',
@@ -610,7 +610,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: MEDIZINSTUDIUM.headers,
     rows: MEDIZINSTUDIUM.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Studierende', colors: { Studentinnen: '#e87ba4', Studenten: BLAU } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Studierende', colors: { Studentinnen: ROSA, Studenten: BLAU } },
   },
   {
     id: 'facharzt-anerkennungen',
@@ -629,7 +629,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: ANERKENNUNGEN.headers,
     rows: ANERKENNUNGEN.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Anerkennungen je Jahr', colors: { Internisten: '#6250d6', 'Allgemeinärzte': BLAU, Chirurgen: '#eda100', 'Kinderärzte': '#e87ba4' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Anerkennungen je Jahr', colors: { Internisten: GRUEN, 'Allgemeinärzte': BLAU, Chirurgen: GELB, 'Kinderärzte': ROSA } },
   },
   {
     id: 'frauenanteil',
@@ -648,7 +648,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: FRAUENANTEIL.headers,
     rows: FRAUENANTEIL.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 1, primaryAxisLabel: 'Prozent weiblich', colors: { Psychotherapeuten: '#e87ba4', 'Frauenärzte': '#6250d6', 'Hausärzte': BLAU, 'Chirurgie, Orthopädie': '#eda100' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 1, primaryAxisLabel: 'Prozent weiblich', colors: { Psychotherapeuten: ROSA, 'Frauenärzte': GRUEN, 'Hausärzte': BLAU, 'Chirurgie, Orthopädie': GELB } },
   },
   {
     id: 'einzelpraxen',
@@ -667,7 +667,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: EINZELPRAXEN.headers,
     rows: EINZELPRAXEN.rows,
-    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Einzelpraxen', colors: { 'Hausärztlich': BLAU, 'Fachärztlich': GRUEN, 'Psychotherapeutisch': '#e87ba4' } },
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Einzelpraxen', colors: { 'Hausärztlich': BLAU, 'Fachärztlich': GRUEN, 'Psychotherapeutisch': ROSA } },
   },
   {
     id: 'mvz-typen',
@@ -686,7 +686,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: MVZ_TYPEN.headers,
     rows: MVZ_TYPEN.rows,
-    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'MVZ', colors: { 'Nur Angestellte': ORANGE, Gemischt: GRUEN, 'Nur Vertragsärzte': BLAU } },
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'MVZ', colors: { 'Nur Angestellte': ROSA, Gemischt: GRUEN, 'Nur Vertragsärzte': BLAU } },
   },
   {
     id: 'tss-vermittlungen',
@@ -705,7 +705,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: TSS.headers,
     rows: TSS.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'vermittelte Termine', colors: { Fachinternisten: '#6250d6', 'Nervenärzte': GRUEN, 'Chirurgen, Orthopäden': '#eda100', 'Augenärzte': BLAU } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'vermittelte Termine', colors: { Fachinternisten: ROSA, 'Nervenärzte': GRUEN, 'Chirurgen, Orthopäden': GELB, 'Augenärzte': BLAU } },
   },
   {
     id: 'praxisnetze',
@@ -724,7 +724,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: PRAXISNETZE.headers,
     rows: PRAXISNETZE.rows,
-    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Praxisnetze', colors: { Basisstufe: BLAU, 'Stufe 1': GRUEN, 'Stufe 2': ORANGE } },
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Praxisnetze', colors: { Basisstufe: BLAU, 'Stufe 1': GRUEN, 'Stufe 2': ROSA } },
   },
   {
     id: 'mvz-angestellte',
@@ -743,7 +743,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: MVZ_STATUS.headers,
     rows: MVZ_STATUS.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Personen', colors: { Angestellt: ORANGE, 'Mit eigener Zulassung': BLAU } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Personen', colors: { Angestellt: ROSA, 'Mit eigener Zulassung': BLAU } },
   },
   {
     id: 'labor-aerzte',
@@ -762,7 +762,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: LABOR_AERZTE.headers,
     rows: LABOR_AERZTE.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Personen', colors: { Angestellt: ORANGE, 'Mit Zulassung': BLAU } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Personen', colors: { Angestellt: ROSA, 'Mit Zulassung': BLAU } },
   },
   {
     id: 'erezept-quote',
@@ -781,7 +781,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: EREZEPT_QUOTE.headers,
     rows: EREZEPT_QUOTE.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 1, primaryAxisLabel: 'Prozent E-Rezept', dateFormat: 'Q YYYY', colors: { 'Frauenärzte': '#6250d6', 'Hausärzte': BLAU, Fachinternisten: GRUEN, 'Kinderärzte': '#e87ba4' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 1, primaryAxisLabel: 'Prozent E-Rezept', dateFormat: 'Q YYYY', colors: { 'Frauenärzte': GRUEN, 'Hausärzte': BLAU, Fachinternisten: GELB, 'Kinderärzte': ROSA } },
   },
   {
     id: 'weiterbildung-allgemeinmedizin',
@@ -800,7 +800,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: WEITERBILDUNG_AM.headers,
     rows: WEITERBILDUNG_AM.rows,
-    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Ärzte in Weiterbildung', colors: { Bayern: BLAU, 'Nordrhein-Westfalen': ORANGE, 'Baden-Württemberg': GRUEN, Niedersachsen: '#6250d6' } },
+    suggested: { chartType: 'line', topN: 4, decimals: 0, primaryAxisLabel: 'Ärzte in Weiterbildung', colors: { Bayern: BLAU, 'Nordrhein-Westfalen': ROSA, 'Baden-Württemberg': GRUEN, Niedersachsen: GELB } },
   },
   {
     id: 'apotheken-filialen',
@@ -819,7 +819,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: APOTHEKEN.headers,
     rows: APOTHEKEN.rows,
-    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Apotheken', colors: { 'Ohne Filiale': BLAU, Filialapotheken: ORANGE } },
+    suggested: { chartType: 'line', topN: 2, decimals: 0, primaryAxisLabel: 'Apotheken', colors: { 'Ohne Filiale': BLAU, Filialapotheken: ROSA } },
   },
   {
     id: 'labor-honorar',
@@ -838,7 +838,7 @@ export const SAMPLES: SampleDataset[] = [
     ],
     headers: LABOR_HONORAR.headers,
     rows: LABOR_HONORAR.rows,
-    suggested: { chartType: 'line', topN: 1, decimals: 1, primaryAxisLabel: 'Mio. Euro je Quartal', dateFormat: 'Q YYYY', colors: { Laborhonorar: ORANGE } },
+    suggested: { chartType: 'line', topN: 1, decimals: 1, primaryAxisLabel: 'Mio. Euro je Quartal', dateFormat: 'Q YYYY', colors: { Laborhonorar: ROSA } },
   },
   {
     id: 'pvs-hersteller',
@@ -859,7 +859,7 @@ export const SAMPLES: SampleDataset[] = [
     rows: PVS_HERSTELLER.rows,
     suggested: {
       chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Installationen',
-      colors: { 'CompuGroup Medical': BLAU, 'medatixx (Hersteller)': GRUEN, Herausforderer: ORANGE },
+      colors: { 'CompuGroup Medical': BLAU, 'medatixx (Hersteller)': GRUEN, Herausforderer: ROSA },
     },
   },
 ]

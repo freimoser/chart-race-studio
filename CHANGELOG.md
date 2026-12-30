@@ -4,6 +4,19 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Farbrichtung „rezept“ für Humanmedizin in Zahlen (31.12.2026, Kern, betrifft beide Seiten)
+
+- **Humanmedizin:** eigenes Design aus den Farben der ärztlichen Verordnungen: Stempelblau auf Rezeptrosa, IBM Plex Sans,
+  Kennzahlen als Formularfelder, Fuß in Dunkelblau. Vorgaben: `sites/humanmedizin/docs/DESIGN.md`. Diagramme mit neuer,
+  auf Farbsehschwäche geprüfter Palette (`sites/humanmedizin/farben.ts`), Streifen und Jahreszahl in Markenfarbe.
+- **Tiermedizin:** Aussehen unverändert. Neues Profilfeld `palette` (Farbreihe im Studio, dort `freimoser`).
+- **Eingebettete Grafik** nimmt Schrift und Farben der Seite statt immer „klar“. Rechts entfällt ein 15 Pixel breiter
+  Streifen, den der Browser für einen Scrollbalken freihielt; Grafik und Standbild liegen jetzt genau übereinander.
+- Achsen, Hilfslinien und Schrift im Diagramm sowie Jahreszahl und Streifen der Bühne kommen aus Tokens
+  (`--chart-*`, `--stage-date-*`, `--stage-band`); ohne Tokens gelten die bisherigen Werte. Vorschaubilder nutzen die
+  Schrift der Farbrichtung.
+- Studio: gespeicherte Farbrichtung und Farbreihe werden einmalig auf die Vorgabe der Seite zurückgesetzt.
+
 ### Grafik- und Mobilprüfung gleichzeitig (31.12.2026, Kern, betrifft beide Seiten)
 
 - `scripts/pruefe-grafiken.mjs` nutzt einen eigenen Chrome-Port (9370). Vorher teilte sie sich 9344 mit

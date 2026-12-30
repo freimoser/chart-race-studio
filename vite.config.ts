@@ -97,12 +97,10 @@ function integrationen(env: Record<string, string>) {
       }
       const tags: string[] = []
       // Hauptschrift vorladen: Sonst entdeckt der Browser sie erst nach dem Stylesheet, rendert so lange die
-      // Ersatzschrift und tauscht dann (Lighthouse 10.12.2026). Nur die lateinische Variante der Farbrichtung der
-      // Seite; grafik.html und export.html laufen immer in „klar“ (Inter).
+      // Ersatzschrift und tauscht dann (Lighthouse 10.12.2026). Nur die lateinische Variante der Farbrichtung der Seite.
       const bundle = (ctx as { bundle?: Record<string, { fileName: string }> }).bundle
       if (bundle) {
-        const rahmenSeite = /(^|\/)(grafik|export)\.html$/.test(ctx.path ?? '')
-        const schrift = ({ klar: 'inter', signal: 'manrope' } as Record<string, string>)[rahmenSeite ? 'klar' : PROFIL.marke]
+        const schrift = ({ klar: 'inter', signal: 'manrope', rezept: 'ibm-plex-sans' } as Record<string, string>)[PROFIL.marke]
         const datei = schrift && Object.values(bundle).find((a) => new RegExp(`(^|/)${schrift}-latin-wght-normal-[^/]*\\.woff2$`).test(a.fileName))
         if (datei) tags.push(`<link rel="preload" href="${base}${datei.fileName}" as="font" type="font/woff2" crossorigin />`)
       }

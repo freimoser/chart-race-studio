@@ -491,6 +491,9 @@ if (fs.existsSync(path.join(RAW, 'pvs-kbv-fachaerzte.csv'))) {
   }
 }
 
+// Serienfarben kommen nur aus farben.ts (docs/DESIGN.md); feste Farbwerte in den Datensätzen laufen sonst auseinander.
+for (const [f] of fs.readFileSync(path.join(H, 'samples/index.ts'), 'utf8').matchAll(/#[0-9a-f]{6}\b/gi)) fehler.push(`samples/index.ts: Farbwert ${f} steht nicht in farben.ts`)
+
 // Seite „Praxissoftware nach Fachrichtung“: erzeugt aus den Rohdaten, darf nicht von Hand abweichen.
 {
   const { spawnSync } = await import('node:child_process')

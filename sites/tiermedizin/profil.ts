@@ -11,6 +11,7 @@ const profil: SeitenProfil = {
   id: 'tiermedizin',
   domain: 'tiermedizin-in-zahlen.org',
   marke: 'klar',
+  palette: 'freimoser',
   themeColor: '#0f3b3d',
   thema: 'Zahlen zu Tierärzten, Praxen und Haustieren',
   beschreibung: 'Zahlen zu Tierärzten, Tierarztpraxen und Haustieren in Deutschland, jede mit Jahr und Quelle.',

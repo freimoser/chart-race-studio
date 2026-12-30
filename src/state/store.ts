@@ -153,13 +153,15 @@ export const useApp = create<AppState>()(
     }),
     {
       name: 'chart-race-studio',
-      version: 3,
+      version: 4,
       // v2: neue Voreinstellung für das Standbild am Ende; einmalig auf den neuen Wert setzen.
       // v3: Farbrichtung folgt der Seite; die alte gespeicherte Wahl (meist „klar“ als frühere Voreinstellung) verwerfen.
       migrate: (persisted, from) => {
         const p = persisted as { settings?: Partial<ChartSettings>; brand?: unknown } | undefined
         if (from < 2 && p?.settings) p.settings.holdEnd = DEFAULT_HOLD_END
-        if (from < 3 && p) delete p.brand
+        // v4: Humanmedizin bekam eine eigene Farbrichtung und Farbreihe (31.12.2026); beide folgen wieder der Seite.
+        if (from < 4 && p) delete p.brand
+        if (from < 4 && p?.settings) delete p.settings.paletteId
         return p as never
       },
       // Nur Einstellungen und Brand persistieren, keine Daten (können groß sein)

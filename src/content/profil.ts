@@ -13,8 +13,10 @@ export interface SeitenProfil {
   id: string
   /** Domain ohne Protokoll, zugleich Standard-Wasserzeichen in Videos und Bildern. */
   domain: string
-  /** Farbrichtung aus src/brand/tokens.css (klar, editorial, signal). */
-  marke: 'klar' | 'editorial' | 'signal'
+  /** Farbrichtung aus src/brand/tokens.css (klar, editorial, signal, rezept). */
+  marke: 'klar' | 'editorial' | 'signal' | 'rezept'
+  /** Voreingestellte Farbreihe im Studio, id aus src/lib/palettes.ts. */
+  palette: string
   themeColor: string
   /** Was die Seite zählt, als Satzteil: „Zahlen zu …“. Fuß, 404-Seite. */
   thema: string
@@ -68,7 +70,7 @@ export interface SeitenProfil {
   /** Volltext von llms.txt. */
   llms: (x: { url: string; marke: string; datenformat: { frage: string; pfad: string; stand: string; beschreibung: string }[]; beitraege: { frage: string; slug: string; stand: string; beschreibung: string }[] }) => string
   /** Standard-Vorschaubild (scripts/og-bilder.mjs): Titel, Unterzeile, Farben. */
-  og: { titel: string; text: string; farben: { grund: string; akzent: string; hell: string; text: string } }
+  og: { titel: string; text: string; farben: { grund: string; akzent: string; hell: string; text: string; titel?: string } }
   /** Glättungsprüfung (scripts/pruefe-glaette.mjs): Datensätze, die ohne Argument geprüft werden. */
   glaetteDatensaetze: string[]
   /** Handgeschriebene Seiten (Pfade wie in `seiten`), deren Text zusätzlich in llms-full.txt steht – etwa eine

@@ -26,8 +26,7 @@ export function createMapRace(container: HTMLElement, input: ChartInput): ChartH
   const kartenRows = input.rows.filter((r) => !summen.includes(r.name))
   const P = periods.length
   const dark = input.theme === 'dark'
-  const textColor = dark ? '#f2f4f7' : '#1c2229'
-  const mutedColor = dark ? '#9aa3ad' : '#7a828c'
+  const { achse: mutedColor, text: textColor } = input.toene
   const leerColor = dark ? '#2a2f35' : '#eceef1'
   const kanteColor = dark ? '#1a1d21' : '#ffffff'
 

@@ -216,6 +216,7 @@ export function DesignPanel() {
           <option value="klar">Klar (Inter)</option>
           <option value="editorial">Editorial (IBM Plex)</option>
           <option value="signal">Signal (Manrope)</option>
+          <option value="rezept">Rezept (IBM Plex)</option>
         </select>
       </Section>
       <div className="px-4 py-3 text-[11px] text-ink-faint">Format {formatById(settings.format).width}×{formatById(settings.format).height}, 30 fps, H.264 MP4.</div>

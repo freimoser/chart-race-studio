@@ -34,8 +34,9 @@ const FAQ = [
 const profil: SeitenProfil = {
   id: 'humanmedizin',
   domain: 'humanmedizin-in-zahlen.org',
-  marke: 'signal',
-  themeColor: '#14213d',
+  marke: 'rezept',
+  palette: 'rezept',
+  themeColor: '#fad7df',
   thema: 'Zahlen zu Arztpraxen, Praxissoftware und Gesundheits-IT',
   beschreibung: 'Zahlen zu Arztpraxen, Praxisverwaltungssystemen und Gesundheits-IT in Deutschland, jede mit Jahr und Quelle.',
   fussText: `Zahlen zu Arztpraxen, Praxissoftware und Gesundheits-IT in Deutschland, jede mit Quelle. Ein Projekt von Thomas Freimoser, Geschäftsführer der <a href="${FLEXCHANGE}">FleXChange Medical GmbH</a>.`,
@@ -133,7 +134,7 @@ Thomas Freimoser ist kein Arzt und keine statistische Behörde. Diese Seite wert
   og: {
     titel: 'Arztpraxen, Praxissoftware und Gesundheits-IT in Deutschland',
     text: 'Zeitreihen mit Jahr und Quelle – als animierte Grafik.',
-    farben: { grund: '#14213d', akzent: '#2a9d8f', hell: '#9fd8cf', text: '#dbe4f0' },
+    farben: { grund: '#fad7df', akzent: '#2c46c8', hell: '#454a75', text: '#1a1c3a', titel: '#1d2b86' },
   },
   llmsVollSeiten: ['artikel/praxisverwaltungssysteme-deutschland.html', 'artikel/praxissoftware-fachrichtung.html', 'artikel/begriffe-praxis-it.html'],
   // Wie die Schwesterseite: die Tabellen dieser Seite unter CC BY 4.0, die Rechte an den Ursprungsdaten bleiben bei den

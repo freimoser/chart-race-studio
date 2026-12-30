@@ -2,6 +2,7 @@ export interface Palette { id: string; label: string; colors: string[] }
 
 export const PALETTES: Palette[] = [
   { id: 'freimoser', label: 'Freimoser', colors: ['#0F4C5C', '#E36414', '#5F9EA0', '#9A031E', '#FB8B24', '#2E6F95', '#B5838D', '#6D597A', '#3A7D44', '#C9A227', '#7B2CBF', '#495057'] },
+  { id: 'rezept', label: 'Rezept', colors: ['#2C46C8', '#EA6491', '#0A7D58', '#E8A917', '#8EA6F5', '#5FB894', '#7A3FA8', '#A9ABBD', '#1D2B86', '#B5305F', '#8A6A10', '#565A7A'] },
   { id: 'nordic', label: 'Nordisch', colors: ['#2B3A55', '#5C7AEA', '#A5D7E8', '#E8AA42', '#CE7777', '#6B8E23', '#8E7DBE', '#3F979B', '#F2BE22', '#B04759', '#6C757D', '#19A7CE'] },
   { id: 'warm', label: 'Warm', colors: ['#B23A48', '#FCB9B2', '#FED0BB', '#8C2F39', '#461220', '#E07A5F', '#F2CC8F', '#81B29A', '#3D405B', '#F4F1DE', '#9C6644', '#DDB892'] },
   { id: 'clinic', label: 'Klinik', colors: ['#00778B', '#5CC8FF', '#004E64', '#9FFFCB', '#25A18E', '#7AE582', '#F26419', '#F6AE2D', '#33658A', '#86BBD8', '#2F4858', '#E63946'] },

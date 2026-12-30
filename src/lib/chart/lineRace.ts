@@ -25,10 +25,7 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
   const names = input.names.filter((n) => !istSumme(n))
   const reihenRows = input.rows.filter((r) => !summen.includes(r.name))
   const P = periods.length
-  const dark = input.theme === 'dark'
-  const axisColor = dark ? '#9aa3ad' : '#7a828c'
-  const gridColor = dark ? '#33383e' : '#e6e9ed'
-  const textColor = dark ? '#f2f4f7' : '#1c2229'
+  const { achse: axisColor, gitter: gridColor, text: textColor } = input.toene
   const onRight = (n: string) => input.secondaryAxis.includes(n)
   const hasRight = names.some(onRight)
   const fmtFor = (n: string) => (onRight(n) ? input.secondaryFormat : input.numberFormat)

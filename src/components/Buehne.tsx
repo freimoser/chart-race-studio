@@ -10,6 +10,7 @@ import type { ChartHandle, ChartInput } from '@/lib/chart/types'
 import { usePreview, type PreviewController } from '@/lib/preview/controller'
 import { BRAND_FONTS, ensureFontsLoaded } from '@/lib/fonts'
 import { stageColors } from '@/lib/stageColors'
+import { bandHoehe } from '@/lib/export/compose'
 import { formatPeriod, periodForLabel } from '@/lib/data/dates'
 
 const measure = createMeasurer()
@@ -116,6 +117,7 @@ export function Buehne({ dataset, settings, brand, controller: preview, leer, on
           className="absolute left-0 top-0 origin-top-left select-none overflow-hidden"
           style={{ width: W, height: H, transform: `scale(${scale})`, background: colors.bg, color: colors.fg, fontFamily: family }}
         >
+          {colors.band && <div aria-hidden className="absolute left-0 top-0 w-full" style={{ height: bandHoehe(H), background: colors.band }} />}
           {input && layout.title && (
             <div className="absolute" style={{ left: layout.title.align === 'center' ? 0 : layout.title.x, width: layout.title.align === 'center' ? W : undefined, top: layout.title.y, textAlign: layout.title.align, fontSize: layout.title.size, lineHeight: `${layout.title.lineHeight}px`, fontWeight: 700, whiteSpace: 'pre' }}>
               {layout.title.lines.join('\n')}
@@ -133,7 +135,7 @@ export function Buehne({ dataset, settings, brand, controller: preview, leer, on
             </div>
           ))}
           {layout.date && settings.showDate && (
-            <div className="absolute tabular-nums" style={{ right: W - layout.date.x, top: layout.date.y - layout.date.size * 0.92, fontSize: layout.date.size, lineHeight: 1, fontWeight: 700, opacity: 0.85 }}>
+            <div className="absolute tabular-nums" style={{ right: W - layout.date.x, top: layout.date.y - layout.date.size * 0.92, fontSize: layout.date.size, lineHeight: 1, fontWeight: 700, color: colors.date || undefined, opacity: colors.date ? 1 : 0.85 }}>
               {dateLabel}
             </div>
           )}

@@ -568,8 +568,10 @@ function startseite(live) {
     <!--rahmen:kopf-->
     <div class="mit-leisten">
     <main class="wrap">
+      <div class="auftakt">
       <h1>${esc(PROFIL.start.h1)}</h1>
       <p class="lead">${PROFIL.start.lead}</p>
+      </div>
 ${kennzahlBand(live, 'beitrag/')}${neu ? `      <section class="neu" aria-labelledby="neu-titel">
         <p class="meta">Neu${neu.veroeffentlicht && !aktuell(neu) ? ` · ${datumDe(neu.veroeffentlicht)}` : ''}</p>
         <h2 id="neu-titel"><a href="beitrag/${neu.slug}.html">${esc(neu.titel)}</a></h2>

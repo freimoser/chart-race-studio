@@ -107,7 +107,7 @@ export const DEFAULT_SETTINGS: ChartSettings = {
   titleAlign: 'left',
   showDate: true,
   dateTemplate: 'YYYY',
-  paletteId: 'freimoser',
+  paletteId: PROFIL.palette,
   categories: {},
   labelsPosition: 'outside',
   showImages: false,

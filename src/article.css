@@ -7,6 +7,8 @@
 @import '@fontsource-variable/inter/index.css';
 /* Manrope für die Farbrichtung „signal“ (Humanmedizin in Zahlen); der Browser lädt die Datei nur, wo sie gebraucht wird. */
 @import '@fontsource-variable/manrope/index.css';
+/* IBM Plex Sans für die Farbrichtung „rezept“; deren Gestaltung liegt in src/brand/rezept.css (article.ts lädt sie danach). */
+@import '@fontsource-variable/ibm-plex-sans/index.css';
 
 * { box-sizing: border-box; }
 body {

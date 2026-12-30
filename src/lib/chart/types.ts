@@ -26,6 +26,8 @@ export interface ChartInput {
   minPlotAnteil?: number
   fontFamily: string
   theme: 'light' | 'dark'
+  /** Achse, Hilfslinien und Schrift aus der Farbrichtung (src/lib/stageColors.ts, diagrammToene). */
+  toene: { achse: string; gitter: string; teilung: string; text: string }
   numberFormat: NumberFormatSettings
   /** Nur Line: Kategorien auf der rechten Achse + deren Format und Achsentitel */
   secondaryAxis: string[]

@@ -7,6 +7,7 @@ import type { SampleDataset } from '@/lib/data/types'
 import { beispielLaden } from '@/lib/beispiel'
 import { DEFAULT_SETTINGS, type ChartType } from '@/lib/settings'
 import type { FormatId, VideoFormat } from '@/lib/formats'
+import type { BrandId } from '@/lib/fonts'
 import { stageColors } from '@/lib/stageColors'
 
 /**
@@ -14,6 +15,8 @@ import { stageColors } from '@/lib/stageColors'
  * (@container), dort bestimmt sie die Höhe des Rahmens.
  */
 const SCHMAL = 560
+/** Farbrichtung der Seite, vom Build in grafik.html eingetragen. So steht das Profil nicht im Bündel jeder Grafik. */
+const MARKE = (document.documentElement.dataset.brand ?? 'klar') as BrandId
 const formatFuer = (breite: number): FormatId => (breite < SCHMAL ? '4:5' : '16:9')
 
 /**
@@ -121,7 +124,7 @@ export function Grafik({ id, art }: { id: string; art?: ChartType }) {
     <div className="flex h-full flex-col" style={{ background: hintergrund }}>
       {/* Tippen auf die Grafik startet und hält an – die Knöpfe darunter tun dasselbe für Tastatur und Screenreader. */}
       <div className="relative min-h-0 flex-1 cursor-pointer" onClick={() => { gestartet.current = true; controller.toggle() }}>
-        <Buehne dataset={geladen.dataset} settings={geladen.settings} brand="klar" controller={controller} format={RECHENFORMAT[format as '4:5' | '16:9']} diagramm={format === '4:5' ? SCHMAL_DIAGRAMM : undefined} flach />
+        <Buehne dataset={geladen.dataset} settings={geladen.settings} brand={MARKE} controller={controller} format={RECHENFORMAT[format as '4:5' | '16:9']} diagramm={format === '4:5' ? SCHMAL_DIAGRAMM : undefined} flach />
         {!lief && snap.total > 0 && (
           // Nur solange die Grafik noch nicht lief (reduzierte Bewegung oder noch nicht im Bild): zeigt, dass
           // sie sich bewegt. Danach übernimmt die Leiste darunter, damit nichts Zahlen oder Quelle verdeckt.

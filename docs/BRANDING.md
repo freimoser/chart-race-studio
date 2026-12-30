@@ -1,6 +1,6 @@
 # Branding-Vorschlag: Thomas Freimoser
 
-Ziel: seriös, modern, datengetrieben, passend zu LinkedIn-Inhalten. Kein Startup-Bunt. Drei Richtungen sind implementiert und in der App oben rechts unter **„Design-Richtung“** live umschaltbar. Alle Werte liegen zentral in `src/brand/tokens.css` (CSS-Variablen) und werden in `src/index.css` als Tailwind-Theme (`@theme inline`) verfügbar gemacht. Die Chart-Paletten stehen in `src/lib/palettes.ts`.
+Ziel: seriös, modern, datengetrieben, passend zu LinkedIn-Inhalten. Kein Startup-Bunt. Vier Richtungen sind implementiert und in der App oben rechts unter **„Design-Richtung“** live umschaltbar. Alle Werte liegen zentral in `src/brand/tokens.css` (CSS-Variablen) und werden in `src/index.css` als Tailwind-Theme (`@theme inline`) verfügbar gemacht. Die Chart-Paletten stehen in `src/lib/palettes.ts`.
 
 ## Richtung 1 – „Klar“ (Standard)
 
@@ -20,6 +20,11 @@ Ziel: seriös, modern, datengetrieben, passend zu LinkedIn-Inhalten. Kein Startu
 - **Schrift:** Manrope (variabel). Geometrischer, moderner, etwas mehr Persönlichkeit.
 - **Farben:** Tiefblau `#14213D` primär, Smaragd `#2A9D8F` als Akzent, größere Radien.
 - **Wirkung:** Tech/Produkt, klar erkennbar, trotzdem seriös. Gut für Software- und Digitalisierungsthemen.
+
+## Richtung 4 – „Rezept“
+
+- Farbrichtung von Humanmedizin in Zahlen seit 31.12.2026: IBM Plex Sans, Stempelblau auf Rezeptrosa, Formularlinien,
+  Streifen am oberen Rand der Bühne. Vorgaben: `sites/humanmedizin/docs/DESIGN.md`.
 
 ## Gemeinsame Regeln
 
