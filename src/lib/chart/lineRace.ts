@@ -77,8 +77,19 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
   }
   const labelWidth = (n: string) => measure(n, labelFont) + gapText + breitesterWert(n)
   const widestLabel = names.reduce((m, n) => Math.max(m, labelWidth(n)), 0)
-  const leftTicks = Math.ceil(Math.max(measure(formatValue(extL.max, input.numberFormat), tickFont), measure(formatValue(extL.min, input.numberFormat), tickFont))) + 16
-  const rightTicks = hasRight ? Math.ceil(measure(formatValue(extR.max, input.secondaryFormat), tickFont)) + 16 : 0
+  // Feste Achsen über den gesamten Zeitraum: keine springende Skala während der Animation.
+  const y = d3.scaleLinear().domain([extL.min, (extL.max || 1) * 1.06]).nice()
+  const y2 = d3.scaleLinear().domain([extR.min, (extR.max || 1) * 1.06]).nice()
+  // Sind alle Achsenwerte ganze Zahlen, ohne Nachkommastellen: „15 €“ statt „15,00 €“. Die Werte an den
+  // Linien behalten ihre Stellen.
+  const achsenFormat = (sc: d3.ScaleLinear<number, number>, fmt: typeof input.numberFormat) => (sc.ticks(5).every(Number.isInteger) ? { ...fmt, decimals: 0 } : fmt)
+  const fmtY = achsenFormat(y, input.numberFormat), fmtY2 = achsenFormat(y2, input.secondaryFormat)
+  // Platz für die Achsenwerte: der breiteste Wert, der wirklich an der Achse steht. Die Skala rundet auf, aus höchstens
+  // 803 wird 1.000; nur am größten Datenwert gemessen, war „1.000“ links angeschnitten (bis 31.12.2026).
+  const achsenBreite = (sc: d3.ScaleLinear<number, number>, fmtAchse: typeof input.numberFormat, ext: { min: number; max: number }, fmt: typeof input.numberFormat) =>
+    Math.ceil(Math.max(...sc.ticks(5).map((v) => measure(formatValue(v, fmtAchse), tickFont)), ...[ext.min, ext.max].map((v) => measure(formatValue(v, fmt), tickFont)))) + 16
+  const leftTicks = achsenBreite(y, fmtY, extL, input.numberFormat)
+  const rightTicks = hasRight ? achsenBreite(y2, fmtY2, extR, input.secondaryFormat) : 0
   // Die Label-Spalte darf den Plot nicht auffressen: in schmalen Formaten (9:16, besonders mit zweiter
   // Achse) bleibt die Zeichenfläche mindestens 45 % breit, Namen werden dann gekürzt.
   const headNeeded = Math.ceil(widestLabel) + input.labelSize * 1.2 + (input.showImages ? imgSizeAll + input.labelSize * 0.3 : 0)
@@ -110,19 +121,14 @@ export function createLineRace(container: HTMLElement, input: ChartInput): Chart
   const x = saeulen
     ? d3.scaleLinear().domain([-0.5, Math.max(1, P - 1) + 0.5]).range([0, plotW])
     : d3.scaleLinear().domain([0, Math.max(1, P - 1)]).range([0, plotW])
-  // Feste Achsen über den gesamten Zeitraum: keine springende Skala während der Animation.
-  const y = d3.scaleLinear().domain([extL.min, (extL.max || 1) * 1.06]).nice().range([plotH, 0])
-  const y2 = d3.scaleLinear().domain([extR.min, (extR.max || 1) * 1.06]).nice().range([plotH, 0])
+  y.range([plotH, 0])
+  y2.range([plotH, 0])
   const scaleFor = (n: string) => (onRight(n) ? y2 : y)
   const styleAxis = (sel: d3.Selection<SVGGElement, unknown, null, undefined>) => {
     sel.select('.domain').remove()
     sel.selectAll('text').attr('fill', axisColor).style('font', tickFont)
     sel.selectAll('line').attr('stroke', gridColor)
   }
-  // Sind alle Achsenwerte ganze Zahlen, ohne Nachkommastellen: „15 €“ statt „15,00 €“. Die Werte an den
-  // Linien behalten ihre Stellen.
-  const achsenFormat = (sc: d3.ScaleLinear<number, number>, fmt: typeof input.numberFormat) => (sc.ticks(5).every(Number.isInteger) ? { ...fmt, decimals: 0 } : fmt)
-  const fmtY = achsenFormat(y, input.numberFormat), fmtY2 = achsenFormat(y2, input.secondaryFormat)
   yAxisG.call(d3.axisLeft(y).ticks(5).tickSize(0).tickPadding(8).tickFormat((v) => formatValue(Number(v), fmtY)))
   styleAxis(yAxisG)
   if (hasRight) {

@@ -4,6 +4,11 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Achsenwerte im Liniendiagramm nicht mehr angeschnitten (31.12.2026, Kern, betrifft beide Seiten)
+
+- Der Platz links und rechts richtet sich nach dem breitesten Wert an der Achse, nicht nach dem größten Datenwert:
+  Bei höchstens 803 rundet die Achse auf 1.000, und die „1“ fehlte. Betroffene Standbilder neu erzeugt.
+
 ### Farbrichtung „rezept“ für Humanmedizin in Zahlen (31.12.2026, Kern, betrifft beide Seiten)
 
 - **Humanmedizin:** eigenes Design aus den Farben der ärztlichen Verordnungen: Stempelblau auf Rezeptrosa, IBM Plex Sans,
