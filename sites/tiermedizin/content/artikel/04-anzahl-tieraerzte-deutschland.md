@@ -51,7 +51,7 @@ In der Kammerstatistik fehlen die Tiermedizinischen Fachangestellten; ihre Zahl 
 
 - **Gezählt werden Personen, keine Vollzeitstellen.** Weil unter den Angestellten deutlich mehr Menschen in Teilzeit arbeiten, fällt der Wechsel gemessen an der Arbeitszeit schwächer aus – und hat 2024 womöglich noch nicht stattgefunden.
 - **„Angestellte“ meint approbierte Tierärztinnen und Tierärzte**, in älteren Jahrgängen „Praxisassistenten“ genannt. Tiermedizinische Fachangestellte sind in keiner Kammerstatistik enthalten.
-- **Inhaber sind nicht Praxen.** 11.216 Niedergelassene bedeuten nicht 11.216 Praxen; in Gemeinschaftspraxen teilen sich mehrere Inhaber einen Betrieb. Der Tierärzte Atlas nennt rund 10.000 Praxen und Kliniken.
+- **Inhaber sind nicht Praxen.** 11.216 Niedergelassene bedeuten nicht 11.216 Praxen; in Gemeinschaftspraxen teilen sich mehrere Inhaber einen Betrieb. Die Kammern zählen 10.385 Praxen, siehe [Wie viele Tierarztpraxen gibt es?](tierarztpraxen-deutschland.html)
 
 ## Häufige Fragen
 

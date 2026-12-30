@@ -53,7 +53,7 @@ Die Zahlen je Bundesland, gezählt als Mitglieder der Landestierärztekammern, s
 ## Was die Zahl nicht sagt
 
 - **Der Methodenbruch 2019 ist echt.** Seit 2019 fragt die Kammer Pferde getrennt ab, vorher zählten sie zu den Nutz- und Großtieren. Die gemischten Praxen fallen dadurch von 4.554 auf 3.640, ohne dass Praxen verschwinden. Wie dieser Bruch entsteht und wie man die Reihe trotzdem liest, erklärt [Warum das Pferd 2019 aus der Statistik fiel](statistik-tieraerzte-bruch-2019.html).
-- **Gezählt werden Inhaberinnen und Inhaber, keine Praxen** und keine angestellten Tierärztinnen und Tierärzte. Eine Gemeinschaftspraxis mit drei Inhabern zählt dreimal.
+- **Gezählt werden Inhaberinnen und Inhaber, keine Praxen** und keine angestellten Tierärztinnen und Tierärzte. Eine Gemeinschaftspraxis mit drei Inhabern zählt dreimal. Die Zahl der Betriebe steht unter [Wie viele Tierarztpraxen gibt es?](tierarztpraxen-deutschland.html)
 - **Nicht alle antworten.** Seit 2019 geben 91,2 bis 97,6 Prozent der Niedergelassenen einen Schwerpunkt an. Anteile sind deshalb verlässlicher als absolute Zahlen.
 - **Die Summen der Kammer sind nicht immer richtig.** 2019, 2020 (Pferde) und 2024 passen die Summenspalten nicht zu den Werten der 17 Kammern, 2024 ist Rheinland-Pfalz doppelt gezählt (11.529 Angaben bei 11.264 Inhabern). Hier stehen die aus den Kammerspalten neu summierten Werte, zum Beispiel 2019 Kleintiere 6.135 statt 5.912 (nachgerechnet am 16. Oktober 2026).
 - **Die Kategorien heißen nicht immer gleich.** 2001 bis 2004 fragte die Kammer nach Praxen für „überwiegend“ Kleintiere oder Großtiere, ab 2006 nach Kleintieren und Nutztieren.

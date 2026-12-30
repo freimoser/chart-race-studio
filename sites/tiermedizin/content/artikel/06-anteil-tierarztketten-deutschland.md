@@ -75,7 +75,7 @@ Gemessen an der Zahl der Betriebe rund 4,5 Prozent: rund 450 Standorte von 16 Ke
 
 ### Wie viele Tierarztpraxen gibt es in Deutschland?
 
-Je nach Quelle 9.500 bis 10.500. Der Tierärzte Atlas nennt rund 10.000 Praxen und Kliniken, die Umsatzsteuerstatistik 9.500 bis 9.700 aktive Betriebe, die Tierärztestatistik rund 10.500. Die oft genannten 11.216 sind Praxisinhaberinnen und Praxisinhaber, also Personen.
+Je nach Quelle 9.500 bis 10.500. Der Tierärzte Atlas nennt rund 10.000 Praxen und Kliniken, die Umsatzsteuerstatistik 9.500 bis 9.700 aktive Betriebe, die Tierärztestatistik rund 10.500. Neuere Zahlen, auch je Bundesland, stehen unter [Tierarztpraxen in Deutschland](tierarztpraxen-deutschland.html). Die oft genannten 11.216 sind Praxisinhaberinnen und Praxisinhaber, also Personen.
 
 ### Werden in Deutschland viele Tierarztpraxen aufgekauft?
 

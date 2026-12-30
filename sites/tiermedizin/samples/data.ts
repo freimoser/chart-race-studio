@@ -691,6 +691,26 @@ export const TIERKLINIKEN_GESAMT = {
   ],
 }
 
+export const TIERARZTPRAXEN = {
+  headers: ["Jahr","Praxisinhaber (Personen)","Praxen laut Kammern","Praxen laut Umsatzsteuer"],
+  rows: [
+    ["2012", 11906, 10113, 9480],
+    ["2013", 11938, 10414, 9541],
+    ["2014", 11933, 10554, 9596],
+    ["2015", 11926, 10767, 9627],
+    ["2016", 11972, 10713, 9703],
+    ["2017", 11976, 10616, 9677],
+    ["2018", 12010, 10756, 9637],
+    ["2019", 12019, 10372, 9603],
+    ["2020", 12001, 10486, 9372],
+    ["2021", 11889, 10558, 9357],
+    ["2022", 11743, 10465, 9304],
+    ["2023", 11437, 10428, 9215],
+    ["2024", 11264, 10348, 9222],
+    ["2025", 11216, 10385, 9222],
+  ],
+}
+
 export const TIERKLINIKEN_KETTEN = {
   headers: ["Jahr","Tierkliniken","Standorte von Tierarztketten"],
   rows: [

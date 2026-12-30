@@ -1,5 +1,5 @@
 import type { SampleDataset } from '../../../src/lib/data/types.ts'
-import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERKLINIKEN_KETTEN, TIERKLINIKEN_EIGENTUM, TIERKLINIKEN_ART_EIGENTUM, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
+import { HEIMTIERHANDEL, TIERKLINIKEN, TIERKLINIKEN_GESAMT, TIERARZTPRAXEN, TIERKLINIKEN_KETTEN, TIERKLINIKEN_EIGENTUM, TIERKLINIKEN_ART_EIGENTUM, GAENSEFLEISCH, GAENSEFLEISCH_LANG, FEUERWERK_EINFUHR, SILVESTER_HUNDE, STAATSPRUEFUNGEN, ANTIBIOTIKA, ANTIBIOTIKA_GESAMT, GOT_PFERD, ONLINE_HANDEL, ONLINE_HANDEL_2005, BLUTBANK_UK, TIERARZNEIMITTEL, HUNDESTEUER, HUNDESTEUER_RELATION, TIERVERSICHERUNG, TFA_AUSBILDUNG, PFERDESCHLACHTUNGEN, REITSPORT, PFERDEZUCHT, PFERDE_NUTZTIERE, PRAXISARTEN_2010, TIERARZTMANGEL, TIERARZTMANGEL_2000, PRAXIS_ALTER, PRAXIS_ALTER_WACHSTUM, GEHALT_PREISE, HEIMTIERE_ALLE, HEIMTIERE_DACH, OKTOBERFEST, OKTOBERFEST_PREIS, TIERARZT_INFLATION, TIERARZT_ROUTINEJAHR, FACHTIERAERZTE, HEIMTIERE, HUND_KATZE_WELT, INHABER_ANGESTELLTE, KETTEN, KETTEN_EIGENTUEMER, GESCHLECHT_PRAXIS, HEIMTIERMARKT, HUNDERASSEN, KLEINTIERE_BUNDESLAND, PRAXISSCHWERPUNKTE, RINDER_BUNDESLAND, TIERAERZTESCHAFT_DEUTSCHLAND, TIERAERZTE_BUNDESLAND } from './data.ts'
 
 /**
  * Mitgelieferte Beispiel-Datensätze (alle mit recherchierten, realen Zahlen).
@@ -804,6 +804,26 @@ export const SAMPLES: SampleDataset[] = [
     headers: TIERKLINIKEN.headers,
     rows: TIERKLINIKEN.rows,
     suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Kliniken', colors: { 'Tierkliniken gesamt': '#8a949e', 'Kliniken für Kleintiere': '#e36414', 'Kliniken für Pferde': '#0f4c5c' } },
+  },
+  {
+    id: 'tierarztpraxen',
+    erstellt: '2026-12-30', geprueft: '2026-12-30',
+    category: 'praxis',
+    title: 'Tierarztpraxen in Deutschland seit 2012',
+    subtitle: 'Praxen nach zwei Zählungen und Praxisinhaber, 2012–2025',
+    source: 'Quelle: Bundestierärztekammer, Statistik 2012–2025, Summen selbst gebildet; Destatis, Umsatzsteuerstatistik (2025 fortgeschrieben)',
+    sourceUrl: 'https://www.bundestieraerztekammer.de/btk/statistik/',
+    unit: 'Praxen bzw. Personen',
+    description: 'Ende 2025 zählten die Tierärztekammern 10.385 Tierarztpraxen, 2012 waren es 10.113. Die Umsatzsteuerstatistik kommt 2024 auf 9.222.',
+    dataInfo: [
+      "Praxen laut Kammern: Statistik der Bundestierärztekammer, Tabelle „Zahl der tierärztlichen Praxen und Kliniken“, Stand jeweils 31.12. Die Kammer nennt keine Bundessumme; die Werte sind die Summe der 17 Landes- und Bezirkskammern, selbst gebildet. Mehrere Kammern schätzen, 2025 waren es Baden-Württemberg, Bayern, Niedersachsen, Rheinland-Pfalz und Sachsen-Anhalt, zusammen 49 Prozent aller Praxen.",
+      "Praxen laut Umsatzsteuer: Steuerpflichtige im Wirtschaftszweig 75.00.1 „Tierarztpraxen“ (Destatis, Tabelle 73311-0002). Gezählt werden Unternehmen, nicht Standorte: Eine Kette mit vielen Praxen kann als ein Unternehmen zählen. Kleinstunternehmen unter der Umsatzgrenze fehlen. Der Wert für 2025 liegt noch nicht vor und ist auf dem Stand von 2024 gehalten (berechnet).",
+      "Praxisinhaber: niedergelassene Tierärztinnen und Tierärzte laut Bundestierärztekammer. Das sind Personen, keine Praxen; in Gemeinschaftspraxen teilen sich mehrere einen Betrieb.",
+      "Brüche: Baden-Württemberg zählt Kettenstandorte seit 2019 nicht mit. Berlin schwankt zwischen 243 (2012) und 464 (2016), Thüringen meldet 2016 einmalig 457. Kleine Veränderungen von Jahr zu Jahr sind deshalb nicht belastbar. Rohdaten: data/raw/ds46-tierarztpraxen.json.",
+    ],
+    headers: TIERARZTPRAXEN.headers,
+    rows: TIERARZTPRAXEN.rows,
+    suggested: { chartType: 'line', topN: 3, decimals: 0, primaryAxisLabel: 'Anzahl', colors: { 'Praxisinhaber (Personen)': '#8a949e', 'Praxen laut Kammern': '#e36414', 'Praxen laut Umsatzsteuer': '#0f4c5c' } },
   },
   {
     id: 'tierkliniken-gesamt',

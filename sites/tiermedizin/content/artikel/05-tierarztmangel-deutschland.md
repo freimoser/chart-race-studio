@@ -75,7 +75,7 @@ Zum Personal der Praxen gehören auch die Tiermedizinischen Fachangestellten: 27
 ## Was die Zahl nicht sagt
 
 - **Es ist eine Rechengröße, kein Versorgungsmaß.** Nicht jede Inhaberin und jeder Inhaber behandelt Hunde und Katzen: 2025 gaben 1.932 eine reine Nutztier- oder Pferdepraxis an. Und Hunde und Katzen sind nicht die einzigen Patienten, dazu kommen 4,4 Millionen Kleintiere.
-- **Inhaber sind nicht Praxen.** In Gemeinschaftspraxen teilen sich mehrere Inhaber einen Betrieb. Der Tierärzte Atlas nennt rund 10.000 Praxen und Kliniken.
+- **Inhaber sind nicht Praxen.** In Gemeinschaftspraxen teilen sich mehrere Inhaber einen Betrieb. Die Kammern zählen 10.385 Praxen, siehe [Wie viele Tierarztpraxen gibt es?](tierarztpraxen-deutschland.html)
 - **Personen, keine Vollzeitstellen.** Das betrifft vor allem die Spalte mit den Angestellten.
 - **Tiermedizinische Fachangestellte fehlen.** Sie sind keine Kammermitglieder und in keiner der Reihen enthalten.
 - **Heimtierzahlen sind Hochrechnungen** aus Haushaltsbefragungen, vor 2012 Schätzungen der Verbände; es gibt kein Register. Der Bruch 2012 ist hier rechnerisch überbrückt, die Umstellung 2013 nicht.

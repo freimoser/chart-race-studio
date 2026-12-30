@@ -215,7 +215,7 @@ Beides bedienen, aber nicht mit demselben Text.
 |---|---|---|---|
 | tierarzt umfrage | alte Testergebnisse, Teilnahmeaufrufe, keine Übersicht | gut | tierarzt-umfragen (neu) |
 | wie viele tierkliniken gibt es | Statista, Adresshändler | gut | tierkliniken-deutschland |
-| wie viele tierarztpraxen gibt es | Adresshändler | gut | noch offen, Abgrenzung zu 02 und 04 klären |
+| wie viele tierarztpraxen gibt es | Adresshändler | gut | tierarztpraxen-deutschland (neu; 02 = Inhaber, 04 = Tierärzte, neue Seite = Betriebe) |
 | welche tierarztketten gibt es | schwache Treffer | mittel | tierarztketten-deutschland |
 | tierärzte statistik | BTK, BMEL, Thieme, Statista | schwer | anzahl-tieraerzte-deutschland (Titel geschärft) |
 

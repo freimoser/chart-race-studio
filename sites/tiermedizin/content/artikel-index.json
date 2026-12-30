@@ -683,6 +683,17 @@
   },
   {
     "art": "auswertung",
+    "slug": "tierarztpraxen-deutschland",
+    "titel": "Wie viele Tierarztpraxen gibt es in Deutschland? 10.385",
+    "beschreibung": "Ende 2025 gab es laut Tierärztekammern 10.385 Tierarztpraxen, die Steuerstatistik zählt 9.222. Zahlen je Bundesland, fast die Hälfte ist geschätzt.",
+    "frage": "Wie viele Tierarztpraxen gibt es in Deutschland?",
+    "stand": "2026-12-30",
+    "geaendert": "2026-12-30",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
     "slug": "tierkliniken-deutschland",
     "titel": "Tierkliniken in Deutschland: 129 statt 294, minus 56 Prozent",
     "beschreibung": "2012 gab es 294 Tierkliniken, 2025 noch 129. Kleintierkliniken fielen von 192 auf 56, Pferdekliniken von 75 auf 59. Rund 49 gehören Ketten (geschätzt).",
