@@ -64,7 +64,7 @@ p { margin: 0.75rem 0; }
 .inhalt a:hover { color: var(--brand-primary); }
 /* Breit: links neben der Textspalte und mitlaufend. Der negative Rand hebt die eigene Breite auf, der Text fließt nicht darum. */
 @media (min-width: 75rem) {
-  .inhalt { float: left; width: 14rem; margin: 0.35rem 0 0 -16.5rem; border: 0; background: none; position: sticky; top: calc(var(--kopf-klebt) + 1.5rem); max-height: calc(100vh - var(--kopf-klebt) - 3rem); overflow-y: auto; font-size: 0.8125rem; }
+  .inhalt { float: left; width: 14.5rem; margin: 0.35rem 0 0 -16.75rem; padding: 0 0.25rem; border: 0; background: none; position: sticky; top: calc(var(--kopf-klebt) + 1.5rem); max-height: calc(100vh - var(--kopf-klebt) - 3rem); overflow-y: auto; font-size: 0.8125rem; }
   .inhalt summary { list-style: none; min-height: 0; padding: 0 0 0.5rem; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--brand-ink-muted); }
   .inhalt summary::-webkit-details-marker { display: none; }
   .inhalt ol { padding: 0; }
