@@ -70,7 +70,7 @@ Die drei Befragungen fragen Unterschiedliches und lassen sich nicht als Zeitreih
 ## Was die Zahl nicht sagt
 
 - **Freiwillige Befragung.** An der Befragung von 2025 nahm teil, wer wollte. Wer stark belastet ist, antwortet eher; Frauen sind laut Studie überrepräsentiert.
-- **Selbstauskunft.** Alle Stunden sind Angaben der Befragten, keine gemessenen Arbeitszeiten.
+- **Selbstauskunft.** Alle Stunden sind Angaben der Befragten, keine gemessenen Arbeitszeiten. Wie belastbar solche Befragungen sind, zeigt die Übersicht der [Tierarzt-Umfragen](tierarzt-umfragen.html).
 - **Keine Zahlen zu Tiermedizinischen Fachangestellten.** Die veröffentlichten Ergebnisse einer Umfrage des Verbands medizinischer Fachberufe von 2024 nennen Gehalt und Fortbildung, aber keine Überstunden.
 - **Gerechnete Stunden.** Die Stunden in Bild 2 sind Mittelwerte mal Mittelwerte, keine Einzelangaben.
 - **Verschiedene Jahre und Fragen.** Die drei Befragungen ergeben keine Entwicklung über die Zeit.

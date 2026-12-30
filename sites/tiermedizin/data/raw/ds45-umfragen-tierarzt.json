@@ -1,0 +1,147 @@
+{
+  "titel": "Umfragen unter Tierhaltern, Tierärzten und TFA",
+  "abgerufen": "2026-12-30",
+  "umfragen": [
+    {
+      "umfrage": "Haustier-Studie 2026/2027",
+      "erhebung": "2026",
+      "befragte": 1157,
+      "auftraggeber": "Takefive-Media mit Horsefuturepanel",
+      "ergebnisse": {
+        "Tierarztkosten groesste Herausforderung %": 77,
+        "vorige Ausgabe %": 64
+      },
+      "quelle": "https://www.zza-online.de/panorama/gesundheit-rueckt-in-den-fokus/",
+      "hinweis": "Online-Fragebogen; Sekundaerquelle zza"
+    },
+    {
+      "umfrage": "infas quo",
+      "erhebung": "2023-09",
+      "befragte": 1409,
+      "auftraggeber": "DA Direkt",
+      "ergebnisse": {
+        "Online-Sprechstunde vorstellbar %": 54
+      },
+      "quelle": "https://newsroom.da-direkt.de/pressreleases/kostenfaktor-tiergesundheit-tierhalter-finanziell-oft-belastet-interesse-an-telemedizin-steigt-3281316",
+      "hinweis": "1409 alle Befragten, Anteil bezieht sich auf Halter"
+    },
+    {
+      "umfrage": "Forsa",
+      "erhebung": "2023-03",
+      "befragte": 527,
+      "auftraggeber": "Gothaer",
+      "ergebnisse": {
+        "regelmaessig beim Tierarzt %": 84,
+        "oefter als dreimal im Jahr %": 16
+      },
+      "quelle": "https://www.mynewsdesk.com/de/barmeniagothaer/pressreleases/gothaer-studie-84-prozent-der-hundebesitzer-stern-innen-gehen-regelmaessig-zum-tierarzt-3252897",
+      "hinweis": "527 Hundehalter von 1001 Haltern"
+    },
+    {
+      "umfrage": "Haustier-Trendbarometer GOT",
+      "erhebung": "2023-10",
+      "befragte": 5095,
+      "auftraggeber": "Horsefuturepanel, Takefive-Media",
+      "ergebnisse": {
+        "sinnvoll, aber zu extrem %": 68,
+        "ueberlegen genauer %": 64,
+        "Leistungen ueberdacht oder abgelehnt %": 61,
+        "seltener beim Tierarzt %": 47,
+        "Frauen %": 92
+      },
+      "quelle": "https://www.ruhmservice.de/got-diskussion-haustier-trendbarometer/",
+      "hinweis": "nicht repraesentativ; Sekundaerquelle"
+    },
+    {
+      "umfrage": "IVH und ZZF Halterbefragung",
+      "erhebung": "2018",
+      "befragte": "1278 Hunde, 1582 Katzen",
+      "auftraggeber": "IVH, ZZF",
+      "ergebnisse": {
+        "Hunde mind. einmal im Jahr % (berechnet)": 81,
+        "Katzen mind. einmal im Jahr % (berechnet)": 84
+      },
+      "quelle": "Heimtierstudie 2019, Abb. 17",
+      "hinweis": "Summe der Antworten"
+    },
+    {
+      "umfrage": "Riemer Feuerwerk",
+      "erhebung": "veroeffentlicht 2019",
+      "befragte": 1225,
+      "auftraggeber": "",
+      "ergebnisse": {
+        "Angst vor Feuerwerk %": 52
+      },
+      "quelle": "siehe Artikel hund-angst-silvester",
+      "hinweis": "deutsche und englische Antworten"
+    },
+    {
+      "umfrage": "YouGov",
+      "erhebung": "2026",
+      "befragte": null,
+      "auftraggeber": "Rex (Praxiskette)",
+      "ergebnisse": {
+        "Termin verschoben oder ausgelassen %": 40
+      },
+      "quelle": "https://biermann-medizin.de/umfrage-zeigt-termine-beim-tierarzt-sind-schwer-zu-bekommen/",
+      "hinweis": "Zahl der Befragten nicht genannt"
+    },
+    {
+      "umfrage": "Bund angestellter Tieraerzte",
+      "erhebung": "2025-09 bis 2025-12",
+      "befragte": "bis zu 1184",
+      "auftraggeber": "BaT",
+      "ergebnisse": {
+        "Ueberstunden %": 70,
+        "Teilzeit %": 54.6
+      },
+      "quelle": "https://www.mdpi.com/2306-7381/13/5/494",
+      "hinweis": "freiwillige Teilnahme"
+    },
+    {
+      "umfrage": "vmf TFA",
+      "erhebung": "2024-01 bis 2024-02",
+      "befragte": "ueber 1000",
+      "auftraggeber": "Verband medizinischer Fachberufe",
+      "ergebnisse": {
+        "mit Gehalt unzufrieden, mehr als %": 61
+      },
+      "quelle": "https://www.vmf-online.de/verband/presse-news/2024-04-10-umfrage-tfa",
+      "hinweis": "nicht repraesentativ"
+    },
+    {
+      "umfrage": "Becker u. a. Telemedizin",
+      "erhebung": "2020",
+      "befragte": 169,
+      "auftraggeber": "",
+      "ergebnisse": {
+        "unzureichend geregelt %": 93.5
+      },
+      "quelle": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975549/",
+      "hinweis": "Gelegenheitsstichprobe"
+    },
+    {
+      "umfrage": "Kynetec Going Beyond",
+      "erhebung": "2024 (Tieraerzte), 2025 (Halter)",
+      "befragte": "Halter 1200, davon 200 aus Deutschland; Tieraerzte nicht genannt",
+      "auftraggeber": "Boehringer Ingelheim",
+      "ergebnisse": {
+        "Halter schaetzen Arbeit %": 94,
+        "Tieraerzte fuehlen sich geschaetzt %": 49
+      },
+      "quelle": "https://www.boehringer-ingelheim.com/at/de/presse/tierbesitzer-unterschaetzen-tieraerztliche-arbeit",
+      "hinweis": "international"
+    },
+    {
+      "umfrage": "Haimerl u. a. Fachliteratur",
+      "erhebung": "2010/11",
+      "befragte": 293,
+      "auftraggeber": "",
+      "ergebnisse": {
+        "lesen Fachzeitschriften nicht regelmaessig %": 10.4
+      },
+      "quelle": "https://pubmed.ncbi.nlm.nih.gov/23958706/",
+      "hinweis": ""
+    }
+  ]
+}

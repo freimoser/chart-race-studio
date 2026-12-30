@@ -1,10 +1,10 @@
 ---
 post: 4
 slug: anzahl-tieraerzte-deutschland
-titel: Wie viele Tierärzte gibt es in Deutschland? Zahlen 2025
+titel: Wie viele Tierärzte gibt es in Deutschland? Statistik 2025
 beschreibung: Ende 2025 waren 34.476 Tierärzte in Deutschland tätig, 46.089 in einer Kammer. Erstmals arbeiten mehr Angestellte als Inhaber in den Praxen.
 frage: Wie viele Tierärzte gibt es in Deutschland?
-suchbegriffe: wie viele tierärzte gibt es in deutschland, anzahl tierärzte deutschland, tierärzte in deutschland anzahl, statistik tierärzte deutschland, angestellte tierärzte
+suchbegriffe: tierärzte statistik, wie viele tierärzte gibt es in deutschland, anzahl tierärzte deutschland, tierärzte in deutschland anzahl, statistik tierärzte deutschland, angestellte tierärzte
 stand: 2026-10-14
 kennzahl: beruf/1 | 34.476 | Tierärztinnen und Tierärzte tätig | 2025
 bereit: ja

@@ -76,7 +76,7 @@ Seit dem 1. Mai 2026 gilt ein neuer Tarifvertrag. Das Grundgehalt der Gruppe I s
 
 **Ausbildungsvergütung:** 900, 1.000 und 1.100 Euro im ersten bis dritten Ausbildungsjahr (seit Juni 2025), ab dem Ausbildungsjahr 2026/27 1.000, 1.100 und 1.200 Euro.
 
-**Tarif gilt nicht überall.** Bindend ist er nur, wenn die TFA Mitglied im vmf und die Praxis Mitglied im bpt ist, oder wenn der Arbeitsvertrag ihn vereinbart. In einer Online-Umfrage des vmf 2024 mit über 1.000 Teilnehmenden arbeiteten 54 Prozent tarifgebunden, mehr als 61 Prozent waren mit ihrem Gehalt unzufrieden; die Umfrage ist nicht repräsentativ.
+**Tarif gilt nicht überall.** Bindend ist er nur, wenn die TFA Mitglied im vmf und die Praxis Mitglied im bpt ist, oder wenn der Arbeitsvertrag ihn vereinbart. In einer Online-Umfrage des vmf 2024 mit über 1.000 Teilnehmenden arbeiteten 54 Prozent tarifgebunden, mehr als 61 Prozent waren mit ihrem Gehalt unzufrieden; die Umfrage ist nicht repräsentativ. Weitere Befragungen im Beruf stehen unter [Tierarzt-Umfragen](tierarzt-umfragen.html).
 
 **Was tatsächlich gezahlt wird:** Der mittlere Bruttolohn in Vollzeit liegt laut Entgeltatlas der Bundesagentur bei 2.942 Euro im Monat, etwa auf Höhe der Tarifstufe im 7. und 8. Berufsjahr (2.931 Euro). Medizinische Fachangestellte kommen auf 3.329 Euro. Wie sich die Gehälter der angestellten Tierärzte entwickelt haben, zeigt der Beitrag [Gehalt Tierarzt](gehalt-tierarzt.html).
 

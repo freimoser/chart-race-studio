@@ -34,7 +34,7 @@ Getrennt nach Tierart meldet der GDV nicht. Nach der Heimtierstudie 2019 der Uni
 
 Fragt man die Halter, kommen viel höhere Werte heraus. Eine Umfrage der Uelzener Versicherung 2024 nennt rund 30 Prozent der Hunde und 21 Prozent der Katzen ([über FellAkte](https://fellakte.de/forschung/tierkrankenversicherung-deutschland)), eine [Check24-Umfrage 2023](https://www.check24.de/tierversicherung/umfrage-zu-tierversicherungen/) 47 Prozent der Hunde. Aus den GDV-Zahlen ergeben sich grob 17 Prozent der Hunde (berechnet), die Uelzener-Umfrage liegt also knapp doppelt so hoch. Kleintierärzte schätzten 2025 im Mittel 35 Prozent der Hunde und 20 Prozent der Katzen ([Strohbücker, BMTW 2026](https://vetline.de/system/files/frei/bmtw-10.23761439-0299-2026-12-strohbuecker.pdf)). Dasselbe Muster zeigt Großbritannien: In der [PDSA-Umfrage](https://www.pdsa.org.uk/what-we-do/pdsa-animal-wellbeing-report) sagen 61 Prozent der Hundehalter und 46 Prozent der Katzenhalter, ihr Tier sei versichert, gewichtet rund 53 Prozent; die Zahlen der Versicherer ergeben 21,5 Prozent aller Tiere, etwa ein Zweieinhalbfaches.
 
-Mögliche Gründe: Wer ein versichertes Tier hat, nimmt eher an solchen Umfragen teil; Halter zählen Haftpflicht- oder Zahnschutz mit; und der GDV erfasst nur 13 Unternehmen. Die Grafik zeigt deshalb nur Zahlen der Versicherer, die Umfragen sind eine Obergrenze.
+Mögliche Gründe: Wer ein versichertes Tier hat, nimmt eher an solchen Umfragen teil; Halter zählen Haftpflicht- oder Zahnschutz mit; und der GDV erfasst nur 13 Unternehmen. Die Grafik zeigt deshalb nur Zahlen der Versicherer, die Umfragen sind eine Obergrenze. Was Halter sonst angeben, steht in der Übersicht der [Tierarzt-Umfragen](tierarzt-umfragen.html).
 
 ## Was die Zahl nicht sagt
 

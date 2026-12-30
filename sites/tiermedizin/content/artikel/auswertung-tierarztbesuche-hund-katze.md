@@ -11,7 +11,7 @@ bereit: ja
 ---
 **Ein erwachsener Hund muss mindestens einmal im Jahr zum Tierarzt**, wenn er nach der Impfleitlinie geschützt sein soll: Die Impfung gegen Leptospirose ist jährlich zu wiederholen. Welpen brauchen vier Impftermine: mit 8, 12 und 16 Wochen und mit 15 Monaten (Ständige Impfkommission Veterinärmedizin, StIKo Vet). Bei Katzen reichen nach der Grundimmunisierung Abstände von bis zu drei Jahren. Eine gesetzliche Pflicht gibt es nicht, nur bei Reisen ins Ausland ist die Tollwutimpfung vorgeschrieben.
 
-Mindestens einmal im Jahr beim Tierarzt sind laut einer Halterbefragung von IVH und ZZF **81 Prozent der Hunde** und **84 Prozent der Katzen** (2018, berechnet). Hunde kommen dabei öfter mehrfach: 40 Prozent zwei- oder mehrmals im Jahr, bei Katzen 24 Prozent. Eine amtliche Zahl gibt es nicht, alle Werte stammen aus Umfragen unter Haltern. Und regelmäßiger Besuch heißt nicht vollständiger Impfschutz: Nach den Empfehlungen der Leitlinie aktuell geimpft war in einer großen Umfrage der Universität München nur **knapp jeder zweite Hund (46,8 Prozent)**.
+Mindestens einmal im Jahr beim Tierarzt sind laut einer Halterbefragung von IVH und ZZF **81 Prozent der Hunde** und **84 Prozent der Katzen** (2018, berechnet). Hunde kommen dabei öfter mehrfach: 40 Prozent zwei- oder mehrmals im Jahr, bei Katzen 24 Prozent. Eine amtliche Zahl gibt es nicht, alle Werte stammen aus [Umfragen unter Haltern](tierarzt-umfragen.html). Und regelmäßiger Besuch heißt nicht vollständiger Impfschutz: Nach den Empfehlungen der Leitlinie aktuell geimpft war in einer großen Umfrage der Universität München nur **knapp jeder zweite Hund (46,8 Prozent)**.
 
 ## Das Wichtigste in Kürze
 

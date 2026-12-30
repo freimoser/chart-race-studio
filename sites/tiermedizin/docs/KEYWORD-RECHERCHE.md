@@ -198,3 +198,25 @@ Beides bedienen, aber nicht mit demselben Text.
 3. ~~Artikel 5 auf „tierarztmangel deutschland“ umbauen, Artikel 3 um die Weltfrage erweitern~~ – erledigt am 24.09.2026.
 
 > **Umnummerierung 24.09.2026:** Die Weltkarte ist Post 3 geworden, die bisherigen Posts 3–15 sind 4–16, der alte Post 16 „Hund und Katze allein“ ist im neuen Post 3 aufgegangen. Die Nummern oben sind nachgezogen.
+
+## Nachtrag 30.12.2026: Statistik, Daten, Umfragen
+
+**Gemessen** (Google-Vorschläge und Trefferlisten, Stand 30.12.2026). Suchvolumen: nicht erhoben.
+
+- Vorschläge vorhanden: „tierärzte statistik“, „statistik tierärzte deutschland“, „wie viele tierarztpraxen gibt es in
+  deutschland“, „wie viele tierkliniken gibt es in deutschland“, „welche tierarztketten gibt es“, „got umfrage tierhalter“,
+  „haustier umfrage“, „hunde statistik“, „katzen statistik“, „tierkrankenversicherung statistik“.
+- Keine Vorschläge: „tiermedizin statistik“, „tiermedizin umfrage“, „tierarztkosten statistik“, „tfa umfrage“.
+- Eigene Seite in den ersten 20 Treffern: bei keiner der 13 geprüften Anfragen.
+
+**Eingeschätzt** (aus den Trefferlisten):
+
+| Anfrage | Wer steht dort | Aussicht | Zielseite |
+|---|---|---|---|
+| tierarzt umfrage | alte Testergebnisse, Teilnahmeaufrufe, keine Übersicht | gut | tierarzt-umfragen (neu) |
+| wie viele tierkliniken gibt es | Statista, Adresshändler | gut | tierkliniken-deutschland |
+| wie viele tierarztpraxen gibt es | Adresshändler | gut | noch offen, Abgrenzung zu 02 und 04 klären |
+| welche tierarztketten gibt es | schwache Treffer | mittel | tierarztketten-deutschland |
+| tierärzte statistik | BTK, BMEL, Thieme, Statista | schwer | anzahl-tieraerzte-deutschland (Titel geschärft) |
+
+Offen: Klicks und Impressionen aus der Search Console, Suchvolumen, externe Links (bisher ein unabhängiger).

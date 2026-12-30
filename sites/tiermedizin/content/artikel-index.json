@@ -35,7 +35,7 @@
   {
     "post": 4,
     "slug": "anzahl-tieraerzte-deutschland",
-    "titel": "Wie viele Tierärzte gibt es in Deutschland? Zahlen 2025",
+    "titel": "Wie viele Tierärzte gibt es in Deutschland? Statistik 2025",
     "beschreibung": "Ende 2025 waren 34.476 Tierärzte in Deutschland tätig, 46.089 in einer Kammer. Erstmals arbeiten mehr Angestellte als Inhaber in den Praxen.",
     "frage": "Wie viele Tierärzte gibt es in Deutschland?",
     "stand": "2026-10-14",
@@ -634,6 +634,17 @@
     "frage": "Ist eine Videosprechstunde beim Tierarzt erlaubt?",
     "stand": "2026-11-26",
     "geaendert": "2026-11-26",
+    "bereit": true,
+    "live": true
+  },
+  {
+    "art": "auswertung",
+    "slug": "tierarzt-umfragen",
+    "titel": "Tierarzt-Umfrage: Ergebnisse von Haltern und Tierärzten",
+    "beschreibung": "77 Prozent der Halter nennen Tierarztkosten als große Herausforderung, 70 Prozent der angestellten Tierärzte machen Überstunden. 12 Umfragen im Vergleich.",
+    "frage": "Was zeigen Umfragen zum Tierarzt?",
+    "stand": "2026-12-30",
+    "geaendert": "2026-12-30",
     "bereit": true,
     "live": true
   },
