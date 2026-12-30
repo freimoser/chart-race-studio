@@ -5,7 +5,7 @@ titel: Krankenhaus-Software in der ambulanten Abrechnung
 beschreibung: ORBIS, SAP, CGM MEDICO und iMedOne kommen Ende 2025 auf 7.948 Installationen in der KBV-Statistik. Für SAP endet die Wartung spätestens 2030.
 frage: Mit welcher Software rechnen Krankenhäuser ambulant ab?
 suchbegriffe: kis ambulante abrechnung, orbis kv abrechnung, sap is-h nachfolger, krankenhaus mvz software, ermächtigungsambulanz software
-stand: 2026-10-22
+stand: 2026-12-31
 bereit: ja
 ---
 Vier Krankenhausinformationssysteme stehen in der Statistik der Praxissoftware der Kassenärztlichen Bundesvereinigung (KBV): ORBIS mit 4.073 Installationen Ende 2025, SAP Ambulatory Care Management mit 1.543, CGM MEDICO mit 1.363 und iMedOne mit 969. Zusammen sind das 7.948, 6,8 Prozent aller Installationen. Mit ihnen rechnen Krankenhäuser ihre ambulanten Leistungen bei den Kassenärztlichen Vereinigungen ab.
@@ -42,7 +42,7 @@ Beide Wege gibt es: Hersteller von Krankenhaussystemen bieten die ambulante Erfa
 
 ## Quelle und Methode
 
-Kassenärztliche Bundesvereinigung, [Installationsstatistiken der Praxisverwaltungssysteme](https://www.kbv.de/infothek/zahlen-und-fakten/pvs-installationsstatistiken), Jahresenden 2013 bis 2016 und 2021 bis 2025; [Zulassungsverzeichnisse](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/) (Stand 21.10.2026); [Entwicklungen der Medizinischen Versorgungszentren](https://www.kbv.de/documents/infothek/zahlen-und-fakten/mvz/mvz_entwicklungen.pdf) (Stichtag 31.12.2025). Zu SAP IS-H: [SAP News, November 2022](https://news.sap.com/germany/2022/11/sap-s4hana-erp-healtcare-krankenhaus-ish-kliniken/), [Deutsche Telekom, Pressemitteilung](https://www.telekom.com/de/medien/medieninformationen/detail/telekom-bietet-kliniken-patientenabrechnungsloesung-an-1029656), [Taylor Wessing, Mai 2026](https://www.taylorwessing.com/de/insights-and-events/insights/2026/05/is-h-abloesung). Abgerufen am 22. Oktober 2026. Wie die MVZ wachsen, zeigt [MVZ wachsen, ärztliche Einzelpraxen schrumpfen](mvz-einzelpraxis-aerzte.html), alle Systeme die Übersicht [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html).
+Kassenärztliche Bundesvereinigung, [Installationsstatistiken der Praxisverwaltungssysteme](https://www.kbv.de/infothek/zahlen-und-fakten/pvs-installationsstatistiken), Jahresenden 2013 bis 2016 und 2021 bis 2025; [Zulassungsverzeichnisse](https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/) (Stand 30.12.2026); [Entwicklungen der Medizinischen Versorgungszentren](https://www.kbv.de/documents/infothek/zahlen-und-fakten/mvz/mvz_entwicklungen.pdf) (Stichtag 31.12.2025). Zu SAP IS-H: [SAP News, November 2022](https://news.sap.com/germany/2022/11/sap-s4hana-erp-healtcare-krankenhaus-ish-kliniken/), [Deutsche Telekom, Pressemitteilung](https://www.telekom.com/de/medien/medieninformationen/detail/telekom-bietet-kliniken-patientenabrechnungsloesung-an-1029656), [Taylor Wessing, Mai 2026](https://www.taylorwessing.com/de/insights-and-events/insights/2026/05/is-h-abloesung). Zulassungsverzeichnisse abgerufen am 31. Dezember 2026, alle anderen Quellen am 22. Oktober 2026. Wie die MVZ wachsen, zeigt [MVZ wachsen, ärztliche Einzelpraxen schrumpfen](mvz-einzelpraxis-aerzte.html), alle Systeme die Übersicht [Praxisverwaltungssysteme in Deutschland](../artikel/praxisverwaltungssysteme-deutschland.html).
 
 ## Häufige Fragen
 

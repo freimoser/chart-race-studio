@@ -22,7 +22,7 @@ for (const p of seiten) for (const [, q] of fs.readFileSync(p, 'utf8').matchAll(
 // Jeder freigegebene Datensatz auch ohne Seite, die ihn einbettet: Das Studio verlinkt ihn.
 for (const f of fs.readdirSync('dist/grafik-daten')) adressen.add(`d=${f.replace(/\.json$/, '')}`)
 
-const b = await starteChrome({ breite: 1024, hoehe: 700, skala: 1, port: 9344 })
+const b = await starteChrome({ breite: 1024, hoehe: 700, skala: 1, port: 9370 }) // eigener Port: pruefe-mobil belegt 9344–9348
 let fehlerZahl = 0
 try {
   for (const q of [...adressen].sort()) {

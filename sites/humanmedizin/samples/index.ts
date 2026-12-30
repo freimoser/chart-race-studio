@@ -141,7 +141,7 @@ export const SAMPLES: SampleDataset[] = [
     dataInfo: [
       'Gezählt werden eArztbriefe, die über KIM (Kommunikation im Medizinwesen) der Telematikinfrastruktur gesendet wurden, laut TI-Dashboard der gematik. Nicht enthalten sind Arztbriefe per Fax, Post oder anderen Diensten. Die Zahl sagt nichts darüber, wie viele Praxen senden.',
       'Gerechnet: Die gematik veröffentlicht einen Zähler seit 01.08.2021 (Stand jeweils 0 Uhr UTC). Jeder Monatswert ist die Differenz zweier Monatsendstände; ein Monat reicht dadurch vom Vortag des Monatsletzten bis zum Vortag des nächsten Monatsletzten. Die Jahressummen (2023: 14,4 Mio., 2024: 32,3 Mio., 2025: 45,2 Mio.) sind identisch mit den Differenzen der Jahresendstände.',
-      'Zweitquelle: Laut PraxisBarometer Digitalisierung 2025 (KBV/IGES) nutzen 82 Prozent der Arztpraxen mit TI-Anschluss den eArztbrief über KIM, aber nur 22 Prozent der psychotherapeutischen Praxen. Die Zulassung dafür haben Systeme mit 88,9 Prozent der Installationen ärztlicher Systeme (KBV-Verzeichnis, Stand 21.10.2026).',
+      'Zweitquelle: Laut PraxisBarometer Digitalisierung 2025 (KBV/IGES) nutzen 82 Prozent der Arztpraxen mit TI-Anschluss den eArztbrief über KIM, aber nur 22 Prozent der psychotherapeutischen Praxen. Die Zulassung dafür haben Systeme mit 90,9 Prozent der Installationen ärztlicher Systeme (KBV-Verzeichnis, Stand 30.12.2026).',
     ],
     headers: EARZTBRIEF_MONAT.headers,
     rows: EARZTBRIEF_MONAT.rows,
@@ -316,7 +316,7 @@ export const SAMPLES: SampleDataset[] = [
       'Gezählt wird der Anteil befragter Arztpraxen (ohne psychotherapeutische Praxen), die angeben, Labordaten überwiegend digital zu empfangen bzw. zu senden. Es ist eine jährliche Befragung, keine Vollerhebung.',
       'Methodenbruch: Ab 2024 lautet die Antwortmöglichkeit „Labordaten (inklusive Labordatenaufträgen und -ergebnissen)“. Der Anstieg beim Senden von 20 (2023) auf 30, 39 und 50 Prozent (2026) ist deshalb teilweise ein Effekt der neuen Formulierung. Kein Wert ist gerechnet.',
       'Welle 2026 (Folien vom 10.11.2026, n=1.773): Empfang 79 Prozent (2025: 80), Versand 50 Prozent. Die Folie nennt die Werte ohne Beschriftung im Text; die Zuordnung ist über den Kurzbericht 2026 geprüft (Versand Labordaten 50 Prozent, „plus 12 Punkte“ – gegenüber den gerundeten 39 Prozent von 2025 sind es 11).',
-      'Gegenprobe Zulassungen (KBV-Verzeichnis, Stand 21.10.2026): Systeme mit Zulassung für den LDT-Befund-Import tragen 95,8 Prozent der Installationen ärztlicher Systeme; den LDT-Auftrag-Export hat kein ärztliches Praxissystem zertifiziert.',
+      'Gegenprobe Zulassungen (KBV-Verzeichnis, Stand 30.12.2026): Systeme mit Zulassung für den LDT-Befund-Import tragen 95,8 Prozent der Installationen ärztlicher Systeme; den LDT-Auftrag-Export hat kein ärztliches Praxissystem zertifiziert.',
     ],
     headers: LABORDATEN_PB.headers,
     rows: LABORDATEN_PB.rows,

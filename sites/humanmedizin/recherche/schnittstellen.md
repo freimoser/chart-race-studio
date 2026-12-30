@@ -59,6 +59,14 @@ Alle Systeme unserer Liste mit „ja“ für LDT-Befund-Import (26), eArztbrief 
 darin; keines mit „nein“ ist neu zugelassen (DAVID hat nur „LDT-Befund - Export“). Die Anteile 95,8 und 88,9 Prozent
 bleiben, der Stand der Texte (21.10.2026) wird deshalb nicht geändert.
 
+**Neuer Stand 30.12.2026** (abgerufen 31.12.2026; 41 Zeilen in `pvs-zulassungen.csv`, Abgleich über die Software-ID):
+eArztbrief 79 Prüfnummern, 1-Click-KIM 124. Neu mit eArztbrief: EL – Elaphe Longissima (135) und RED medical classic
+(456); LDT-Befund-Import, LDT-Auftrag-Export und 1-Click-KIM unverändert. Anteile an den 28 ärztlichen Systemen
+(Q4/2025, 68.235 Installationen): LDT-Befund-Import 95,8 %, eArztbrief 90,9 % (ohne Medical Office, EVA, DAVID).
+LDK-Prüfnummern mit Ablauf 31.12.2026: 15 der 22 Systeme mit Befund-Import, 72,2 % der Installationen – **Anfang
+Januar erneut abgleichen**. Falle beim Auslesen: Prüfnummern von Auftragssystemen beginnen mit „Z/43“ statt „Y/43“
+(QS-LAB, 801), sonst landet deren LDT-Auftrag-Export beim Eintrag davor (PROFIMED).
+
 Archivierte Stände (web.archive.org, CDX-Abfrage am 22.10.2026; Dateien unter
 `https://web.archive.org/web/<Zeitstempel>/https://update.kbv.de/ita-update/Service-Informationen/Zulassungsverzeichnisse/<Datei>`):
 

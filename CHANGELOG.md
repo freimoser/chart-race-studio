@@ -4,6 +4,11 @@ Alle nennenswerten Änderungen dieses Projekts. Format lose nach [Keep a Changel
 
 ## [Unveröffentlicht]
 
+### Grafik- und Mobilprüfung gleichzeitig (31.12.2026, Kern, betrifft beide Seiten)
+
+- `scripts/pruefe-grafiken.mjs` nutzt einen eigenen Chrome-Port (9370). Vorher teilte sie sich 9344 mit
+  `pruefe-mobil.mjs`; liefen beide zugleich, brach die eine ab und die andere blieb hängen.
+
 ### Ansicht auf Telefon und Rechner (30.12.2026, Kern, betrifft beide Seiten)
 
 - **Kopfzeile:** Auf dem Telefon bleibt beim Scrollen nur die Navigation stehen (48 statt 100 Pixel), im Querformat
